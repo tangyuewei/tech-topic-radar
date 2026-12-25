@@ -1,0 +1,134 @@
+# 6 个一级赛道 + 13 个二级标签，双语关键词；新增赛道只改本文件。
+groups:
+  backend: { name: "后端与工程基线", audience_weight: 1.0 }
+  ai-coding: { name: "AI 编程主战场", audience_weight: 1.35 }
+  agent-harness: { name: "Agent 与 Harness", audience_weight: 1.35 }
+  ai-engineering: { name: "AI 工程化落地", audience_weight: 1.2 }
+  people-org: { name: "人与组织变化", audience_weight: 1.0 }
+  model-frontier: { name: "模型与智能前沿", audience_weight: 1.1 }
+
+global_exclude:
+  - "giveaway"
+  - "promo code"
+  - "discount"
+  - "sponsored"
+  - "优惠券"
+  - "抽奖"
+
+topics:
+  - id: java-backend
+    name: "Java/后端工程师"
+    group: backend
+    keywords:
+      en: ["java", "jdk", "jvm", "spring boot", "spring framework", "mybatis", "gradle", "maven", "virtual threads", "graalvm", "kafka", "postgresql", "redis"]
+      zh: ["Java", "后端", "Spring", "JVM", "JDK", "并发", "数据库"]
+    exclude: ["javascript", "java script"]
+    angles: ["版本升级实测", "默认参数变更与坑", "性能对比与调优", "生产故障复盘"]
+
+  - id: ai-coding
+    name: "AI 编程"
+    group: ai-coding
+    keywords:
+      en: ["ai coding", "vibe coding", "code generation", "coding assistant", "swe-bench", "copilot", "ai pair programming", "spec driven"]
+      zh: ["AI 编程", "代码生成", "编程助手", "氛围编程"]
+    exclude: []
+    angles: ["真实项目实测", "能力边界", "与人工编码对比"]
+
+  - id: production-ai-coding
+    name: "生产级 AI Coding"
+    group: ai-coding
+    keywords:
+      en: ["production ai", "ai code review", "ci/cd ai", "ai coding in production", "code quality ai", "test generation", "ai refactoring"]
+      zh: ["生产级", "代码评审", "自动化测试", "工程落地"]
+    exclude: []
+    angles: ["质量门禁", "回归与测试策略", "成本与延迟核算"]
+
+  - id: ai-coding-tools
+    name: "AI 编程工具实测"
+    group: ai-coding
+    keywords:
+      en: ["claude code", "codex", "cursor", "gemini cli", "github copilot", "aider", "windsurf", "cline", "opencode", "zed ai"]
+      zh: ["Claude Code", "Cursor", "Codex", "Copilot", "编码工具"]
+    exclude: []
+    angles: ["版本更新实测", "横向对比", "失败模式拆解", "配置与成本"]
+
+  - id: ai-agent
+    name: "AI Agent"
+    group: agent-harness
+    keywords:
+      en: ["ai agent", "autonomous agent", "agent framework", "multi-agent", "tool use", "agent evaluation", "computer use"]
+      zh: ["智能体", "Agent", "多智能体", "工具调用"]
+    exclude: []
+    angles: ["架构拆解", "评测方法", "真实任务成功率"]
+
+  - id: harness-engineering
+    name: "harness 工程与 agent 开发实战"
+    group: agent-harness
+    keywords:
+      en: ["harness", "mcp", "model context protocol", "context engineering", "agent sandbox", "agent memory", "tool contract", "agent loop", "prompt caching"]
+      zh: ["harness", "上下文工程", "MCP", "沙箱", "工具契约"]
+    exclude: []
+    angles: ["可复现实验", "上下文预算", "工具契约设计", "沙箱与权限"]
+
+  - id: ai-fullstack-fde
+    name: "AI 全栈/FDE"
+    group: ai-engineering
+    keywords:
+      en: ["forward deployed engineer", "fde", "ai full stack", "ai product engineer", "solution engineer ai"]
+      zh: ["FDE", "前向部署工程师", "AI 全栈"]
+    exclude: []
+    angles: ["岗位职责拆解", "交付方式", "能力模型"]
+
+  - id: ai-engineering
+    name: "AI 工程化"
+    group: ai-engineering
+    keywords:
+      en: ["llmops", "rag", "evaluation", "observability", "inference cost", "vector database", "prompt engineering", "guardrails", "structured output"]
+      zh: ["AI 工程化", "评测", "RAG", "可观测性", "推理成本"]
+    exclude: []
+    angles: ["架构选型", "评测与回归", "成本与延迟"]
+
+  - id: team-ai-adoption
+    name: "研发团队 AI 落地"
+    group: ai-engineering
+    keywords:
+      en: ["ai adoption", "engineering productivity", "ai transformation", "developer survey", "enterprise ai", "github copilot metrics", "ai governance"]
+      zh: ["团队落地", "研发效能", "企业 AI", "采纳率"]
+    exclude: []
+    angles: ["数据口径核对", "组织流程改造", " ROI 与反面案例"]
+
+  - id: programmer-divide
+    name: "AI 时代程序员能力分水岭"
+    group: people-org
+    keywords:
+      en: ["junior developer ai", "senior developer ai", "programmer skills ai", "career ai", "hiring ai engineer", "developer experience ai"]
+      zh: ["程序员", "能力分水岭", "招聘", "职业", "新人"]
+    exclude: []
+    angles: ["一手数据", "能力模型重构", "反例与边界"]
+
+  - id: indie-developer
+    name: "独立开发者做产品"
+    group: people-org
+    keywords:
+      en: ["indie hacker", "indie developer", "bootstrap saas", "build in public", "solo founder", "show hn", "product hunt launch"]
+      zh: ["独立开发者", "出海", "个人产品", "副业"]
+    exclude: []
+    angles: ["公开收入复盘", "冷启动路径", "工具链与成本"]
+
+  - id: ai-general
+    name: "人工智能"
+    group: model-frontier
+    keywords:
+      en: ["artificial intelligence", "foundation model", "deep learning", "open weights", "alignment", "reasoning model"]
+      zh: ["人工智能", "基础模型", "大模型", "开源权重"]
+    exclude: []
+    angles: ["技术路线辨析", "一手论文解读", "产业影响"]
+
+  - id: model-release-benchmark
+    name: "大模型更新迭代测评"
+    group: model-frontier
+    keywords:
+      en: ["model release", "claude ", "gpt-", "gemini ", "llama ", "deepseek", "qwen", "benchmark", "context window", "agent benchmark", "model card"]
+      zh: ["模型发布", "版本更新", "测评", "上下文窗口", "榜单"]
+    exclude: []
+    angles: ["官方口径核查", "可复现实测", "与上一代对照", "定价与吞吐"]

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/published-index.json
+data/daily/*.md
+data/snippets/*.jsonl
+!data/.gitkeep
+.DS_Store
+.pytest_cache/

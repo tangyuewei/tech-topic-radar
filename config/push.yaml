@@ -1,0 +1,34 @@
+# 推送渠道配置；所有凭据仅从环境变量 / GitHub Secrets 读取，禁止写入本文件。
+enabled: true
+window:
+  enabled: false
+  start: "08:00"
+  end: "22:00"
+  timezone: "Asia/Shanghai"
+  once_per_day: true
+
+channels:
+  wecom_webhook:    # 企业微信群机器人
+    enabled: true
+    secret: WECOM_WEBHOOK_URL
+  wecom_app:        # 企业微信自建应用（配合「微信插件」可在个人微信收消息）
+    enabled: false
+    secrets: [WECOM_CORP_ID, WECOM_CORP_SECRET, WECOM_AGENT_ID, WECOM_TO_USER]
+  serverchan:       # Server酱 Turbo：企业微信/微信服务号直达手机微信
+    enabled: false
+    secret: SERVERCHAN_SENDKEY
+  feishu:
+    enabled: true
+    secret: FEISHU_WEBHOOK_URL
+  dingtalk:
+    enabled: true
+    secret: DINGTALK_WEBHOOK_URL
+  telegram:
+    enabled: false
+    secrets: [TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID]
+  email:
+    enabled: false
+    secrets: [EMAIL_SMTP_SERVER, EMAIL_SMTP_PORT, EMAIL_USER, EMAIL_PASSWORD, EMAIL_TO]
+  ntfy:
+    enabled: false
+    secrets: [NTFY_SERVER_URL, NTFY_TOPIC, NTFY_TOKEN]

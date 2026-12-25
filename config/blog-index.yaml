@@ -1,0 +1,7 @@
+# 博客撞题联动：默认读取本机 tech-blog-writer 技能维护的已发主题索引；
+# 独立部署时可改用 BLOG_POSTS_DIR 或 BLOG_PUBLISHED_INDEX_URL 环境变量覆盖。
+enabled: true
+mode: auto   # auto | published_index | posts_dir | url | off
+published_index_path: "~/.workbuddy/skills/blog-writer/references/published-topics.md"
+posts_dir: ""
+url: ""

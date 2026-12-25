@@ -1,0 +1,93 @@
+{
+  "checked_at": "2026-12-25T08:44:50.265685+00:00",
+  "sources": [
+    {
+      "source_id": "gh-releases",
+      "ok": true,
+      "items": 96,
+      "error": "",
+      "duration_ms": 9625,
+      "checked_at": "2026-12-25T08:44:50.265685+00:00"
+    },
+    {
+      "source_id": "gh-search",
+      "ok": true,
+      "items": 30,
+      "error": "",
+      "duration_ms": 3081,
+      "checked_at": "2026-12-25T08:44:43.722013+00:00"
+    },
+    {
+      "source_id": "official-rss",
+      "ok": true,
+      "items": 126,
+      "error": "",
+      "duration_ms": 5277,
+      "checked_at": "2026-12-25T08:44:45.918489+00:00"
+    },
+    {
+      "source_id": "anthropic-news",
+      "ok": true,
+      "items": 20,
+      "error": "",
+      "duration_ms": 4442,
+      "checked_at": "2026-12-25T08:44:45.083415+00:00"
+    },
+    {
+      "source_id": "arxiv",
+      "ok": true,
+      "items": 16,
+      "error": "",
+      "duration_ms": 5107,
+      "checked_at": "2026-12-25T08:44:45.749158+00:00"
+    },
+    {
+      "source_id": "hn-algolia",
+      "ok": true,
+      "items": 20,
+      "error": "",
+      "duration_ms": 5403,
+      "checked_at": "2026-12-25T08:44:46.045557+00:00"
+    },
+    {
+      "source_id": "hn-top",
+      "ok": true,
+      "items": 30,
+      "error": "",
+      "duration_ms": 5999,
+      "checked_at": "2026-12-25T08:44:46.641301+00:00"
+    },
+    {
+      "source_id": "lobsters",
+      "ok": true,
+      "items": 25,
+      "error": "",
+      "duration_ms": 2212,
+      "checked_at": "2026-12-25T08:44:42.857928+00:00"
+    },
+    {
+      "source_id": "devto",
+      "ok": true,
+      "items": 60,
+      "error": "",
+      "duration_ms": 2109,
+      "checked_at": "2026-12-25T08:44:44.967519+00:00"
+    },
+    {
+      "source_id": "media-rss",
+      "ok": true,
+      "items": 95,
+      "error": "",
+      "duration_ms": 5831,
+      "checked_at": "2026-12-25T08:44:49.553388+00:00"
+    },
+    {
+      "source_id": "cn-rss",
+      "ok": true,
+      "items": 80,
+      "error": "",
+      "duration_ms": 2052,
+      "checked_at": "2026-12-25T08:44:47.020469+00:00"
+    }
+  ]
+}

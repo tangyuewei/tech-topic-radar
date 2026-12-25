@@ -1,0 +1,144 @@
+# 信源分层配置：T0 官方一手 / T1 技术社区 / T2 权威媒体 / T3 中文补充
+# 所有源均可独立启停；单源失败写入 data/source-health.json，不影响整体流水线。
+defaults:
+  timeout_seconds: 8
+  user_agent: "TechTopicRadar/1.0 (+https://github.com/tangyuewei/tech-topic-radar)"
+  max_items_per_source: 40
+
+tiers:
+  T0: { label: "官方一手", score: 20 }
+  T1: { label: "技术社区", score: 15 }
+  T2: { label: "权威媒体", score: 10 }
+  T3: { label: "中文补充", score: 5 }
+
+sources:
+  - id: gh-releases
+    tier: T0
+    type: github_releases
+    enabled: true
+    repos:
+      - anthropics/claude-code
+      - openai/codex
+      - google-gemini/gemini-cli
+      - microsoft/vscode
+      - spring-projects/spring-boot
+      - oracle/openjdk
+      - nodejs/node
+      - golang/go
+      - rust-lang/rust
+      - vitejs/vite
+      - oven-sh/bun
+      - modelcontextprotocol/specification
+      - modelcontextprotocol/python-sdk
+      - langchain-ai/langchain
+      - langchain-ai/langchain4j
+      - pydantic/pydantic-ai
+      - langgenius/dify
+      - affaan-m/ECC
+    max_items_per_repo: 6
+
+  - id: gh-search
+    tier: T0
+    type: github_search
+    enabled: true
+    queries:
+      - "AI coding agent in:name,description created:>{since} stars:>100"
+      - "harness agent in:name,description created:>{since} stars:>50"
+    max_items_per_query: 15
+
+  - id: official-rss
+    tier: T0
+    type: rss
+    enabled: true
+    feeds:
+      - { name: "GitHub Blog", url: "https://github.blog/feed" }
+      - { name: "OpenAI News", url: "https://openai.com/news/rss.xml" }
+      - { name: "Spring Blog", url: "https://spring.io/blog.atom" }
+      - { name: "Cloudflare Blog", url: "https://blog.cloudflare.com/rss/" }
+      - { name: "Vercel Blog", url: "https://vercel.com/blog/rss.xml" }
+      - { name: "JetBrains Blog", url: "https://blog.jetbrains.com/feed/" }
+
+  - id: anthropic-news
+    tier: T0
+    type: html_links
+    enabled: true
+    url: "https://www.anthropic.com/news"
+    link_prefix: "/news/"
+    max_items: 20
+
+  - id: arxiv
+    tier: T0
+    type: arxiv
+    enabled: true
+    queries:
+      - "cat:cs.AI AND (ti:agent OR ti:coding OR ti:harness)"
+      - "cat:cs.SE AND (ti:LLM OR ti:agent OR ti:testing)"
+    max_results: 8
+    request_interval_seconds: 3
+
+  - id: hn-algolia
+    tier: T1
+    type: hn_algolia
+    enabled: true
+    queries:
+      - "AI agent"
+      - "Claude Code"
+      - "Codex"
+      - "coding agent"
+      - "MCP"
+      - "LLM benchmark"
+      - "AI engineering"
+      - "Spring Boot"
+      - "Java"
+      - "indie hacker"
+      - "vibe coding"
+      - "harness"
+    hits_per_query: 20
+    points_threshold: 10
+
+  - id: hn-top
+    tier: T1
+    type: hn_firebase
+    enabled: true
+    limit: 30
+
+  - id: lobsters
+    tier: T1
+    type: rss
+    enabled: true
+    feeds:
+      - { name: "Lobsters", url: "https://lobste.rs/rss" }
+
+  - id: devto
+    tier: T1
+    type: devto
+    enabled: true
+    tags: ["ai", "agents", "java", "softwareengineering"]
+    per_page: 15
+
+  - id: media-rss
+    tier: T2
+    type: rss
+    enabled: true
+    feeds:
+      - { name: "Simon Willison", url: "https://simonwillison.net/atom/everything/" }
+      - { name: "TechCrunch", url: "https://techcrunch.com/feed/" }
+      - { name: "The Verge", url: "https://www.theverge.com/rss/index.xml" }
+      - { name: "Ars Technica", url: "https://arstechnica.com/feed/" }
+      - { name: "InfoQ", url: "https://www.infoq.com/feed" }
+
+  - id: cn-rss
+    tier: T3
+    type: rss
+    enabled: true
+    feeds:
+      - { name: "IT之家", url: "https://www.ithome.com/rss/" }
+      - { name: "V2EX", url: "https://www.v2ex.com/index.xml" }
+
+  # 中文热榜（需先核实 newsnow 实例可用性，默认关闭）
+  - id: newsnow
+    tier: T3
+    type: newsnow
+    enabled: false
+    base_url: "https://newsnow.busiyi.world/api/s"
+    platforms: ["juejin", "zhihu", "sspai"]

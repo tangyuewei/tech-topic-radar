@@ -1,0 +1,31 @@
+weights:
+  source_authority: 20
+  topic_match: 20
+  heat: 20
+  freshness: 15
+  writability: 15
+  audience_fit: 10
+
+grades:
+  A: 80
+  B: 65
+
+freshness_half_life_hours: 36
+dedup_window_days: 30
+max_t3_ratio: 0.20
+cluster_title_similarity: 0.72
+max_daily_a: 12
+max_daily_b: 25
+
+# 热度源的归一化上限（超过即视为满分）
+heat_caps:
+  hn_points: 200
+  hn_comments: 100
+  github_stars_day: 500
+  cross_source_count: 4
+
+# 与本博客已发文章标题/标签相似度扣分档位
+collision_penalty:
+  high: 8
+  medium: 4
+  low: 0
