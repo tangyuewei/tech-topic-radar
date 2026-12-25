@@ -2,7 +2,7 @@ name: Tech Topic Radar
 
 on:
   schedule:
-    - cron: "0 */2 * * *"     # 每 2 小时抓取一次（UTC）
+    - cron: "0 2,4,6,8,10,12,14,16,18,20,22 * * *"  # 每 2 小时抓取一次（UTC，避开 00:00 汇总）
     - cron: "0 0 * * *"       # UTC 00:00 = 北京时间 08:00 每日汇总
   workflow_dispatch:
     inputs:
