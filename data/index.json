@@ -66,6 +66,38 @@
     "raw_score": 7.609999999999999
   },
   {
+    "uid": "cda08a1ced44e2d3",
+    "title": "[HN] Show HN: Atlas: on-device Wikipedia and on-device AI",
+    "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-26T05:23:34+08:00",
+    "score": 55.3,
+    "grade": "C",
+    "topic_id": "indie-developer",
+    "topic_name": "独立开发者做产品",
+    "group": "people-org",
+    "angles": [
+      "公开收入复盘",
+      "冷启动路径",
+      "工具链与成本"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 独立开发者做产品 命中 1 词 +10.5",
+      "热度 +1.1",
+      "时效 +12.2",
+      "受众契合 +7.4"
+    ],
+    "snippet": "TL;DR:<p><pre><code>  * 1M wikipedia articles stored on-device\n  * Apple Foundation Model or Gemma 4 on-device AI\n  * agent has access to the on-device wikipedia search\n</code></pre>\nWorks fully offline, no account creation, no tracking, no in-app purchases<p>Hey everyone!<p>A few days ago I wondere",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 0.37
+  },
+  {
     "uid": "b9f41ff57616bcc1",
     "title": "[HN] Show HN: Zr – Ruby compiler written in Ruby",
     "url": "https://github.com/ryanseys/zr",
@@ -356,6 +388,38 @@
     "ai": null,
     "first_seen": "2026-12-25",
     "raw_score": 2.7800000000000002
+  },
+  {
+    "uid": "61762b006814384e",
+    "title": "[Dev.to] I Trusted My Agent's Reasoning Trace. Then I Compared It to the Tool Calls.",
+    "url": "https://dev.to/debashish_ghosal/i-trusted-my-agents-reasoning-trace-then-i-compared-it-to-the-tool-calls-4ec7",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-26T00:00:00+08:00",
+    "score": 56.0,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +2.0",
+      "时效 +11.0",
+      "受众契合 +10.0"
+    ],
+    "snippet": "There was a moment worth confessing to. Showing off an agent dashboard to a teammate. Reasoning steps...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 2.1
   },
   {
     "uid": "8f6e3795addd0d50",
@@ -783,6 +847,40 @@
     "ai": null,
     "first_seen": "2026-12-26",
     "raw_score": 0.44
+  },
+  {
+    "uid": "63eaa942395f3144",
+    "title": "[Dev.to] Show DEV: readme-common-sense v1.4.0 — Claude.ai Web, OpenCode/jcode Installer & Community Upgrades",
+    "url": "https://dev.to/necoz/show-dev-readme-common-sense-v140-claudeai-web-opencodejcode-installer-community-upgrades-4ic2",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-25T17:53:21+08:00",
+    "score": 61.7,
+    "grade": "C",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI 编程工具实测 命中 1 词 +10.5",
+      "热度 +3.4",
+      "时效 +9.8",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Shipped Claude.ai web plugin support (.plugin/.zip/.skill), a universal installer for OpenCode & jcode, MIT licensing, and real-world upgrades from community testing on is-kit and changelog-bot.",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 3.6
   },
   {
     "uid": "9254e713915c76b9",
@@ -4020,6 +4118,39 @@
     "ai": null,
     "first_seen": "2026-12-25",
     "raw_score": 10.0
+  },
+  {
+    "uid": "580a2bccd36ebf6e",
+    "title": "[Dev.to] My coding agent doesn't decide when it's done. A 9-line script does, and it has two holes",
+    "url": "https://dev.to/dot_phil/my-coding-agent-doesnt-decide-when-its-done-a-9-line-script-does-and-it-has-two-holes-2og3",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-25T16:41:42+08:00",
+    "score": 55.3,
+    "grade": "C",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI 编程工具实测 命中 2 词 +10.5",
+      "热度 +1.2",
+      "时效 +9.6",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Two headless Claude Code sessions hit a weekly limit the same night. One PR was already finished. Testing the completion check exposed two gaps.",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 1.3
   },
   {
     "uid": "9dc63c4262a0d73e",
@@ -8419,5 +8550,306 @@
     "ai": null,
     "first_seen": "2026-12-26",
     "raw_score": 13.0
+  },
+  {
+    "uid": "40b58c22ca13d8c8",
+    "title": "[Spring Blog] Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released",
+    "url": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
+    "source_id": "official-rss",
+    "source_name": "official-rss",
+    "tier": "T0",
+    "published_at": null,
+    "score": 73.7,
+    "grade": "B",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T0 official-rss +20",
+      "赛道 Java/后端工程师 命中 2 词 +15.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +7.4"
+    ],
+    "snippet": "On behalf of the community, I am pleased to announce that the General Availability (RELEASE) of the Spring Cloud 2025.1.6 Release Train is available today. The release can be found in Maven Central . You can check out the 2025.1.6 release notes for more information . Notable Changes in the 2025.1.6 ",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "ff5d64ebcf46fb80",
+    "title": "[V2EX] [分享创造] 不用装 Node.js 也不用云端沙盒，把能跑终端和 Python 的 DeepSeek Harness 整个塞进了浏览器（MIT 开源）",
+    "url": "https://www.v2ex.com/t/1267794",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "harness-engineering",
+    "topic_name": "harness 工程与 agent 开发实战",
+    "group": "agent-harness",
+    "angles": [
+      "可复现实验",
+      "上下文预算",
+      "工具契约设计",
+      "沙箱与权限"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 harness 工程与 agent 开发实战 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "之前试着把开源的 DeepSeek Harness（一个能自己写代码、跑终端、调工具的 AI Agent）做成云端托管版，发出来后不少人直接问：数据放云端，没大厂背书谁敢用。 自己想想也确实。本地跑 npx @deepseek-ai/dsh web 要装 Node.js、开终端，换台电脑或拿 iPad 就不方便；托管到云端，文件和对话长期存在别人服务器上，换我自己也犯嘀咕。 刚好也在好奇现在的浏览器到底能扛到什么程度，干脆停了原来的云端方案，把整个运行时塞进浏览器本地跑，做成了开源网页版 miuAgent（核心代码 MIT 协议）： 在线体验： https://miuagent.com/zh ",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "01b9c3507b98590f",
+    "title": "[V2EX] [分享创造] 做了个开源文档站 NextStian，能让 AI 通过 MCP 改文档，也能限制它只改某个目录",
+    "url": "https://www.v2ex.com/t/1267782",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "harness-engineering",
+    "topic_name": "harness 工程与 agent 开发实战",
+    "group": "agent-harness",
+    "angles": [
+      "可复现实验",
+      "上下文预算",
+      "工具契约设计",
+      "沙箱与权限"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 harness 工程与 agent 开发实战 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "假设把一个配置项从 timeout 改成了 timeoutMs ，代码和测试都改完了，安装指南里还留着旧写法。想让写代码的 agent 顺手把文档也改了，又不太放心把整个文档站的写权限交出去。 我做了 NextStian，一个基于 Fumadocs、可以自己部署的开源文档站。拿上面这个例子来说，可以这样用： 先找出哪些地方还在用旧名字。 在 Ask AI 面板里搜一下，点结果就能回到对应的小节，看看哪些是配置示例，哪些是需要保留旧名称的迁移说明。 只让 agent 改指定目录。 可以给它单独发一个 API Key，限定路径前缀，允许读写，但不开删除权限。 接入前先试一下。 站里有个 MCP 调",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "c9da1a77cb1b4f41",
+    "title": "[InfoQ] AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+    "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes",
+    "source_id": "media-rss",
+    "source_name": "media-rss",
+    "tier": "T2",
+    "published_at": null,
+    "score": 59.0,
+    "grade": "C",
+    "topic_id": "ai-engineering",
+    "topic_name": "AI 工程化",
+    "group": "ai-engineering",
+    "angles": [
+      "架构选型",
+      "评测与回归",
+      "成本与延迟"
+    ],
+    "reasons": [
+      "信源 T2 media-rss +10",
+      "赛道 AI 工程化 命中 1 词 +9.0",
+      "热度 +13.1",
+      "时效 +9.0",
+      "受众契合 +8.9"
+    ],
+    "snippet": "AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underutilized volumes. Multi-AZ volumes synchronously replicate data across two Availability Zones, providin",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 14.0
+  },
+  {
+    "uid": "2d3fb493e4dd0cb5",
+    "title": "[InfoQ] Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+    "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026",
+    "source_id": "media-rss",
+    "source_name": "media-rss",
+    "tier": "T2",
+    "published_at": null,
+    "score": 58.8,
+    "grade": "C",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T2 media-rss +10",
+      "赛道 大模型更新迭代测评 命中 1 词 +10.5",
+      "热度 +12.1",
+      "时效 +9.0",
+      "受众契合 +8.1"
+    ],
+    "snippet": "Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, while human requests rose 27%. Post-quantum encryption covered 73% of human HTTPS connections. Of 137 outages, 102 stemmed from power fail",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 13.0
+  },
+  {
+    "uid": "658165d49fde236a",
+    "title": "[V2EX] [分享创造] 做了一个给 AI 编程用的 React / Tailwind 动效资产库 Kine，解决 AI 写官网总像模板的问题（含 6 款免登录免费组件）",
+    "url": "https://www.v2ex.com/t/1267792",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 56.8,
+    "grade": "C",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 2 词 +10.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "做独立产品的时候，最近基本都在用 Cursor / Lovable / v0 搭落地页。跑通业务很快，但每次写完官网都会卡在同一个地方：布局工整，但一眼「AI 模板味」——缺有质感的微交互、物理阻尼和光影层次。想自己手写 Framer Motion 或调贝塞尔曲线，又太费时间；直接把开源组件丢给 AI，AI 又经常改坏样式或丢掉动画状态。 为了解决自己建站的痛点，最近花时间手搓了 Kine（动境），刚部署上线，来 V 站请大家拍砖。 体验地址： https://kine.ailaile.cn （免登录可直接进免费区把玩） 核心做了这几件事： 5 种视觉宇宙、28 套完整动效区块：覆盖 Edit",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "dd8a7e0f914109ec",
+    "title": "[Simon Willison] Quoting Sholto Douglas, Anthropic",
+    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+    "source_id": "media-rss",
+    "source_name": "media-rss",
+    "tier": "T2",
+    "published_at": null,
+    "score": 55.0,
+    "grade": "C",
+    "topic_id": "ai-engineering",
+    "topic_name": "AI 工程化",
+    "group": "ai-engineering",
+    "angles": [
+      "架构选型",
+      "评测与回归",
+      "成本与延迟"
+    ],
+    "reasons": [
+      "信源 T2 media-rss +10",
+      "赛道 AI 工程化 命中 1 词 +6.0",
+      "热度 +12.1",
+      "时效 +9.0",
+      "受众契合 +8.9"
+    ],
+    "snippet": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you n",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 13.0
+  },
+  {
+    "uid": "41645ef8884ddb15",
+    "title": "[V2EX] [问与答] 刚订阅 claude 就 kyc 了，没办法了，只能选择了 agy",
+    "url": "https://www.v2ex.com/t/1267800",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 55.0,
+    "grade": "C",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 大模型更新迭代测评 命中 1 词 +10.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +8.1"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "eb78ca100b171ea5",
+    "title": "[V2EX] [Claude] 关于稳定 Claude 账号的使用",
+    "url": "https://www.v2ex.com/t/1267793",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 55.0,
+    "grade": "C",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 大模型更新迭代测评 命中 1 词 +10.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +8.1"
+    ],
+    "snippet": "claude 更新 Opus5.6 后，送了重置和双倍用量。新模型依旧强大耐蹬。 非反代、蒸馏、网络攻击的用户不会被封，只需注意以下 2 点： 1.网络环境，所使用的 IP 地址最好是注册、KYC 人员的所在国家。防止 DNS 的泄漏，最好使用家宽 IP。 2.支付和验证。这里很重要使用合法的长期海外证件和真实的支付渠道，支付渠道为本人大型商业银行的支付卡片。 需要帮助看我主页",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 10.0
   }
 ]
