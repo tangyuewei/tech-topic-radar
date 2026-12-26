@@ -1,5 +1,38 @@
 [
   {
+    "uid": "4843408f12d273fb",
+    "title": "[Dev.to] Beyond Toy Chatbots: Context Engineering, Mem0 Episodic Memory, and Automated Langfuse Evals in Java 21 & Spring AI",
+    "url": "https://dev.to/htotapally/beyond-toy-chatbots-context-engineering-mem0-episodic-memory-and-automated-langfuse-evals-in-56lf",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-27T03:51:35+08:00",
+    "score": 66.2,
+    "grade": "B",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 Java/后端工程师 命中 3 词 +20.0",
+      "热度 +0.8",
+      "时效 +14.1",
+      "受众契合 +7.4"
+    ],
+    "snippet": "Most AI engineering tutorials stop at a single-turn wrapper around a chat completion API. The moment...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 0.0
+  },
+  {
     "uid": "4cbfc6ec65be7317",
     "title": "[HN] Ask HN: Which programming languages will die due to coding agents in 2027?",
     "url": "https://news.ycombinator.com/item?id=51063118",
@@ -9810,5 +9843,38 @@
     "ai": null,
     "first_seen": "2026-12-26",
     "raw_score": 10.0
+  },
+  {
+    "uid": "152a304edfe8a163",
+    "title": "[InfoQ] Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+    "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform",
+    "source_id": "media-rss",
+    "source_name": "media-rss",
+    "tier": "T2",
+    "published_at": null,
+    "score": 59.0,
+    "grade": "C",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T2 media-rss +10",
+      "赛道 Java/后端工程师 命中 2 词 +10.5",
+      "热度 +13.1",
+      "时效 +9.0",
+      "受众契合 +7.4"
+    ],
+    "snippet": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered moving inference out of the JVM, replacing the Switchboard router with Lightbul",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 14.0
   }
 ]
