@@ -1,5 +1,135 @@
 [
   {
+    "uid": "4cbfc6ec65be7317",
+    "title": "[HN] Ask HN: Which programming languages will die due to coding agents in 2027?",
+    "url": "https://news.ycombinator.com/item?id=51063118",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-27T00:35:05+08:00",
+    "score": 58.2,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +1.1",
+      "时效 +14.1",
+      "受众契合 +10.0"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 0.38
+  },
+  {
+    "uid": "8ce81b11be1a5cf9",
+    "title": "[HN] Project Skymetal: Google is incrementally porting Bazel from Java to Rust",
+    "url": "https://github.com/bazelbuild/bazel/issues/32824",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-26T23:39:06+08:00",
+    "score": 66.2,
+    "grade": "B",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 Java/后端工程师 命中 2 词 +19.5",
+      "热度 +1.4",
+      "时效 +13.8",
+      "受众契合 +7.4"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 0.6
+  },
+  {
+    "uid": "338eef48c2b21de0",
+    "title": "[HN] Attack yourself using DeepSeek API",
+    "url": "https://news.ycombinator.com/item?id=51062079",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-26T23:26:31+08:00",
+    "score": 63.6,
+    "grade": "C",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 大模型更新迭代测评 命中 2 词 +16.5",
+      "热度 +1.2",
+      "时效 +13.8",
+      "受众契合 +8.1"
+    ],
+    "snippet": "I wanted to protect myself from AI driven attacks. So the simplest solution was to attack&#x2F;pentest yourself. Claude and codex refused and I can&#x27;t self-host. So I used DeepSeek harness with API key to attack our prod server. I gave it access to the codebase as well. It found a HIGH vulnerabi",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 0.42000000000000004
+  },
+  {
+    "uid": "d3e70e6f4bc59d4e",
+    "title": "[HN] Show HN: Lodge – Open-source alternative to Palantir Foundry",
+    "url": "https://github.com/lodge-data/lodge",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-26T22:48:23+08:00",
+    "score": 56.7,
+    "grade": "C",
+    "topic_id": "indie-developer",
+    "topic_name": "独立开发者做产品",
+    "group": "people-org",
+    "angles": [
+      "公开收入复盘",
+      "冷启动路径",
+      "工具链与成本"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 独立开发者做产品 命中 1 词 +10.5",
+      "热度 +1.1",
+      "时效 +13.6",
+      "受众契合 +7.4"
+    ],
+    "snippet": "I&#x27;ve been working on Lodge since May. I just open sourced it and this is my first public release. I actually sorta arrived at the design of the platform from first principles without even knowing about Palantir Foundry, from my experience building a platform for a research grant that unified si",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 0.38
+  },
+  {
     "uid": "88f46dba6b3f0192",
     "title": "[Dev.to] Run Your App on a Real iPhone in Seconds: No Certificate, No Cloud, No Cable",
     "url": "https://dev.to/codenameone/run-your-app-on-a-real-iphone-in-seconds-no-certificate-no-cloud-no-cable-41p6",
@@ -5433,6 +5563,38 @@
     "raw_score": 0.1
   },
   {
+    "uid": "82199d68455c3d11",
+    "title": "[Dev.to] The Model Worked. The Shell Pretending to Be a Human Didn't.",
+    "url": "https://dev.to/debashish_ghosal/the-model-worked-the-shell-pretending-to-be-a-human-didnt-1c4g",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-25T00:00:00+08:00",
+    "score": 46.8,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +4.5",
+      "热度 +2.8",
+      "时效 +5.5",
+      "受众契合 +10.0"
+    ],
+    "snippet": "The Model Worked. The Shell Pretending to Be a Human Didn't.   From the agentinbox v0.1.0...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 3.0
+  },
+  {
     "uid": "bec60a481e3f84c3",
     "title": "[Dev.to] Frontier Coding at 1/24th the Cost? How Mistral 5 Nano and Flash Change Agent Routing",
     "url": "https://dev.to/redlex/frontier-coding-at-124th-the-cost-how-mistral-5-nano-and-flash-change-agent-routing-1gd5",
@@ -9541,6 +9703,108 @@
       "受众契合 +7.4"
     ],
     "snippet": "我是一个非科班程序员，今年 5 月开始报名学习 ai 编程，8 月份注册了人生中第一个域名，靠 adsterra 赚了二十刀，10 月份做 ai 视频站收到了第一笔 9.9 刀的美金，激动的同时也感觉路漫漫。不过最近做站的手感好像好很多了，这个月上的四个站每个都有上千的点击了，日 uv 都上三位数了也不容易，但是感觉传统领域的 SaaS 网站并不是靠 ai 能轻易打得动阿。我也想搞个十几万月访问的网站稳定吃点谷歌的广告费，但是试了几个老词，发现老词流量很难做起来，还是自己找词的能力差了点，努力补齐中。想请教下赚钱的兄弟们，现在新人能赚钱的产品方向都是 AI 图片、音乐、3d 模型和视频吗？海外",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "32f01f65b6fc9e99",
+    "title": "[V2EX] [程序员] 公司内网如何用上 Claude Code",
+    "url": "https://www.v2ex.com/t/1267877",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "01 我最终实现了什么 有一阵子，我上班最累的事，就是盯着 AI 干活。 一个我自己写只要一小时的功能，交给 AI，往往要花一上午，甚至一整天。 我还不敢走开，生怕它又改偏了。 可到了 12 月底，我已经能把一份需求文档交给 Claude Code，让它写设计、改代码、写单元测试，连自己写的 SQL 都能拿到测试数据库里验证。想弄明白项目里一段代码是怎么跑的，我打开飞书就能问。 这五个月里，有件事一直没变。 我的工作电脑访问不了互联网，打不开 GitHub，也调不了外部大模型的 API。 那我用的 Claude Code，背后到底是谁在回答？ 我装在电脑上的是 Claude Code 客户端。",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "1f7c3ce4e11a445b",
+    "title": "[V2EX] [分享创造] 做了一个免费在线国际象棋局势分析工具 ChessSolver，顺手把 MCP Server 也开源上线了",
+    "url": "https://www.v2ex.com/t/1267868",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "harness-engineering",
+    "topic_name": "harness 工程与 agent 开发实战",
+    "group": "agent-harness",
+    "angles": [
+      "可复现实验",
+      "上下文预算",
+      "工具契约设计",
+      "沙箱与权限"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 harness 工程与 agent 开发实战 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "最近做了一个轻量的国际象棋局势分析小站，顺手给 AI 助手接了一套公开免费的 MCP Server，来 V 站分享一下，欢迎大家拍砖。 在线地址： chesssolver.org MCP 开源仓库： github.com/docdonald/chesssolver-mcp 做了什么 纯浏览器端国际象棋算步（无需登录） 直接在网页里摆棋或粘贴 FEN，浏览器本地通过 WebAssembly 跑 Stockfish 计算最佳着法和局势评估，不依赖后端排队。 适合复盘对局、研究残局或者快速核对某一步棋的胜率变化。 顺手做了个免鉴权的远程 MCP Server 平时直接问大模型「这个国际象棋残局怎么走",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "8c3896c047c9c79b",
+    "title": "[V2EX] [分享创造] 做了个水果配色小游戏，隐藏匹配度后，你能用三次机会调出草莓红吗？",
+    "url": "https://www.v2ex.com/t/1267882",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 56.8,
+    "grade": "C",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 2 词 +10.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Color Match Game 中文版 。手机和电脑浏览器都能玩，不用登录。 左边是一颗草莓，右边是同样的草莓，但果皮颜色不对。拖动色相、饱和度、明度三个滑杆，匹配度到 90% 就能过关。 有个细节挺影响判断。草莓表面有籽、高光和阴影，所以在水果下方放了一个纯色圆点，显示果皮底色。可以先只看水果调一次，再对着圆点微调，看看差了多少。 经典模式实时显示分数，切到「三次盲猜」后要提交才知道结果。想听听大家的反馈，盲猜时你会希望保留底色圆点，还是第三次才把它当提示给出来？ 游戏开发和这篇介绍都用到了 Codex。",
     "related": [],
     "collision": null,
     "ai": null,
