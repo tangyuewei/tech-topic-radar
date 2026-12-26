@@ -1,5 +1,103 @@
 [
   {
+    "uid": "0bc9b36579ee613f",
+    "title": "[Dev.to] How I Cut a 50,000-Row CSV Upload from 31.5s to 3.1s in Spring Boot and MySQL",
+    "url": "https://dev.to/hoomanxo/how-i-cut-a-50000-row-csv-upload-from-315s-to-31s-in-spring-boot-and-mysql-28if",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-26T11:26:53+08:00",
+    "score": 70.3,
+    "grade": "B",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 Java/后端工程师 命中 2 词 +19.5",
+      "热度 +0.8",
+      "时效 +14.6",
+      "含版本号/评测信号 +4",
+      "受众契合 +7.4"
+    ],
+    "snippet": "When building data-heavy web applications, it is tempting to blame the database or reach for complex...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 0.0
+  },
+  {
+    "uid": "16fc53a67e13b8a2",
+    "title": "[HN] Bash is the only tool a coding agent needs",
+    "url": "https://ytimesy.com/blog/bash-only",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-26T08:25:10+08:00",
+    "score": 64.8,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +8.0",
+      "时效 +13.8",
+      "受众契合 +10.0"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 7.609999999999999
+  },
+  {
+    "uid": "b9f41ff57616bcc1",
+    "title": "[HN] Show HN: Zr – Ruby compiler written in Ruby",
+    "url": "https://github.com/ryanseys/zr",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-26T05:17:37+08:00",
+    "score": 56.6,
+    "grade": "C",
+    "topic_id": "indie-developer",
+    "topic_name": "独立开发者做产品",
+    "group": "people-org",
+    "angles": [
+      "公开收入复盘",
+      "冷启动路径",
+      "工具链与成本"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 独立开发者做产品 命中 1 词 +10.5",
+      "热度 +1.7",
+      "时效 +13.0",
+      "受众契合 +7.4"
+    ],
+    "snippet": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can co",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 0.87
+  },
+  {
     "uid": "3416ef2822426d73",
     "title": "[Dev.to] Building Cross-Platform Agents From YAML: A Four-Agent Strands Loop on Bedrock AgentCore",
     "url": "https://dev.to/aws-builders/building-cross-platform-agents-from-yaml-a-four-agent-strands-loop-on-bedrock-agentcore-3b06",
@@ -62,6 +160,39 @@
     "ai": null,
     "first_seen": "2026-12-25",
     "raw_score": 0.2
+  },
+  {
+    "uid": "5ec047bb0c823cba",
+    "title": "[HN] Ask HN: Why Is Claude \"Lazy\"?",
+    "url": "https://news.ycombinator.com/item?id=51052232",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-26T02:19:12+08:00",
+    "score": 62.1,
+    "grade": "C",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 大模型更新迭代测评 命中 2 词 +16.5",
+      "热度 +1.2",
+      "时效 +12.3",
+      "受众契合 +8.1"
+    ],
+    "snippet": "Over and over again I hear about Claude picking the lazy fix over doing it properly.<p>In my half year using various other models (Neon, DeepSeek v4, incl. various open models via local inference) I have <i>never</i> run into an issue where the model was &quot;lazy&quot;.<p>Certainly smaller local m",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 0.44
   },
   {
     "uid": "34fa612377da8a0e",
@@ -259,6 +390,38 @@
     "ai": null,
     "first_seen": "2026-12-25",
     "raw_score": 0.4
+  },
+  {
+    "uid": "b8443d2deba2e205",
+    "title": "[Dev.to] Evaluating 100% of Agent Trajectories Instead of Sampling 1%: What LangChain's raven-1 Trajectory Model Means for Production Eval Loops",
+    "url": "https://dev.to/redlex/evaluating-100-of-agent-trajectories-instead-of-sampling-1-what-langchains-raven-1-trajectory-5556",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-25T23:36:08+08:00",
+    "score": 55.4,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +0.8",
+      "时效 +11.7",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Originally published on Medium.  Most teams judge 1% of agent runs with a frontier model and stay...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 0.0
   },
   {
     "uid": "4f2ac1f041582053",
@@ -459,6 +622,39 @@
     "raw_score": 0.0
   },
   {
+    "uid": "3613c3e45a91e499",
+    "title": "[HN] Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+    "url": "https://github.com/kalaksi/lightkeeper",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-25T20:50:20+08:00",
+    "score": 65.7,
+    "grade": "B",
+    "topic_id": "harness-engineering",
+    "topic_name": "harness 工程与 agent 开发实战",
+    "group": "agent-harness",
+    "angles": [
+      "可复现实验",
+      "上下文预算",
+      "工具契约设计",
+      "沙箱与权限"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 harness 工程与 agent 开发实战 命中 2 词 +19.5",
+      "热度 +1.1",
+      "时效 +11.1",
+      "受众契合 +10.0"
+    ],
+    "snippet": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance to do.<p>Like the ti",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 0.33999999999999997
+  },
+  {
     "uid": "3f218b361509d100",
     "title": "[HN] Show HN: Local RAG – A self-hosted RSS reader with local LLM and MCP support",
     "url": "https://github.com/jillesvangurp/local-rag",
@@ -555,6 +751,38 @@
     "ai": null,
     "first_seen": "2026-12-25",
     "raw_score": 4.5600000000000005
+  },
+  {
+    "uid": "8a203b620e05be9d",
+    "title": "[HN] Bitter Lesson-proof primitives for trustworthy AI agents",
+    "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-25T19:26:48+08:00",
+    "score": 55.0,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +1.2",
+      "时效 +10.8",
+      "受众契合 +10.0"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 0.44
   },
   {
     "uid": "9254e713915c76b9",
@@ -4088,6 +4316,38 @@
     "raw_score": 0.0
   },
   {
+    "uid": "ce6277c3543caafa",
+    "title": "[Dev.to] How to Prevent Infinite Loops and Runaway Execution in Autonomous AI Agents",
+    "url": "https://dev.to/kami_butt_69b922ade8de012/how-to-prevent-infinite-loops-and-runaway-execution-in-autonomous-ai-agents-4h",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-25T05:56:32+08:00",
+    "score": 52.4,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +1.1",
+      "时效 +8.3",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Your agent is not \"autonomous.\" It is a while-loop with a credit card, and if nobody built the exit,...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 1.2
+  },
+  {
     "uid": "ac9be4cbde2df2f5",
     "title": "[HN] Ask HN: Do new languages matter in this age of LLMs?",
     "url": "https://news.ycombinator.com/item?id=51043195",
@@ -4943,6 +5203,39 @@
     "raw_score": 0.44
   },
   {
+    "uid": "af443af899d63858",
+    "title": "[Dev.to] Claude Code email leak: a prompt rule is not a privacy boundary",
+    "url": "https://dev.to/alexr/claude-code-email-leak-a-prompt-rule-is-not-a-privacy-boundary-118l",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-24T16:56:44+08:00",
+    "score": 60.7,
+    "grade": "C",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +0.8",
+      "时效 +6.5",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Claude Code email leak   Your Claude Code prompt holds your account email, with one rule:...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 0.7
+  },
+  {
     "uid": "1d9714cc59c3b830",
     "title": "[HN] Show HN: Wikimile: Pokémon Go for Wikipedia",
     "url": "https://wikimile.com/",
@@ -4973,6 +5266,39 @@
     "ai": null,
     "first_seen": "2026-12-25",
     "raw_score": 4.23
+  },
+  {
+    "uid": "401391bbb15e2aea",
+    "title": "[Dev.to] Turn Your Laptop Into a Server for Your AI Agents",
+    "url": "https://dev.to/lincemathew/turn-your-laptop-into-a-server-for-your-ai-agents-46le",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-24T15:46:51+08:00",
+    "score": 51.6,
+    "grade": "C",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI 编程工具实测 命中 2 词 +10.5",
+      "热度 +0.8",
+      "时效 +6.3",
+      "受众契合 +10.0"
+    ],
+    "snippet": "I use Claude Code every day. It's good at the tasks I give it, but I'm the one who starts each...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 0.5
   },
   {
     "uid": "4e2290c45eca33a3",
@@ -7186,6 +7512,40 @@
     "raw_score": 0.58
   },
   {
+    "uid": "e5a1cd7cf4bddcaa",
+    "title": "[GitHub] Somiona/OpenVibeModel — OH MY MODELLING! Quad-mesh character modeling skills for AI Coding Agents (Claude Code, Codex, Cursor, etc.). Install via npx skills. Work with Blender.",
+    "url": "https://github.com/Somiona/OpenVibeModel",
+    "source_id": "gh-search",
+    "source_name": "gh-search",
+    "tier": "T0",
+    "published_at": "2026-12-14T10:30:14+08:00",
+    "score": 64.8,
+    "grade": "C",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T0 gh-search +20",
+      "赛道 AI 编程工具实测 命中 6 词 +20.0",
+      "热度 +1.8",
+      "时效 +0.1",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "OH MY MODELLING! Quad-mesh character modeling skills for AI Coding Agents (Claude Code, Codex, Cursor, etc.). Install via npx skills. Work with Blender.",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 1.88
+  },
+  {
     "uid": "fd76a488ff3e2b18",
     "title": "[GitHub] NikeSong/desk-harness — SO-101 desk Robot Use Agent harness (Pixi/MuJoCo, multi-LLM console)",
     "url": "https://github.com/NikeSong/desk-harness",
@@ -7827,5 +8187,237 @@
     "ai": null,
     "first_seen": "2026-12-25",
     "raw_score": 10.0
+  },
+  {
+    "uid": "08f348ef32a83402",
+    "title": "[V2EX] [AI Agent 智能体] 业余每天 1 小时，9 个月把开源项目做到 Star 2120 并拿到赞助",
+    "url": "https://www.v2ex.com/t/1267760",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 66.3,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI Agent 命中 3 词 +20.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "MatrixMedia 是一个开源免费的自媒体矩阵发布工具，Electron + Puppeteer，一条视频一键同步到抖音、快手、B 站、头条等八个平台。3 月 21 日第一个 commit，业余每天 1 小时，9 个月后 Star 2120、Fork 340+，12 月还挂上了第一个赞助商。 几个节点： 3 月：Electron 脚手架起步，localStorage 管登录态，简陋得不能再简陋。 4 月：加了 CLI，当时看不出价值，后来成了 AI Agent 接入的地基。 5 月：第一篇文章发出去，带来第一批真实用户；同月上线 MCP Server，成了最早一批支持 MCP 的发布工具。",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "3bfafb5dcee6ab25",
+    "title": "[V2EX] [分享创造] [开源] 微子中枢 v0.7：11 种连接方式全球组网，远程桌面、Web 应用、终端、SSH、文件一处管，AI 工作流所需的应用一键部署",
+    "url": "https://www.v2ex.com/t/1267742",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 66.3,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 4 词 +20.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "微子中枢是一套能全球组网的一体化路由，一个从应用、SSH、终端、文件到远程桌面都管、带精细权限的访问中枢，也是 AI 工作流所需应用的一键部署面板。你在家、在学校、高铁上、飞机上，都能连回自己的电脑，接着用上面的 DeepSeek、Codex、Antigravity、Claude Code 和远程桌面。 链接 GitHub： https://github.com/iffiX/neutrino 国内版： https://cnb.cool/iffi-X/neutrino 主站和安装： https://neutrinohub.net/ 在线演示： https://neutrinohub.net/de",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "cb5050f280f90547",
+    "title": "[V2EX] [OpenAI] Tibo 圣诞 24 小时内给 Codex 连重置两次",
+    "url": "https://www.v2ex.com/t/1267749",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Tibo 刚发推说圣诞这波送两次额度重置，第一轮今天早上刚到，第二轮明天（27 号）早上 8 点前又要重置，太离谱了。 用力蹬啊！！！",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "dea78945ae421caf",
+    "title": "[V2EX] [OpenAI] chatgpt 客户端的 codex 模式，怎么把我的网页对话全合过来了？？",
+    "url": "https://www.v2ex.com/t/1267744",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "？？ 那我没进项目的工程得翻半天",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "6ce12dbd9a6e7da0",
+    "title": "[IT之家] 年初还痛骂 AI 编程：《我的世界》之父 Notch 火速“真香”，推出旗下首款应用 Vibe Coding 的游戏《santasfactory》",
+    "url": "https://www.ithome.com/1/047/796.htm",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 62.3,
+    "grade": "C",
+    "topic_id": "ai-coding",
+    "topic_name": "AI 编程",
+    "group": "ai-coding",
+    "angles": [
+      "真实项目实测",
+      "能力边界",
+      "与人工编码对比"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程 命中 3 词 +20.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "受众契合 +10.0"
+    ],
+    "snippet": "IT之家 12 月 26 日消息，《Minecraft（我的世界）》之父 Notch（Markus Persson）领衔的 Bitshift Entertainment 宣布推出一款免费网页游戏《santasfactory》，本作大部分程序代码利用 Vibe Coding（氛围编程）完成，这也是 Notch 对 AI 技术态度转变后，团队首次公开推出的游戏作品。 IT之家获悉，《santasfactory》自称是对工厂建造游戏《异星工厂》的恶搞作品，采用六边形网格地图设计。玩家将扮演圣诞老人，以第一人称和第三人称视角自由切换的方式开采资源，部署采矿机、加工设备等设施，利用石头、铜、铁等资源建立",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "64b46771b2a34bf1",
+    "title": "[V2EX] [🤖Vibe Coding] AI 写逻辑代码很好，但是做的界面还是不高级。不知道那些那么好看网址是怎么做的？",
+    "url": "https://www.v2ex.com/t/1267764",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 56.8,
+    "grade": "C",
+    "topic_id": "ai-coding",
+    "topic_name": "AI 编程",
+    "group": "ai-coding",
+    "angles": [
+      "真实项目实测",
+      "能力边界",
+      "与人工编码对比"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程 命中 1 词 +10.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "我用的是 Grok Build.模型是 Grok 4.7 High 像 https://zed.dev/ https://spacexsi.com/company https://openai.com/index/surprising-agent-behavior-in-eim1/ 这些页面都高级到极点。真是不知道怎么用 AI 做出来。尤其是 OpenAI 的这个页面，真是高级到五体投地",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "c29ce0efef089af1",
+    "title": "[TechCrunch] 2026 was the year AI pace-quitting became a thing",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+    "source_id": "media-rss",
+    "source_name": "media-rss",
+    "tier": "T2",
+    "published_at": null,
+    "score": 53.5,
+    "grade": "C",
+    "topic_id": "ai-engineering",
+    "topic_name": "AI 工程化",
+    "group": "ai-engineering",
+    "angles": [
+      "架构选型",
+      "评测与回归",
+      "成本与延迟"
+    ],
+    "reasons": [
+      "信源 T2 media-rss +10",
+      "赛道 AI 工程化 命中 1 词 +4.5",
+      "热度 +12.1",
+      "时效 +9.0",
+      "受众契合 +8.9"
+    ],
+    "snippet": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-26",
+    "raw_score": 13.0
   }
 ]
