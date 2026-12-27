@@ -1,5 +1,244 @@
 [
   {
+    "uid": "23678599090be891",
+    "title": "[Dev.to] My Minecraft server template had 0% health: the Java heap was bigger than the container",
+    "url": "https://dev.to/talha_ramzan_3878156fea8c/my-minecraft-server-template-had-0-health-the-java-heap-was-bigger-than-the-container-1hl2",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-28T04:08:40+08:00",
+    "score": 66.6,
+    "grade": "B",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 Java/后端工程师 命中 2 词 +19.5",
+      "热度 +0.8",
+      "时效 +15.0",
+      "受众契合 +7.4"
+    ],
+    "snippet": "I maintain an unofficial Minecraft (Paper) template on Railway. It worked in every test I ran. Then...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 0.0
+  },
+  {
+    "uid": "112a8ad2be1c39f9",
+    "title": "[openai/codex] rust-v0.181.0-alpha.32",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
+    "source_id": "gh-releases",
+    "source_name": "gh-releases",
+    "tier": "T0",
+    "published_at": "2026-12-28T03:07:39+08:00",
+    "score": 90.4,
+    "grade": "A",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T0 gh-releases +20",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +11.2",
+      "时效 +14.7",
+      "含版本号/评测信号 +4",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "",
+    "related": [
+      {
+        "title": "[openai/codex] 0.181.0-alpha.31",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31",
+        "source_name": "gh-releases",
+        "tier": "T0"
+      }
+    ],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 12.0
+  },
+  {
+    "uid": "7ed392a0a4fd4d8e",
+    "title": "[HN] Ask HN: Burned through $500 (codex) plan and $200 plan (Claude)",
+    "url": "https://news.ycombinator.com/item?id=51076754",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-28T02:33:48+08:00",
+    "score": 69.0,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +1.0",
+      "时效 +14.5",
+      "受众契合 +10.0"
+    ],
+    "snippet": "I&#x27;m a software developer of 15 years.  I&#x27;ve worked up and down the stack, from low level firmware development in C, to mobile apps, to react web projects, to backend enterprise java work.  I&#x27;ve &quot;seen it all&quot; except perhaps, game development.<p>I decided to take on building a",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 0.33999999999999997
+  },
+  {
+    "uid": "32217b7d2c7b5c1d",
+    "title": "[HN] Tell HN: Dot refuses to run sudo, lies about reason",
+    "url": "https://news.ycombinator.com/item?id=51076681",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-28T02:26:01+08:00",
+    "score": 61.5,
+    "grade": "C",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 AI 编程工具实测 命中 2 词 +10.5",
+      "热度 +2.6",
+      "时效 +14.5",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Has anyone else run into this issue?<p>Dot suddenly(?) refuses to run sudo on a machine with chatgpt desktop (codex) and Dot on it, but will run sudo on other machines.<p>It first claims this is just a technical limitation with systemd nonewprivileges, but then when I show Dot how to get around this",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 1.95
+  },
+  {
+    "uid": "7353dcea9c4fccbc",
+    "title": "[Dev.to] 10 Months of Local AI in Java: What Actually Works on a JVM CPU (and What Doesn't)",
+    "url": "https://dev.to/viniciusccarvalho/10-months-of-local-ai-in-java-what-actually-works-on-a-jvm-cpu-and-what-doesnt-108o",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-28T02:15:55+08:00",
+    "score": 66.6,
+    "grade": "B",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 Java/后端工程师 命中 4 词 +20.0",
+      "热度 +0.8",
+      "时效 +14.4",
+      "受众契合 +7.4"
+    ],
+    "snippet": "Back in March, about three weeks after I started inference4j, I wrote a short post about getting the...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 0.2
+  },
+  {
+    "uid": "54e8fff0fd7da36f",
+    "title": "[HN] Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
+    "url": "https://news.ycombinator.com/item?id=51076089",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-28T01:28:52+08:00",
+    "score": 53.5,
+    "grade": "C",
+    "topic_id": "ai-general",
+    "topic_name": "人工智能",
+    "group": "model-frontier",
+    "angles": [
+      "技术路线辨析",
+      "一手论文解读",
+      "产业影响"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 人工智能 命中 1 词 +6.0",
+      "热度 +1.1",
+      "时效 +14.2",
+      "受众契合 +8.1"
+    ],
+    "snippet": "A tech investor known for his early stakes in Airbnb and Shopify lists cybersecurity as his top play going into the new year.<p>FirstMark Capital founder and partner Rick Heitzmann has aggressive investments across the space because advancements in artificial intelligence are making it easier and ch",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 0.37
+  },
+  {
+    "uid": "44e30c57dd44f362",
+    "title": "[Dev.to] We Moved Our Production Cloud Off Spring Boot. Here's What Broke.",
+    "url": "https://dev.to/codenameone/we-moved-our-production-cloud-off-spring-boot-heres-what-broke-4m01",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-28T00:02:42+08:00",
+    "score": 66.0,
+    "grade": "B",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 Java/后端工程师 命中 3 词 +20.0",
+      "热度 +0.8",
+      "时效 +13.8",
+      "受众契合 +7.4"
+    ],
+    "snippet": "The Codename One build cloud ran on Spring Boot and GraalVM. It now runs on our own backend, the one we ship to you. The cutover took the site down once, rolled back once and broke a handful of endpoints. Every failure became a fix in the runtime, a ",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 0.0
+  },
+  {
     "uid": "d3a5df6f8b750e5e",
     "title": "[Dev.to] Building Cross-Platform Agents From YAML: A Four-Agent Microsoft Agent Framework Loop on Azure Container Apps",
     "url": "https://dev.to/xbill/building-cross-platform-agents-from-yaml-a-four-agent-microsoft-agent-framework-loop-on-azure-5f18",
@@ -136,6 +375,70 @@
     "ai": null,
     "first_seen": "2026-12-27",
     "raw_score": 0.32
+  },
+  {
+    "uid": "5b5c9499db57b71e",
+    "title": "[Dev.to] Snakes and ladders: why AI agents should earn their autonomy",
+    "url": "https://dev.to/srijithunni7182/snakes-and-ladders-why-ai-agents-should-earn-their-autonomy-380o",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-27T15:23:07+08:00",
+    "score": 55.5,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +0.8",
+      "时效 +11.7",
+      "受众契合 +10.0"
+    ],
+    "snippet": "If you grew up in India, you almost certainly played snakes and ladders. A board of a hundred...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 0.0
+  },
+  {
+    "uid": "2e02c547f5240e52",
+    "title": "[Dev.to] I Thought My App Was Perfect, Then Sentry Helped Me Spot and Fix 5 Problems",
+    "url": "https://dev.to/acoder123/i-thought-my-app-was-perfect-then-sentry-helped-me-spot-and-fix-5-problems-1pf",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-27T15:07:56+08:00",
+    "score": 50.9,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +4.5",
+      "热度 +0.8",
+      "时效 +11.6",
+      "受众契合 +10.0"
+    ],
+    "snippet": "This is a submission for the Sentry Agent Tracing Challenge           What I Built   Nodd is a web...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 0.7
   },
   {
     "uid": "c9d026896e58a0af",
@@ -550,6 +853,38 @@
     "ai": null,
     "first_seen": "2026-12-26",
     "raw_score": 0.6
+  },
+  {
+    "uid": "d8a3ac80f79094ad",
+    "title": "[Dev.to] The refund was approved. My agent told the customer it wasn't.",
+    "url": "https://dev.to/vinimabreu/the-refund-was-approved-my-agent-told-the-customer-it-wasnt-4k8i",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-26T23:35:36+08:00",
+    "score": 52.9,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +1.3",
+      "时效 +8.6",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Dana bought a walking foot for her sewing machine and it didn't fit. She wrote to the shop, my agent...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 1.4
   },
   {
     "uid": "338eef48c2b21de0",
@@ -11130,5 +11465,205 @@
     "ai": null,
     "first_seen": "2026-12-27",
     "raw_score": 11.5
+  },
+  {
+    "uid": "ef49ddc4c90af674",
+    "title": "[Lobsters] ARMing Java: digging into an obscure hardware JVM",
+    "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+    "source_id": "lobsters",
+    "source_name": "lobsters",
+    "tier": "T1",
+    "published_at": null,
+    "score": 70.7,
+    "grade": "B",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T1 lobsters +15",
+      "赛道 Java/后端工程师 命中 4 词 +20.0",
+      "热度 +10.3",
+      "时效 +9.0",
+      "受众契合 +7.4"
+    ],
+    "snippet": "Comments",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 11.0
+  },
+  {
+    "uid": "416598280b7891e6",
+    "title": "[V2EX] [分享创造] 做了一个偷懒摸鱼的 ADE",
+    "url": "https://www.v2ex.com/t/1268020",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 66.3,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 4 词 +20.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "以前用 AI 开发，给它定好了任务之后，它经常遇到权限问题，然后我让他继续帮我做，竟然拒绝我，非要我跑电脑前，有几次我躺床上了又爬起来去处理，远程桌面体验也差。然后就自己做了一个 ADE 吧，自己用了好一段时间了，已经实现 RSI (用它自己开发它自己) 后面还补充了新功能，比如远程浏览器，还有侧边栏打开的标签和手机同步。codex 和 claude code 的订阅也可以一起用了。 现在还没有 App 用 PWA 替代，体验我觉得已经有 7-8 成了。 端到端加密+开源+支持自建网关/中转 全免费，求体验，求反馈，求 github star 官网： https://veynode.com/ ",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "a7d12b4f64bb4a34",
+    "title": "[V2EX] [OpenAI] 给 Codex 做了个查符号的 Skill，为什么 ⑳ 的下一个字符是 ⑴？",
+    "url": "https://www.v2ex.com/t/1268026",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "给讲义排题号，已经写到 ⑳ 了，想让 Codex 直接补到 ㊿，要求是粘到文档里还能编辑，每个编号只占一个 Unicode 码位。 这里有个挺适合测 Skill 的小坑。⑳ 是 U+2473，紧接着的 U+2474 是 ⑴。要拿到 ㉑ 得跳到 U+3251，到 ㉟ 后又要跳一次，㊱ 在 U+32B1。 我把常用的符号表和取区间的方法写进了 SymboPop 的 SKILL.md 。常用的几组在本地就能查，不用配 API Key。装好后可以在 Codex 里试这句： $symbopop 给我 19 到 22 和 34 到 37 的带圈数字，每组一行，只要字符。 两个断点都能测到，预期是： ⑲⑳㉑",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "e4bb515a3d5dddcb",
+    "title": "[V2EX] [分享创造] 我把 TanStack Query 写进了 Go 语言，开源了一个零依赖的查询库 soroi",
+    "url": "https://www.v2ex.com/t/1268016",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 62.8,
+    "grade": "C",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 3 词 +16.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "GitHub： https://github.com/Waterkyuu/soroi 之前在用 Go 写一个本地 AI Agent 桌面应用，需要获取 Codex、OpenCode 等本地 Agent 支持的模型列表。 每次获取都需要启动相应的进程，等初始化完成后才能拿到模型列表，整个过程大概需要 3～4 秒。 另外还需要从 models.dev 获取各个自定义服务商的模型信息，以及扫描用户本地安装的所有 IDE，方便直接使用指定的 IDE 打开项目，这些数据其实很少发生变化。 用户可能一分钟内打开十次模型选择器，但是模型列表可能几个星期都不会变化。每天打开几十次项目，可能几个月才会安装或者卸",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "ee7dbe58634772cf",
+    "title": "[TechCrunch] Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+    "source_id": "media-rss",
+    "source_name": "media-rss",
+    "tier": "T2",
+    "published_at": null,
+    "score": 59.1,
+    "grade": "C",
+    "topic_id": "ai-engineering",
+    "topic_name": "AI 工程化",
+    "group": "ai-engineering",
+    "angles": [
+      "架构选型",
+      "评测与回归",
+      "成本与延迟"
+    ],
+    "reasons": [
+      "信源 T2 media-rss +10",
+      "赛道 AI 工程化 命中 1 词 +10.5",
+      "热度 +11.7",
+      "时效 +9.0",
+      "受众契合 +8.9"
+    ],
+    "snippet": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 12.5
+  },
+  {
+    "uid": "6348ca6a72e366db",
+    "title": "[V2EX] [程序员] XXL-AI 演示站点，请勿攻击",
+    "url": "https://www.v2ex.com/t/1268027",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 56.8,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI Agent 命中 2 词 +10.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "1.简介 XXL-AI 是一个「 云本结合 」的 AI Agent 开发平台，提供两种同源同品牌、能力互补的交付形态，可按团队规模与使用场景独立选用，也可组合使用： 云版 ：B/S Web 应用。以 Agent 编排为中枢，标准化扩展「MCP + SKILL + RAG」，配套多供应商、空间隔离、RBAC 权限与流式对话等工程化底座，可快速构建并一键发布 Agent。开源、开箱即用，支持集群部署与生产落地。 本地版 ：跨平台桌面客户端：面向个人的本地工作台，围绕本机项目目录提供对话、文件读写、终端命令、Git 审核与文件 / 浏览器工具面板等能力；支持多 Agent 编排、项目记忆，安装即用、",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 10.0
   }
 ]
