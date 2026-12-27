@@ -1,5 +1,79 @@
 [
   {
+    "uid": "c9d026896e58a0af",
+    "title": "[openai/codex] rust-v0.181.0-alpha.28",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28",
+    "source_id": "gh-releases",
+    "source_name": "gh-releases",
+    "tier": "T0",
+    "published_at": "2026-12-27T15:00:49+08:00",
+    "score": 90.4,
+    "grade": "A",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T0 gh-releases +20",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +11.2",
+      "时效 +14.7",
+      "含版本号/评测信号 +4",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "",
+    "related": [
+      {
+        "title": "[openai/codex] 0.181.0-alpha.27",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.27",
+        "source_name": "gh-releases",
+        "tier": "T0"
+      }
+    ],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 12.0
+  },
+  {
+    "uid": "7adf30508131e04a",
+    "title": "[HN] Ask HN: How would we know if AI agents are posting on HN disguised as humans?",
+    "url": "https://news.ycombinator.com/item?id=51070265",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-27T12:17:39+08:00",
+    "score": 58.4,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +1.4",
+      "时效 +14.0",
+      "受众契合 +10.0"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 0.69
+  },
+  {
     "uid": "6f8ddff015158af7",
     "title": "[openai/codex] rust-v0.181.0-alpha.26",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.26",
@@ -176,6 +250,38 @@
     "ai": null,
     "first_seen": "2026-12-26",
     "raw_score": 0.0
+  },
+  {
+    "uid": "6c0435e6a30727f1",
+    "title": "[Dev.to] Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens",
+    "url": "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-27T02:11:13+08:00",
+    "score": 53.5,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +4.5",
+      "热度 +3.5",
+      "时效 +11.5",
+      "受众契合 +10.0"
+    ],
+    "snippet": "This is a submission for the Sentry Agent Tracing Challenge  A phone photo of one homework page costs...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 3.8
   },
   {
     "uid": "4cbfc6ec65be7317",
@@ -5839,6 +5945,38 @@
     "raw_score": 3.0
   },
   {
+    "uid": "e211aad85b12cac5",
+    "title": "[Dev.to] Three errors were my safety check refusing me. The attack had zero.",
+    "url": "https://dev.to/mohit_goyal/three-errors-were-my-safety-check-refusing-me-the-attack-had-zero-5ea1",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-24T23:53:08+08:00",
+    "score": 43.6,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +4.5",
+      "热度 +0.8",
+      "时效 +4.4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "This is a submission for the Sentry Agent Tracing Challenge  I wrote a safety check so that text from...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 0.6
+  },
+  {
     "uid": "bec60a481e3f84c3",
     "title": "[Dev.to] Frontier Coding at 1/24th the Cost? How Mistral 5 Nano and Flash Change Agent Routing",
     "url": "https://dev.to/redlex/frontier-coding-at-124th-the-cost-how-mistral-5-nano-and-flash-change-agent-routing-1gd5",
@@ -10282,6 +10420,174 @@
       "受众契合 +10.0"
     ],
     "snippet": "大家好，我们是加拿大温哥华的一个小创业团队，做了个 Mac 出租的网站，叫三万主机，来这里打个广告，也想听听意见。 机器是实体 Mac mini，不是虚拟机，一台只租给一个人，给管理员账户，想装什么自己装。 机器接的是住宅宽带，SSH、屏幕共享和网易 UU 远程都能连。 最低配 16G + 256G，每月 139 美元，没有开通费，如果你使用 Claude/Codex 不太稳定，可以来试试我们的服务。 价格和配置： 30000.cn 有问题直接在帖子里问，我来回复。",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "4ee02a602dfe3454",
+    "title": "[V2EX] [分享创造] 开源了一个移动端优先的 GLSL 离线着色器分析服务（支持 Mali / Adreno / AMD，可用于给 AI Agent 提供真实 GPU 性能反馈）",
+    "url": "https://www.v2ex.com/t/1267925",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI Agent 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "最近整理并开源了一个小工具： Shader Offline Compiler Server 。 仓库地址： https://github.com/deepkolos/shader-offline-compiler-server 为什么做这个？ 平时做图形/移动端渲染开发，优化 Shader 经常要在几个厂商的离线编译器之间来回切换（Arm Mali Offline Compiler、Qualcomm Adreno AOC、AMD RGA），不同平台配置 Wine、命令行参数和解析报告都很琐碎。 另一个很实际的场景是 AI Agent 辅助优化移动端 Shader ：现在经常会让 Agent 根",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "31147acff3542f5b",
+    "title": "[IT之家] 马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型",
+    "url": "https://www.ithome.com/1/048/139.htm",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 59.5,
+    "grade": "C",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 大模型更新迭代测评 命中 2 词 +15.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +8.1"
+    ],
+    "snippet": "IT之家 12 月 27 日消息，埃隆 · 马斯克（Elon Musk）于当地时间 12 月 26 日晚（北京时间 12 月 27 日）在 X 平台连续回复互动时，进一步披露了下一代 AI 模型 Grok 4.8 的最新基准对比与研发进展。 Epic Games 首席执行官蒂姆 · 斯威尼（Tim Sweeney）在 X 平台转发了一则有关谷歌“Gemini 4 Neon 2 泄露基准测试”的帖子，并表示很高兴看到 Gemini Neon 排名上升，期待下一代 Grok 模型很快也能在榜单上跃升。马斯克随后回复称：“ Grok 4.8 在多项基准测试中已经超越了 Neon，但如果 Neon 2",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "ea88eb9f2a11cacf",
+    "title": "[InfoQ] Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
+    "url": "https://www.infoq.com/news/2026/12/claude-local-machine",
+    "source_id": "media-rss",
+    "source_name": "media-rss",
+    "tier": "T2",
+    "published_at": null,
+    "score": 58.3,
+    "grade": "C",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T2 media-rss +10",
+      "赛道 大模型更新迭代测评 命中 1 词 +10.5",
+      "热度 +11.7",
+      "时效 +9.0",
+      "受众契合 +8.1"
+    ],
+    "snippet": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root image only triggers a rebuild. Natili recommends extracting session outputs and configurations before r",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 12.5
+  },
+  {
+    "uid": "79f30d88655f89d1",
+    "title": "[V2EX] [Claude] 总结一下 claude 被封后，这半个月的损失",
+    "url": "https://www.v2ex.com/t/1267951",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 56.8,
+    "grade": "C",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 2 词 +10.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "1.claude 订阅费还有 3 周，大概 150U 被没收； 2.买了 gpt 订阅 500U； 3.minimax,订阅费 469R; 4.自己开一个账号 20U； 5.找印尼小哥，90U； 6.找韩国 KYC50R。 7.接码平台，5U 左右吧。 8.Cursor 内充值 500U 的 API。 合计 8940。 关键，还没恢复。 我只能说，现在能有个稳定的 claude 号，且行且珍惜吧。",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "9b9a6b4a5874dea7",
+    "title": "[V2EX] [分享创造] 有了 agent，感觉 esp32 这种小板子是真好玩啊",
+    "url": "https://www.v2ex.com/t/1267930",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 56.8,
+    "grade": "C",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 2 词 +10.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "最近折腾了几个 esp32 的小板子，简单分享一下折腾的几个事 自己本身没有太多嵌入式基础，但感觉有了 agent，似乎人人都可能可以做点有意思的东西 第一个事是之前在网上买的 01studio 的四轴飞行器把陀螺仪似乎搞坏了，后来直接从淘宝上买了墨水屏，用 codex 把它的主板改造成了墨水屏的控制器，上面会有一个网页，连上它的热点后可以上传图片，设置文字什么的，放在电脑附近，有时候换换照片挺有趣的 第二个事是之前买过一个 folotoy 米兔的改造主板，它之前的部署方不太喜欢，而且似乎现在也不更新了，于是用 codex 把它的系统直接换了，改造成一个智能助理，给孩子用来对话，网关跑在本地 ",
     "related": [],
     "collision": null,
     "ai": null,
