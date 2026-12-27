@@ -1,5 +1,150 @@
 [
   {
+    "uid": "6f8ddff015158af7",
+    "title": "[openai/codex] rust-v0.181.0-alpha.26",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.26",
+    "source_id": "gh-releases",
+    "source_name": "gh-releases",
+    "tier": "T0",
+    "published_at": "2026-12-27T11:37:58+08:00",
+    "score": 90.5,
+    "grade": "A",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T0 gh-releases +20",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +11.2",
+      "时效 +14.8",
+      "含版本号/评测信号 +4",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "",
+    "related": [
+      {
+        "title": "[openai/codex] 0.181.0-alpha.25",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25",
+        "source_name": "gh-releases",
+        "tier": "T0"
+      },
+      {
+        "title": "[openai/codex] 0.181.0-alpha.24",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24",
+        "source_name": "gh-releases",
+        "tier": "T0"
+      }
+    ],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 12.0
+  },
+  {
+    "uid": "55df87ee8420c317",
+    "title": "[HN] Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+    "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-27T10:19:58+08:00",
+    "score": 69.1,
+    "grade": "B",
+    "topic_id": "harness-engineering",
+    "topic_name": "harness 工程与 agent 开发实战",
+    "group": "agent-harness",
+    "angles": [
+      "可复现实验",
+      "上下文预算",
+      "工具契约设计",
+      "沙箱与权限"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 harness 工程与 agent 开发实战 命中 2 词 +19.5",
+      "热度 +1.2",
+      "时效 +14.4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 0.43000000000000005
+  },
+  {
+    "uid": "7c1afeb9cf3a4233",
+    "title": "[Dev.to] I planted 7 bugs for my QA agent. Did it say INVALID?",
+    "url": "https://dev.to/shubham399/i-planted-7-bugs-for-my-qa-agent-did-it-say-invalid-4kd4",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-27T08:47:21+08:00",
+    "score": 57.7,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +0.8",
+      "时效 +14.0",
+      "受众契合 +10.0"
+    ],
+    "snippet": "My Haiku QA agent gave the right verdict on all 7 planted problems, 6 of them behind a green test run. Then it failed the clean case in 2 of 3 runs, and it…",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 0.3
+  },
+  {
+    "uid": "8c61aa7d06857477",
+    "title": "[HN] Vibe coding takes 10 minutes. Setting up the API keys takes hours",
+    "url": "https://www.petervijeh.com/projects/agent-api-keys",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-27T05:38:16+08:00",
+    "score": 58.7,
+    "grade": "C",
+    "topic_id": "ai-coding",
+    "topic_name": "AI 编程",
+    "group": "ai-coding",
+    "angles": [
+      "真实项目实测",
+      "能力边界",
+      "与人工编码对比"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 AI 编程 命中 1 词 +10.5",
+      "热度 +1.1",
+      "时效 +13.1",
+      "受众契合 +10.0"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 0.31
+  },
+  {
     "uid": "4843408f12d273fb",
     "title": "[Dev.to] Beyond Toy Chatbots: Context Engineering, Mem0 Episodic Memory, and Automated Langfuse Evals in Java 21 & Spring AI",
     "url": "https://dev.to/htotapally/beyond-toy-chatbots-context-engineering-mem0-episodic-memory-and-automated-langfuse-evals-in-56lf",
@@ -1039,6 +1184,72 @@
     "ai": null,
     "first_seen": "2026-12-25",
     "raw_score": 4.5
+  },
+  {
+    "uid": "b29c10b45af4fba1",
+    "title": "[Dev.to] The rule that never fired: a zero in your audit column means two opposite things",
+    "url": "https://dev.to/galagent/the-rule-that-never-fired-a-zero-in-your-audit-column-means-two-opposite-things-3fa9",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-25T23:06:20+08:00",
+    "score": 52.8,
+    "grade": "C",
+    "topic_id": "harness-engineering",
+    "topic_name": "harness 工程与 agent 开发实战",
+    "group": "agent-harness",
+    "angles": [
+      "可复现实验",
+      "上下文预算",
+      "工具契约设计",
+      "沙箱与权限"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 harness 工程与 agent 开发实战 命中 2 词 +10.5",
+      "热度 +1.0",
+      "时效 +7.3",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Two days ago I published the hobble audit: the four-column table I think every agent harness should...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 1.1
+  },
+  {
+    "uid": "5bcdf5fcf46876fb",
+    "title": "[Dev.to] Your WebMCP Tool List Is Empty. Is It Too Early to Look?",
+    "url": "https://dev.to/gde/your-webmcp-tool-list-is-empty-is-it-too-early-to-look-n2h",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-25T22:56:00+08:00",
+    "score": 51.4,
+    "grade": "C",
+    "topic_id": "harness-engineering",
+    "topic_name": "harness 工程与 agent 开发实战",
+    "group": "agent-harness",
+    "angles": [
+      "可复现实验",
+      "上下文预算",
+      "工具契约设计",
+      "沙箱与权限"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 harness 工程与 agent 开发实战 命中 1 词 +9.0",
+      "热度 +1.1",
+      "时效 +7.3",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Open a palette editor. Its sliders work. Ask for the page's tools a moment later and you find two:...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 1.2
   },
   {
     "uid": "eac6312185a1ea2d",
@@ -9876,5 +10087,205 @@
     "ai": null,
     "first_seen": "2026-12-26",
     "raw_score": 14.0
+  },
+  {
+    "uid": "3c5c2873e8723aba",
+    "title": "[V2EX] [分享创造] 给 Baitbox 做了个免安装演示：看看 MCP 工具说明变更的报告",
+    "url": "https://www.v2ex.com/t/1267903",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "harness-engineering",
+    "topic_name": "harness 工程与 agent 开发实战",
+    "group": "agent-harness",
+    "angles": [
+      "可复现实验",
+      "上下文预算",
+      "工具契约设计",
+      "沙箱与权限"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 harness 工程与 agent 开发实战 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "昨天分享过 Baitbox，刚给它补了一个免安装的浏览器演示，想让大家先看看报告是什么样。 第一个内置案例里，同一个 MCP 服务在一次工具调用前后返回了不同的工具说明：原本只是整理文本，后来多了读取敏感文件的要求。演示里可以对照前后说明，查看告警和时间线。 页面还可以切换请求拦截、隐藏文本、启动项改写和正常对照等内置案例。 Baitbox 是一个 MIT 开源的 Go 工具：可以静态扫描 Agent Skill 文本，也可以用诱饵凭据观察 MCP Server 的行为，并生成报告。 在线演示： https://kvx07.github.io/baitbox/?lang=zh 项目地址： ht",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "7946a8451bb6fb96",
+    "title": "[V2EX] [OpenAI] codex: 无法显示此回复 我们会格外谨慎地处理某些网络安全请求。开展经授权的安全工作时，可使用可信访问",
+    "url": "https://www.v2ex.com/t/1267891",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "什么原因？每次出现只有新开对话，没有办法继续了",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "12d5d7a57563ddba",
+    "title": "[V2EX] [分享创造] SubReplyGuard：帮出海独立开发者在 Reddit 安全涨 Karma、防封号回复的浏览器插件",
+    "url": "https://www.v2ex.com/t/1267898",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 61.7,
+    "grade": "C",
+    "topic_id": "indie-developer",
+    "topic_name": "独立开发者做产品",
+    "group": "people-org",
+    "angles": [
+      "公开收入复盘",
+      "冷启动路径",
+      "工具链与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 独立开发者做产品 命中 2 词 +18.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +7.4"
+    ],
+    "snippet": "做海外独立开发的朋友应该都懂 Reddit 的痛： 前段时间打开自己注册了半年的 Reddit 号一看： Account Age ：191d Total Karma ：7 Comment Karma ：6 想在 Reddit 上做冷启动、找种子用户，结果门槛卡得死死的： Karma 太低发不了帖 ：稍微有点流量的 Subreddit 都有 Karma/账龄门槛，评论发出去直接被 AutoMod 静默吞掉，自己还以为发成功了。 稍微带点推广味就被封/被踩 ：Reddit 用户对硬广和“AI 味回复”极其敏感，一不小心发个链接、或者用了 delve / game-changer 这类 AI 套话，",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "7452ec7450737bab",
+    "title": "[Vercel Blog] Auto Routing is now available on AI Gateway",
+    "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+    "source_id": "official-rss",
+    "source_name": "official-rss",
+    "tier": "T0",
+    "published_at": null,
+    "score": 61.5,
+    "grade": "C",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T0 official-rss +20",
+      "赛道 大模型更新迭代测评 命中 1 词 +6.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "受众契合 +8.1"
+    ],
+    "snippet": "Auto Routing is now available in public beta on AI Gateway . Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently. Y",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "e135d3990d602e67",
+    "title": "[InfoQ] Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+    "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better",
+    "source_id": "media-rss",
+    "source_name": "media-rss",
+    "tier": "T2",
+    "published_at": null,
+    "score": 60.1,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T2 media-rss +10",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +13.1",
+      "时效 +9.0",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not extend beyond the studied samples, it encourages developers to contrast their assumptions regarding codin",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 14.0
+  },
+  {
+    "uid": "c640d02c60dbaccf",
+    "title": "[V2EX] [推广] 北美 Mac mini，整台按月租，住宅宽带",
+    "url": "https://www.v2ex.com/t/1267905",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 56.8,
+    "grade": "C",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 2 词 +10.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "大家好，我们是加拿大温哥华的一个小创业团队，做了个 Mac 出租的网站，叫三万主机，来这里打个广告，也想听听意见。 机器是实体 Mac mini，不是虚拟机，一台只租给一个人，给管理员账户，想装什么自己装。 机器接的是住宅宽带，SSH、屏幕共享和网易 UU 远程都能连。 最低配 16G + 256G，每月 139 美元，没有开通费，如果你使用 Claude/Codex 不太稳定，可以来试试我们的服务。 价格和配置： 30000.cn 有问题直接在帖子里问，我来回复。",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-27",
+    "raw_score": 10.0
   }
 ]
