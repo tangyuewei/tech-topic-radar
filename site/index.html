@@ -3,89 +3,431 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>技术热点选题雷达</title>
+<meta name="color-scheme" content="dark">
+<title>TECH TOPIC RADAR · 技术热点选题雷达</title>
 <style>
-:root{--bg:#f7f8fa;--card:#fff;--fg:#1f2329;--muted:#646a73;--line:#e5e6eb;--a:#d93026;--b:#d97706;--c:#8f959e;--accent:#1f6feb}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
-header{background:var(--card);border-bottom:1px solid var(--line);padding:20px 28px}
-h1{margin:0 0 6px;font-size:22px}.sub{color:var(--muted);font-size:13px}
-main{max-width:1180px;margin:0 auto;padding:24px 20px 60px}
-.bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px;align-items:center}
-input,select{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px;font-size:14px;color:var(--fg)}
-input{flex:1;min-width:220px}
-.stats{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 18px;min-width:120px}
-.stat b{display:block;font-size:22px}.stat span{color:var(--muted);font-size:12px}
-.list{display:grid;gap:12px}
-.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
-.item:hover{border-color:#c9cdd4}
-.top{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
-.title{font-size:16px;font-weight:600;text-decoration:none;color:var(--fg)}
-.title:hover{color:var(--accent)}
-.badge{font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap}
-.gA{background:#fdeceb;color:var(--a)}.gB{background:#fef3e0;color:var(--b)}.gC{background:#f2f3f5;color:var(--c)}
-.meta{color:var(--muted);font-size:12px;margin-top:8px;display:flex;gap:12px;flex-wrap:wrap}
-.snippet{color:var(--muted);font-size:13px;margin-top:8px}
-.reasons{font-size:12px;color:var(--muted);margin-top:6px}
-.empty{text-align:center;color:var(--muted);padding:50px}
-footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
-a{color:var(--accent)}
+:root{
+  --bg:#070b10;--bg2:#0b121a;--panel:#0e1721;--panel2:#121e2b;
+  --line:#1d2e3e;--line2:#2b4356;
+  --fg:#e6f1f4;--muted:#7d97a8;--dim:#4e6b7d;
+  --green:#39ff9e;--cyan:#3ce7ff;--amber:#ffb347;--red:#ff5f6d;
+  --mono:ui-monospace,"SF Mono","JetBrains Mono","Cascadia Code",Menlo,Consolas,monospace;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--fg);font:14px/1.65 var(--sans);background:
+  radial-gradient(900px 500px at 82% -8%,rgba(57,255,158,.10),transparent 62%),
+  radial-gradient(700px 420px at 8% 12%,rgba(60,231,255,.07),transparent 60%),
+  linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);
+  background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.22;
+  background-image:linear-gradient(rgba(60,231,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(60,231,255,.06) 1px,transparent 1px);
+  background-size:44px 44px;mask-image:linear-gradient(180deg,#000 0%,transparent 72%)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:99;opacity:.035;
+  background:repeating-linear-gradient(0deg,#fff 0 1px,transparent 1px 3px)}
+.wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:0 22px 70px}
+a{color:inherit}
+button,input,select{font:inherit}
+
+/* ---- HUD HEADER ---- */
+.hud{position:relative;margin:0 -22px 26px;padding:20px 0 0;border-bottom:1px solid var(--line);overflow:hidden}
+.hud::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;
+  background:linear-gradient(90deg,transparent,var(--green),var(--cyan),transparent);opacity:.55}
+.statusline{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font:11px/1 var(--mono);
+  letter-spacing:.14em;color:var(--green);text-transform:uppercase;margin-bottom:22px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green);animation:pulse 2.2s infinite}
+.statusline .sep{color:var(--dim)}
+.statusline .right{margin-left:auto;color:var(--muted)}
+.hero{display:grid;grid-template-columns:minmax(0,1.35fr) 190px minmax(240px,.85fr);gap:26px;align-items:center;padding-bottom:30px}
+.eyebrow{font:11px/1.4 var(--mono);letter-spacing:.24em;color:var(--cyan);text-transform:uppercase;margin-bottom:10px}
+h1{margin:0;font-size:clamp(30px,4.2vw,50px);line-height:1.08;letter-spacing:-.02em;font-weight:800}
+h1 em{font-style:normal;color:var(--green);text-shadow:0 0 26px rgba(57,255,158,.32)}
+.tagline{margin:12px 0 0;color:var(--muted);font-size:13.5px;letter-spacing:.02em}
+.tagline code{font-family:var(--mono);color:var(--cyan);background:rgba(60,231,255,.08);padding:1px 6px;border-radius:4px}
+.hero-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.chip{font:11px/1 var(--mono);color:var(--muted);border:1px solid var(--line2);padding:6px 9px;border-radius:4px;background:rgba(14,23,33,.8)}
+.chip b{color:var(--fg);font-weight:600}
+
+/* radar disc */
+.radar{position:relative;width:176px;height:176px;margin:0 auto;border-radius:50%;
+  border:1px solid rgba(57,255,158,.45);background:radial-gradient(circle,rgba(57,255,158,.10) 0%,rgba(7,11,16,.9) 70%);
+  box-shadow:0 0 0 8px rgba(57,255,158,.03),0 0 34px rgba(57,255,158,.14),inset 0 0 28px rgba(57,255,158,.08)}
+.radar::before,.radar::after{content:"";position:absolute;inset:0;border-radius:50%;
+  border:1px solid rgba(57,255,158,.18);transform:scale(.66)}
+.radar::after{transform:scale(.33)}
+.radar .cross-h,.radar .cross-v{position:absolute;background:rgba(57,255,158,.16)}
+.radar .cross-h{left:0;right:0;top:50%;height:1px}.radar .cross-v{top:0;bottom:0;left:50%;width:1px}
+.radar .sweep{position:absolute;inset:0;border-radius:50%;
+  background:conic-gradient(from 0deg,rgba(57,255,158,.42) 0deg,rgba(57,255,158,.08) 38deg,transparent 74deg,transparent 360deg);
+  animation:spin 5.5s linear infinite}
+.radar .blip{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--green);
+  box-shadow:0 0 10px var(--green),0 0 20px var(--green);animation:blink 3s ease-in-out infinite}
+.radar .blip.amber{background:var(--amber);box-shadow:0 0 10px var(--amber)}
+.radar .core{position:absolute;left:50%;top:50%;width:7px;height:7px;transform:translate(-50%,-50%);
+  border-radius:50%;background:#fff;box-shadow:0 0 12px var(--green)}
+.radar-caption{text-align:center;font:10px/1 var(--mono);letter-spacing:.18em;color:var(--dim);margin-top:8px}
+
+/* telemetry */
+.telemetry{border:1px solid var(--line);background:linear-gradient(145deg,rgba(14,23,33,.9),rgba(7,11,16,.7));
+  border-radius:8px;padding:16px 18px;position:relative}
+.telemetry::before,.telemetry::after{content:"";position:absolute;width:10px;height:10px;border-color:var(--green)}
+.telemetry::before{left:-1px;top:-1px;border-left:2px solid;border-top:2px solid}
+.telemetry::after{right:-1px;bottom:-1px;border-right:2px solid;border-bottom:2px solid}
+.t-head{display:flex;justify-content:space-between;font:10px/1 var(--mono);letter-spacing:.16em;color:var(--dim);text-transform:uppercase;margin-bottom:12px}
+.t-bar{display:flex;height:9px;gap:2px;border-radius:3px;overflow:hidden;background:#0a1118}
+.t-bar i{display:block;height:100%;transition:width .5s}
+.t-bar .ga{background:var(--green);box-shadow:0 0 10px rgba(57,255,158,.6)}
+.t-bar .gb{background:var(--amber)}
+.t-bar .gc{background:#3b5568}
+.t-legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:11px;font:11px/1 var(--mono);color:var(--muted)}
+.t-legend span{display:flex;align-items:center;gap:5px}
+.t-legend b{display:inline-block;width:7px;height:7px;border-radius:2px}
+.t-sub{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font:11px/1.5 var(--mono);color:var(--muted)}
+.t-sub b{color:var(--cyan)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:20px}
+.stat{position:relative;border:1px solid var(--line);background:rgba(14,23,33,.72);border-radius:8px;padding:14px 16px;overflow:hidden}
+.stat::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--cyan);opacity:.7}
+.stat.s-a::before{background:var(--green)}.stat.s-b::before{background:var(--amber)}.stat.s-t0::before{background:var(--cyan)}
+.stat .label{font:10px/1 var(--mono);letter-spacing:.16em;color:var(--dim);text-transform:uppercase}
+.stat .num{font:700 30px/1.2 var(--mono);margin-top:6px;letter-spacing:-.03em}
+.stat.s-a .num{color:var(--green)}.stat.s-b .num{color:var(--amber)}.stat.s-t0 .num{color:var(--cyan)}
+.stat .hint{font:11px/1 var(--mono);color:var(--muted);margin-top:5px}
+
+/* console */
+.console{border:1px solid var(--line2);background:linear-gradient(180deg,rgba(18,30,43,.92),rgba(11,18,26,.92));
+  border-radius:8px;padding:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;
+  box-shadow:0 12px 40px rgba(0,0,0,.3);margin-bottom:18px}
+.search{position:relative;flex:1 1 280px;min-width:220px}
+.search input{width:100%;background:#070d14;border:1px solid var(--line2);border-radius:6px;
+  color:var(--fg);padding:10px 54px 10px 34px;font:13px/1.4 var(--mono);outline:none;transition:border-color .2s,box-shadow .2s}
+.search input:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(57,255,158,.10)}
+.search input::placeholder{color:var(--dim)}
+.search .icon{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:var(--green);font:13px var(--mono)}
+.search kbd{position:absolute;right:10px;top:50%;transform:translateY(-50%);font:10px/1 var(--mono);
+  color:var(--dim);border:1px solid var(--line2);border-radius:3px;padding:3px 5px}
+.pills{display:flex;gap:4px;background:#070d14;border:1px solid var(--line2);border-radius:6px;padding:3px}
+.pill{background:transparent;border:0;color:var(--muted);font:11px/1 var(--mono);letter-spacing:.06em;
+  padding:7px 11px;border-radius:4px;cursor:pointer;transition:.18s}
+.pill:hover{color:var(--fg)}
+.pill.active{background:rgba(57,255,158,.14);color:var(--green);box-shadow:inset 0 0 0 1px rgba(57,255,158,.35)}
+select{background:#070d14;border:1px solid var(--line2);border-radius:6px;color:var(--fg);
+  padding:9px 10px;font:12px/1.2 var(--mono);outline:none;cursor:pointer;max-width:180px}
+select:focus{border-color:var(--cyan)}
+.console .count{margin-left:auto;font:11px/1 var(--mono);color:var(--muted);white-space:nowrap}
+.console .count b{color:var(--green)}
+
+/* results */
+.section-head{display:flex;align-items:center;gap:10px;margin:0 0 12px;font:11px/1 var(--mono);
+  letter-spacing:.18em;color:var(--dim);text-transform:uppercase}
+.section-head::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line2),transparent)}
+.list{display:grid;gap:10px}
+.signal{display:grid;grid-template-columns:76px minmax(0,1fr);border:1px solid var(--line);
+  background:linear-gradient(100deg,rgba(14,23,33,.88),rgba(11,18,26,.78));border-radius:8px;
+  overflow:hidden;transition:border-color .2s,transform .2s,box-shadow .2s;animation:rise .45s both}
+.signal:hover{border-color:var(--line2);transform:translateX(3px);box-shadow:0 8px 28px rgba(0,0,0,.35),0 0 0 1px rgba(57,255,158,.08)}
+.signal.grade-A{border-left:2px solid var(--green)}
+.signal.grade-B{border-left:2px solid var(--amber)}
+.signal.grade-C{border-left:2px solid #3b5568}
+.rail{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+  border-right:1px solid var(--line);background:rgba(7,11,16,.55)}
+.rail .score{font:700 21px/1 var(--mono);letter-spacing:-.04em}
+.grade-A .rail .score{color:var(--green);text-shadow:0 0 14px rgba(57,255,158,.35)}
+.grade-B .rail .score{color:var(--amber)}
+.grade-C .rail .score{color:var(--muted)}
+.rail .g{font:700 11px/1 var(--mono);padding:3px 7px;border-radius:3px;letter-spacing:.1em}
+.grade-A .rail .g{background:rgba(57,255,158,.14);color:var(--green)}
+.grade-B .rail .g{background:rgba(255,179,71,.14);color:var(--amber)}
+.grade-C .rail .g{background:rgba(125,151,168,.12);color:var(--muted)}
+.body{padding:13px 16px 12px;min-width:0}
+.title-row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.title{font-size:15px;font-weight:700;line-height:1.45;text-decoration:none;color:var(--fg);transition:color .18s}
+.title:hover{color:var(--green)}
+.tier{font:700 10px/1 var(--mono);padding:4px 7px;border-radius:3px;white-space:nowrap;letter-spacing:.08em;flex:none}
+.t0{background:rgba(57,255,158,.13);color:var(--green);border:1px solid rgba(57,255,158,.3)}
+.t1{background:rgba(60,231,255,.12);color:var(--cyan);border:1px solid rgba(60,231,255,.28)}
+.t2{background:rgba(255,179,71,.12);color:var(--amber);border:1px solid rgba(255,179,71,.26)}
+.t3{background:rgba(125,151,168,.12);color:var(--muted);border:1px solid var(--line2)}
+.meta{display:flex;gap:8px 14px;flex-wrap:wrap;margin-top:7px;font:11px/1.5 var(--mono);color:var(--muted)}
+.meta .tag{color:var(--cyan)}
+.meta .collision{color:var(--red)}
+.snippet{margin:8px 0 0;color:#9fb4c2;font-size:12.5px;line-height:1.6;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meter{height:3px;background:#0a1118;border-radius:2px;margin-top:10px;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:2px}
+.grade-A .meter i{background:linear-gradient(90deg,rgba(57,255,158,.25),var(--green))}
+.grade-B .meter i{background:linear-gradient(90deg,rgba(255,179,71,.2),var(--amber))}
+.grade-C .meter i{background:#3b5568}
+.intel{margin-top:9px}
+.intel summary{cursor:pointer;list-style:none;font:11px/1 var(--mono);color:var(--dim);letter-spacing:.08em;user-select:none}
+.intel summary::-webkit-details-marker{display:none}
+.intel summary::before{content:"▸ ";color:var(--cyan)}
+.intel[open] summary::before{content:"▾ "}
+.intel summary:hover{color:var(--cyan)}
+.intel-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:9px;padding:10px 12px;
+  background:rgba(7,11,16,.65);border:1px dashed var(--line2);border-radius:6px;font:11.5px/1.6 var(--mono);color:var(--muted)}
+.intel-grid h4{margin:0 0 5px;font:10px/1 var(--mono);letter-spacing:.14em;color:var(--cyan);text-transform:uppercase}
+.intel-grid ul{margin:0;padding-left:15px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn{font:11px/1 var(--mono);text-decoration:none;padding:6px 10px;border-radius:4px;letter-spacing:.04em;transition:.18s}
+.btn-main{background:rgba(57,255,158,.10);border:1px solid rgba(57,255,158,.35);color:var(--green)}
+.btn-main:hover{background:rgba(57,255,158,.2);box-shadow:0 0 14px rgba(57,255,158,.18)}
+.btn-sub{background:transparent;border:1px solid var(--line2);color:var(--muted)}
+.btn-sub:hover{border-color:var(--cyan);color:var(--cyan)}
+.empty{text-align:center;padding:60px 20px;border:1px dashed var(--line2);border-radius:8px;color:var(--muted);font:12px var(--mono)}
+
+/* pagination */
+.pager{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+.pg{min-width:34px;height:34px;padding:0 9px;display:inline-flex;align-items:center;justify-content:center;
+  background:#0b121a;border:1px solid var(--line2);border-radius:5px;color:var(--muted);
+  font:12px/1 var(--mono);cursor:pointer;transition:.18s}
+.pg:hover:not(:disabled){border-color:var(--green);color:var(--green)}
+.pg.active{background:rgba(57,255,158,.14);border-color:var(--green);color:var(--green);box-shadow:0 0 12px rgba(57,255,158,.16)}
+.pg:disabled{opacity:.35;cursor:not-allowed}
+.pg .dots{border:0;background:none}
+.pager .summary{margin-left:12px;font:11px/1 var(--mono);color:var(--dim)}
+.jump{display:inline-flex;align-items:center;gap:6px;margin-left:10px;font:11px/1 var(--mono);color:var(--dim)}
+.jump input{width:46px;height:34px;text-align:center;background:#0b121a;border:1px solid var(--line2);
+  border-radius:5px;color:var(--fg);font:12px var(--mono);outline:none}
+.jump input:focus{border-color:var(--cyan)}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);text-align:center;
+  font:11px/1.7 var(--mono);color:var(--dim);letter-spacing:.05em}
+footer a{color:var(--cyan);text-decoration:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.75)}}
+@keyframes blink{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:960px){.hero{grid-template-columns:1fr 170px}.telemetry{grid-column:1/-1}}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.radar-wrap{display:none}.stats{grid-template-columns:1fr 1fr}
+  .signal{grid-template-columns:60px minmax(0,1fr)}.rail .score{font-size:17px}.intel-grid{grid-template-columns:1fr}
+  .console .count{margin-left:0}.pager .summary,.jump{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header>
-  <h1>技术热点选题雷达</h1>
-  <div class="sub">国外一手优先 · 六维可解释评分 · 与已发博客撞题检测 · 数据来自 <code>site/data.json</code></div>
-</header>
-<main>
-  <div class="bar">
-    <input id="q" placeholder="搜索标题、摘要或赛道…">
-    <select id="grade"><option value="">全部档位</option><option value="A">A 档 ≥80</option><option value="B">B 档 65–79</option><option value="C">C 档 &lt;65</option></select>
-    <select id="topic"><option value="">全部赛道</option></select>
-    <select id="tier"><option value="">全部信源层级</option><option>T0</option><option>T1</option><option>T2</option><option>T3</option></select>
-  </div>
-  <div class="stats" id="stats"></div>
-  <div class="list" id="list"></div>
-</main>
-<footer>Tech Topic Radar · 点击标题直达一手出处；进入选题前请核对选题卡中的查证清单</footer>
+<div class="wrap">
+  <header class="hud">
+    <div class="statusline">
+      <span class="dot"></span><span>SIGNAL ONLINE</span>
+      <span class="sep">//</span><span>TECH TOPIC RADAR</span>
+      <span class="sep">//</span><span>6-DIM SCORING</span>
+      <span class="right" id="status-right">SYNCING…</span>
+    </div>
+    <div class="hero">
+      <div>
+        <div class="eyebrow">INTELLIGENCE BRIEFING · 选题情报台</div>
+        <h1>技术热点<em>选题雷达</em></h1>
+        <p class="tagline">国外一手优先 · 六维可解释评分 · 已发博客撞题检测 · 数据源 <code>data.json</code></p>
+        <div class="hero-chips">
+          <span class="chip">T0 <b>官方一手</b></span>
+          <span class="chip">T1 <b>技术社区</b></span>
+          <span class="chip">T2 <b>权威媒体</b></span>
+          <span class="chip">T3 <b>中文补充 ≤20%</b></span>
+        </div>
+      </div>
+      <div class="radar-wrap">
+        <div class="radar" aria-hidden="true">
+          <span class="cross-h"></span><span class="cross-v"></span>
+          <span class="sweep"></span>
+          <span class="blip" style="left:62%;top:28%"></span>
+          <span class="blip amber" style="left:31%;top:64%;animation-delay:.9s"></span>
+          <span class="blip" style="left:74%;top:71%;animation-delay:1.7s"></span>
+          <span class="blip amber" style="left:24%;top:37%;animation-delay:2.3s"></span>
+          <span class="core"></span>
+        </div>
+        <div class="radar-caption">SCANNING · 360°</div>
+      </div>
+      <div class="telemetry">
+        <div class="t-head"><span>GRADE DISTRIBUTION</span><span id="t-total">0 SIG</span></div>
+        <div class="t-bar" id="t-bar"><i class="ga" style="width:0"></i><i class="gb" style="width:0"></i><i class="gc" style="width:0"></i></div>
+        <div class="t-legend" id="t-legend"></div>
+        <div class="t-sub" id="t-sub"></div>
+      </div>
+    </div>
+  </header>
+
+  <section class="stats" id="stats"></section>
+
+  <section class="console" aria-label="筛选控制台">
+    <div class="search">
+      <span class="icon">⌕</span>
+      <input id="q" type="search" placeholder="搜索标题 / 摘要 / 赛道 / 来源…" autocomplete="off">
+      <kbd>/</kbd>
+    </div>
+    <div class="pills" id="grade-pills" role="group" aria-label="档位筛选">
+      <button class="pill active" data-grade="">ALL</button>
+      <button class="pill" data-grade="A">A ≥80</button>
+      <button class="pill" data-grade="B">B 65–79</button>
+      <button class="pill" data-grade="C">C &lt;65</button>
+    </div>
+    <select id="topic" aria-label="赛道筛选"><option value="">全部赛道</option></select>
+    <select id="tier" aria-label="信源层级筛选"><option value="">全部层级</option><option>T0</option><option>T1</option><option>T2</option><option>T3</option></select>
+    <select id="sort" aria-label="排序方式">
+      <option value="score">按分数 ↓</option>
+      <option value="date">按发布时间 ↓</option>
+      <option value="topic">按赛道分组</option>
+    </select>
+    <select id="size" aria-label="每页条数">
+      <option value="10">10 / 页</option>
+      <option value="15" selected>15 / 页</option>
+      <option value="25">25 / 页</option>
+      <option value="50">50 / 页</option>
+    </select>
+    <div class="count" id="result-count"></div>
+  </section>
+
+  <div class="section-head">SIGNAL FEED · 选题信号流</div>
+  <main class="list" id="list"></main>
+  <nav class="pager" id="pager" aria-label="分页导航"></nav>
+  <footer>TECH TOPIC RADAR · 点击标题直达一手出处 · 立项前请核对选题卡中的查证清单<br>
+    <a href="https://github.com/tangyuewei/tech-topic-radar">github.com/tangyuewei/tech-topic-radar</a>
+  </footer>
+</div>
 <script>
-let ROWS=[];
-function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function render(){
-  const q=document.getElementById('q').value.trim().toLowerCase();
-  const g=document.getElementById('grade').value;
-  const t=document.getElementById('topic').value;
-  const tier=document.getElementById('tier').value;
-  const filtered=ROWS.filter(r=>{
+let ROWS=[], PAGE=1, PAGESIZE=15;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slugify=s=>String(s||'').toLowerCase().replace(/[^\w\u4e00-\u9fff]+/g,'-').replace(/^-+|-+$/g,'').slice(0,40).replace(/-+$/,'');
+const fmtDate=s=>(s||'').slice(0,16).replace('T',' ');
+
+function syncURL(){
+  const p=new URLSearchParams();
+  if(PAGE>1)p.set('page',PAGE);
+  const g=document.querySelector('.pill.active')?.dataset.grade||'';
+  if(g)p.set('grade',g);
+  if($('topic').value)p.set('topic',$('topic').value);
+  if($('tier').value)p.set('tier',$('tier').value);
+  if($('q').value.trim())p.set('q',$('q').value.trim());
+  if($('sort').value!=='score')p.set('sort',$('sort').value);
+  if(PAGESIZE!==15)p.set('size',PAGESIZE);
+  history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));
+}
+function filtered(){
+  const q=$('q').value.trim().toLowerCase(),g=document.querySelector('.pill.active')?.dataset.grade||'',
+        t=$('topic').value,tier=$('tier').value,sort=$('sort').value;
+  const arr=ROWS.filter(r=>{
     if(g&&r.grade!==g)return false;
     if(t&&r.topic_name!==t)return false;
     if(tier&&r.tier!==tier)return false;
-    if(q&&!(r.title+' '+(r.snippet||'')+' '+(r.topic_name||'')).toLowerCase().includes(q))return false;
+    if(q&&!(r.title+' '+(r.snippet||'')+' '+(r.topic_name||'')+' '+(r.source_name||'')).toLowerCase().includes(q))return false;
     return true;
-  }).sort((a,b)=>b.score-a.score);
-  const a=ROWS.filter(r=>r.grade==='A').length,b=ROWS.filter(r=>r.grade==='B').length;
-  document.getElementById('stats').innerHTML=
-    `<div class="stat"><b>${ROWS.length}</b><span>累计候选</span></div>`+
-    `<div class="stat"><b style="color:var(--a)">${a}</b><span>A 档</span></div>`+
-    `<div class="stat"><b style="color:var(--b)">${b}</b><span>B 档</span></div>`+
-    `<div class="stat"><b>${filtered.length}</b><span>当前筛选</span></div>`;
-  document.getElementById('list').innerHTML=filtered.length?filtered.slice(0,120).map(r=>
-    `<div class="item"><div class="top"><a class="title" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a>`+
-    `<span class="badge g${esc(r.grade)}">${esc(r.grade)} · ${esc(r.score)}</span></div>`+
-    `<div class="meta"><span>${esc(r.tier)} ${esc(r.source_name)}</span><span>${esc(r.topic_name)}</span>`+
-    `<span>${esc((r.published_at||'').slice(0,16).replace('T',' '))}</span>`+
-    (r.collision?`<span>撞题提示：${esc(r.collision.level)}</span>`:'')+'</div>'+
-    (r.snippet?`<div class="snippet">${esc(r.snippet.slice(0,220))}</div>`:'')+
-    `<div class="reasons">${esc((r.reasons||[]).join(' ｜ '))}</div></div>`).join('')
-    :'<div class="empty">暂无匹配数据，请先运行雷达或调整筛选条件</div>';
+  });
+  if(sort==='date')arr.sort((a,b)=>String(b.published_at||'').localeCompare(String(a.published_at||'')));
+  else if(sort==='topic')arr.sort((a,b)=>String(a.topic_name||'').localeCompare(String(b.topic_name||''),'zh')||b.score-a.score);
+  else arr.sort((a,b)=>b.score-a.score);
+  return arr;
 }
-fetch('data.json').then(r=>r.json()).then(rows=>{
-  ROWS=rows||[];
-  const topics=[...new Set(ROWS.map(r=>r.topic_name).filter(Boolean))].sort();
-  document.getElementById('topic').innerHTML='<option value="">全部赛道</option>'+topics.map(t=>`<option>${esc(t)}</option>`).join('');
-  ['q','grade','topic','tier'].forEach(id=>document.getElementById(id).addEventListener('input',render));
-  render();
-}).catch(e=>{document.getElementById('list').innerHTML='<div class="empty">无法加载 data.json：'+esc(e)+'（请用 HTTP 服务或 GitHub Pages 打开）</div>'});
+function cardHTML(r,i){
+  const day=(r.first_seen||r.published_at||'').slice(0,10);
+  const card=day?`topics/${day}-${slugify(r.title)}.md`:'';
+  return `<article class="signal grade-${esc(r.grade)}" style="animation-delay:${Math.min(i*24,280)}ms">
+    <div class="rail"><span class="score">${esc(r.score)}</span><span class="g">${esc(r.grade)}</span></div>
+    <div class="body">
+      <div class="title-row">
+        <a class="title" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a>
+        <span class="tier ${esc(String(r.tier||'T3').toLowerCase())}">${esc(r.tier||'')}</span>
+      </div>
+      <div class="meta">
+        <span>${esc(r.source_name||r.source_id||'')}</span>
+        <span class="tag"># ${esc(r.topic_name||'')}</span>
+        <span>${esc(fmtDate(r.published_at))}</span>
+        ${r.collision?`<span class="collision">⚠ 撞题 ${esc(r.collision.level)}</span>`:''}
+        ${(r.related||[]).length?`<span>◈ ${r.related.length} 条关联报道</span>`:''}
+      </div>
+      ${r.snippet?`<p class="snippet">${esc(r.snippet)}</p>`:''}
+      <div class="meter"><i style="width:${Math.max(2,Math.min(100,Number(r.score)||0))}%"></i></div>
+      <details class="intel"><summary>INTEL · 评分依据 / 可写角度</summary>
+        <div class="intel-grid">
+          <div><h4>评分依据</h4><ul>${(r.reasons||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+          <div><h4>可写角度</h4><ul>${(r.angles||[]).slice(0,4).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+            ${r.ai&&r.ai.summary_zh?`<h4 style="margin-top:8px">AI 概要</h4><div>${esc(r.ai.summary_zh)}</div>`:''}</div>
+        </div>
+      </details>
+      <div class="actions">
+        <a class="btn btn-main" href="${esc(r.url)}" target="_blank" rel="noopener">打开一手出处 ↗</a>
+        ${card?`<a class="btn btn-sub" href="${esc(card)}">选题卡 ${esc(day)}</a>`:''}
+      </div>
+    </div>
+  </article>`;
+}
+function pagerHTML(total,pages){
+  if(pages<=1)return `<span class="summary">共 ${total} 条 · 第 1 / 1 页</span>`;
+  const nums=[],add=n=>nums.push(n);
+  add(1);
+  for(let n=Math.max(2,PAGE-2);n<=Math.min(pages-1,PAGE+2);n++)add(n);
+  if(pages>1)add(pages);
+  const seq=[...new Set(nums)].sort((a,b)=>a-b);
+  let html=`<button class="pg" data-p="${PAGE-1}" ${PAGE<=1?'disabled':''} aria-label="上一页">‹</button>`;
+  let prev=0;
+  for(const n of seq){
+    if(n-prev>1)html+=`<button class="pg dots" disabled>…</button>`;
+    html+=`<button class="pg ${n===PAGE?'active':''}" data-p="${n}">${n}</button>`;
+    prev=n;
+  }
+  html+=`<button class="pg" data-p="${PAGE+1}" ${PAGE>=pages?'disabled':''} aria-label="下一页">›</button>`;
+  html+=`<span class="summary">共 ${total} 条 · 第 ${PAGE} / ${pages} 页</span>`;
+  html+=`<label class="jump">跳至 <input id="jump" type="number" min="1" max="${pages}" value="${PAGE}"> 页</label>`;
+  return html;
+}
+function render(resetPage=false){
+  const arr=filtered(),pages=Math.max(1,Math.ceil(arr.length/PAGESIZE));
+  if(resetPage)PAGE=1;
+  if(PAGE>pages)PAGE=pages;
+  const start=(PAGE-1)*PAGESIZE,slice=arr.slice(start,start+PAGESIZE);
+  $('list').innerHTML=slice.length?slice.map(cardHTML).join(''):'<div class="empty">[ NO SIGNAL ] 无匹配条目，请调整筛选条件</div>';
+  $('pager').innerHTML=pagerHTML(arr.length,pages);
+  $('result-count').innerHTML=`MATCH <b>${arr.length}</b> / ${ROWS.length}`;
+  syncURL();
+  $('pager').querySelectorAll('button[data-p]').forEach(b=>b.addEventListener('click',()=>{
+    PAGE=Number(b.dataset.p);render();window.scrollTo({top:0,behavior:'smooth'});
+  }));
+  const jump=$('jump');
+  if(jump)jump.addEventListener('change',()=>{PAGE=Math.max(1,Math.min(pages,Number(jump.value)||1));render();window.scrollTo({top:0,behavior:'smooth'});});
+}
+function telemetry(){
+  const n=ROWS.length,a=ROWS.filter(r=>r.grade==='A').length,b=ROWS.filter(r=>r.grade==='B').length,c=n-a-b;
+  const t0=ROWS.filter(r=>r.tier==='T0').length;
+  const pct=x=>n?(x/n*100).toFixed(1):'0.0';
+  $('t-bar').innerHTML=`<i class="ga" style="width:${pct(a)}%"></i><i class="gb" style="width:${pct(b)}%"></i><i class="gc" style="width:${pct(c)}%"></i>`;
+  $('t-total').textContent=`${n} SIG`;
+  $('t-legend').innerHTML=`<span><b style="background:var(--green)"></b>A ${a}</span><span><b style="background:var(--amber)"></b>B ${b}</span><span><b style="background:#3b5568"></b>C ${c}</span>`;
+  const dates=ROWS.map(r=>(r.published_at||'').slice(0,10)).filter(Boolean).sort();
+  $('t-sub').innerHTML=`T0 一手 <b>${t0}</b> (${pct(t0)}%)<br>LATEST <b>${dates[dates.length-1]||'—'}</b>`;
+  $('status-right').textContent=`LAST SYNC · ${dates[dates.length-1]||'—'} · ${n} SIGNALS`;
+  $('stats').innerHTML=
+    `<div class="stat"><div class="label">TOTAL SIGNALS</div><div class="num">${n}</div><div class="hint">累计候选选题</div></div>`+
+    `<div class="stat s-a"><div class="label">GRADE A · ≥80</div><div class="num">${a}</div><div class="hint">建议立即立项</div></div>`+
+    `<div class="stat s-b"><div class="label">GRADE B · 65–79</div><div class="num">${b}</div><div class="hint">进入候选池</div></div>`+
+    `<div class="stat s-t0"><div class="label">T0 FIRST-HAND</div><div class="num">${pct(t0)}%</div><div class="hint">${t0} 条官方一手出处</div></div>`;
+}
+function boot(){
+  const p=new URLSearchParams(location.search);
+  PAGE=Math.max(1,Number(p.get('page'))||1);
+  PAGESIZE=Number(p.get('size'))||15;
+  $('size').value=String(PAGESIZE);
+  const g=p.get('grade')||'';
+  document.querySelectorAll('.pill').forEach(b=>b.classList.toggle('active',b.dataset.grade===g));
+  if(p.get('sort'))$('sort').value=p.get('sort');
+  $('q').value=p.get('q')||'';
+  const topics=[...new Set(ROWS.map(r=>r.topic_name).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh'));
+  $('topic').innerHTML='<option value="">全部赛道</option>'+topics.map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');
+  if(p.get('topic'))$('topic').value=p.get('topic');
+  if(p.get('tier'))$('tier').value=p.get('tier');
+  telemetry();render();
+}
+document.querySelectorAll('.pill').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.pill').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');render(true);
+}));
+['q','topic','tier','sort'].forEach(id=>$(id).addEventListener('input',()=>render(true)));
+$('size').addEventListener('change',()=>{PAGESIZE=Number($('size').value);render(true);});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==$('q')){e.preventDefault();$('q').focus();}});
+fetch('data.json').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()})
+  .then(rows=>{ROWS=Array.isArray(rows)?rows:[];boot()})
+  .catch(e=>{$('status-right').textContent='SIGNAL LOST';
+    $('list').innerHTML=`<div class="empty">[ SIGNAL LOST ] 无法加载 data.json：${esc(e)}<br>请通过 GitHub Pages 或 HTTP 服务打开</div>`;});
 </script>
 </body>
 </html>
