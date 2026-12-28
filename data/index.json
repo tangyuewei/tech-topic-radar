@@ -271,6 +271,39 @@
     "raw_score": 0.1
   },
   {
+    "uid": "79bb7ed30be072d9",
+    "title": "[Dev.to] Running Spring Boot 4, MySQL 8, Redis & Vue 3 on a $12/mo 2GB VPS (Zero AWS SDK, Real Bill Breakdown)",
+    "url": "https://dev.to/stacko/running-spring-boot-4-mysql-8-redis-vue-3-on-a-12mo-2gb-vps-zero-aws-sdk-real-bill-3nh2",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-27T22:27:50+08:00",
+    "score": 64.2,
+    "grade": "C",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 Java/后端工程师 命中 5 词 +20.0",
+      "热度 +0.8",
+      "时效 +12.1",
+      "受众契合 +7.4"
+    ],
+    "snippet": "Most Java developers assume Spring Boot needs at least 4–8 GB of RAM and a heavyweight cloud stack....",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 0.0
+  },
+  {
     "uid": "74cb359925128135",
     "title": "[openai/codex] 0.181.0-alpha.30",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30",
@@ -377,6 +410,72 @@
     "raw_score": 0.32
   },
   {
+    "uid": "463b9418dd6609c1",
+    "title": "[Dev.to] Java Tricky Question: Does javac Turn String Concatenation in a Loop Into a StringBuilder?",
+    "url": "https://dev.to/vishnub33527201/java-tricky-question-does-javac-turn-string-concatenation-in-a-loop-into-a-stringbuilder-2fo2",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-27T20:30:11+08:00",
+    "score": 63.3,
+    "grade": "C",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 Java/后端工程师 命中 2 词 +19.5",
+      "热度 +0.8",
+      "时效 +11.6",
+      "受众契合 +7.4"
+    ],
+    "snippet": "Every Java developer learns one piece of folklore early: string concatenation in a loop is slow...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 0.0
+  },
+  {
+    "uid": "eeebf7df8ccd7a18",
+    "title": "[Dev.to] I ran my test tool on gson, zustand and humanize and then planted bugs in them",
+    "url": "https://dev.to/subzero005/i-ran-my-test-tool-on-gson-zustand-and-humanize-and-then-planted-bugs-in-them-35do",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-27T20:28:52+08:00",
+    "score": 54.3,
+    "grade": "C",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 Java/后端工程师 命中 2 词 +10.5",
+      "热度 +0.8",
+      "时效 +11.6",
+      "受众契合 +7.4"
+    ],
+    "snippet": "Almost every repo I work on has more than one stack. A React frontend, a Java or Node backend, some...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 0.0
+  },
+  {
     "uid": "5b5c9499db57b71e",
     "title": "[Dev.to] Snakes and ladders: why AI agents should earn their autonomy",
     "url": "https://dev.to/srijithunni7182/snakes-and-ladders-why-ai-agents-should-earn-their-autonomy-380o",
@@ -481,6 +580,38 @@
     "ai": null,
     "first_seen": "2026-12-27",
     "raw_score": 12.0
+  },
+  {
+    "uid": "a95018fb03fc6776",
+    "title": "[Dev.to] The Permission Was True When My AI Agent Checked. It Wasn't When the Email Landed.",
+    "url": "https://dev.to/kenielzep97/the-permission-was-true-when-my-ai-agent-checked-it-wasnt-when-the-email-landed-2k6b",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-27T12:56:41+08:00",
+    "score": 66.4,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 2 词 +19.5",
+      "热度 +2.9",
+      "时效 +10.0",
+      "受众契合 +10.0"
+    ],
+    "snippet": "This is a submission for the Sentry Agent Tracing Challenge   Old build. The commit returned 0.884 ms...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 3.1
   },
   {
     "uid": "7adf30508131e04a",
@@ -2222,6 +2353,39 @@
     "ai": null,
     "first_seen": "2026-12-26",
     "raw_score": 0.44
+  },
+  {
+    "uid": "039e98c830910ab4",
+    "title": "[GitHub] AgentExams/RSIBench — RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "url": "https://github.com/AgentExams/RSIBench",
+    "source_id": "gh-search",
+    "source_name": "gh-search",
+    "tier": "T0",
+    "published_at": "2026-12-25T18:52:05+08:00",
+    "score": 57.2,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T0 gh-search +20",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +0.8",
+      "时效 +4.5",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 0.63
   },
   {
     "uid": "63eaa942395f3144",
@@ -9048,6 +9212,39 @@
     "raw_score": 0.89
   },
   {
+    "uid": "661a9f0b3af4f7fe",
+    "title": "[GitHub] RosanaL/TokenGotchi — A macOS virtual pet game for AI coding agents. Feed them tokens, talk to them, and let them collaborate in parallel Git worktrees.",
+    "url": "https://github.com/RosanaL/TokenGotchi",
+    "source_id": "gh-search",
+    "source_name": "gh-search",
+    "tier": "T0",
+    "published_at": "2026-12-16T08:03:35+08:00",
+    "score": 55.6,
+    "grade": "C",
+    "topic_id": "ai-coding",
+    "topic_name": "AI 编程",
+    "group": "ai-coding",
+    "angles": [
+      "真实项目实测",
+      "能力边界",
+      "与人工编码对比"
+    ],
+    "reasons": [
+      "信源 T0 gh-search +20",
+      "赛道 AI 编程 命中 1 词 +10.5",
+      "热度 +2.0",
+      "时效 +0.1",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "A macOS virtual pet game for AI coding agents. Feed them tokens, talk to them, and let them collaborate in parallel Git worktrees.",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 2.16
+  },
+  {
     "uid": "cc134fad9b66b5fd",
     "title": "[GitHub] ParsonByte/DSH-DamPing — DamPing (星澜) is a DeepSeek Harness UI and context workbench plugin with model and reasoning controls, agent teamwork, prompt optimization, automatic context compaction, custom backgrounds, and local usage/context/team dashboards.",
     "url": "https://github.com/ParsonByte/DSH-DamPing",
@@ -11664,6 +11861,176 @@
     "collision": null,
     "ai": null,
     "first_seen": "2026-12-27",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "18ec712d533912e4",
+    "title": "[V2EX] [分享创造] [开源] 做了个按提示词缓存成本自动交接长会话的本地插件（支持 Claude Code / DSH）",
+    "url": "https://www.v2ex.com/t/1268060",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "长程 Coding Agent 会话里，上下文管理常见有两条路：手动看窗口占用适时 /clear 重开，或者交给内置的自动 compact。实际用下来有两个工程问题： 手动估时机心智负担重，静态阈值也反映不了真实的缓存开销。 在 prompt cache 计费下，留在当前会话意味着每多跑一轮，窗口里的全部内容都要再付一次 cache read；重开新会话则是把必需的工作集重新付一次 cache write。手动看百分比不仅一直占精力，还把工作集和过时噪音混在同一个总数里。自动 compact 的静态阈值是同一个问题：不管等窗口快满，还是像 Claude Code 把 1M 模型的默认自动 co",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "7ec6a465f2f957cf",
+    "title": "[V2EX] [推广] 24h 实测可用率全公开+Claude 5.6/Kimi 3.2/Gemini 4，回帖送¥10 随便测",
+    "url": "https://www.v2ex.com/t/1268062",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 64.5,
+    "grade": "C",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 大模型更新迭代测评 命中 3 词 +20.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +8.1"
+    ],
+    "snippet": "GogoAPI 的实时监控全摊在公网上，每小时探测加真实流式调用的首字延迟和缓存命中都能直接查，红了绿了一目了然。刚看了一眼，25 个模型这会儿全绿在线，近 24h 可用率 99.6%，下面附了刚截的图。 目前主力阵容包含 Claude Opus/Sonnet 5.6、Kimi K3.2 Flash，平时写代码常用的 GPT-6.3-Astra、DeepSeek-1214、Gemini 4、GLM 这些主流模型站内都已上架，全部包含在一个 Key 里，人民币按量不过期。 这期放 30 份¥10 体验金给还没领过的 V 友，送完附言结帖。注册后在设置页复制 GG-XXXXXX 编号回帖，顺手带一",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "5d6604a68ed5c0a8",
+    "title": "[V2EX] [分享发现] 被 GPT 推荐：做 vibe coding 时代最好用的国内托管平台",
+    "url": "https://www.v2ex.com/t/1268064",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 63.7,
+    "grade": "C",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 Java/后端工程师 命中 5 词 +20.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +7.4"
+    ],
+    "snippet": "有客户没用过帽子云，是 GPT 把他推过来的。 有位朋友深夜发来一条消息：以前用热铁盒，昨天让 GPT 帮忙挑托管平台，GPT 说帽子云性价比很高，他就急着注册了。 我顺着去看了看他说的那份对比。GPT 把帽子云列进了值得重点看的候选，理由不是「便宜」两个字，而是 一个控制台里什么都有 。 GPT 是怎么挑的 GPT 看中的几点： 一站配齐 ：静态网站、容器化后端、PostgreSQL 和 Redis 放在同一个控制台。 Web 应用 ：可以直接部署 Docker 镜像，跑 Node.js、Python、Go、Java 这类后端。 价格 ：Web 应用 ¥9.45/月起，静态网站免费，每月还有",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "a0358b31df0d1883",
+    "title": "[V2EX] [OpenAI] Skydive 操作手机淘宝，这也太丝滑了吧",
+    "url": "https://www.v2ex.com/t/1268040",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 56.8,
+    "grade": "C",
+    "topic_id": "harness-engineering",
+    "topic_name": "harness 工程与 agent 开发实战",
+    "group": "agent-harness",
+    "angles": [
+      "可复现实验",
+      "上下文预算",
+      "工具契约设计",
+      "沙箱与权限"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 harness 工程与 agent 开发实战 命中 2 词 +10.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "最近给 PhysiClaw 的 MCP 做了一个网页版的 iPhone 控制界面。 摄像头拍摄 iPhone 屏幕，画面实时传到网页上。Skydive 用鼠标在网页上点击、滑动，机械臂就会在真实的 iPhone 屏幕上执行对应的动作。 本想只是试一下，没想到效果太丝滑了，简直有点科幻。视频是手持手机拍的，有点小抖动。 实测视频（B 站）",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "eecd65049936c6e0",
+    "title": "[V2EX] [分享创造] tmux-agents tmux 原生 多项目 多 AI 多角色的并行指挥台",
+    "url": "https://www.v2ex.com/t/1268030",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 56.8,
+    "grade": "C",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 2 词 +10.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "先上链接 GitHub： https://github.com/TheClooneyCollection/tmux-agents 做了个网页体验 demo 可以简单尝试一下： https://tmux-agents.clooney.io/zh.html （只是形似 方便体验 不是真实代码） 为什么自己造轮子？ 因为喜欢自己造轮子 因为自己知道自己最想要什么样的 UX 也喜欢 CLI 喜欢 tmux 的轻便感 之前 tmux 里面 每个窗口里面好几个 agent 太多 太乱 也看不过来 （果然人脑才是 AI 驱动的工作限制因素。。。 还有一个 很重要的原因 是： 不喜欢 claude / cod",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
     "raw_score": 10.0
   }
 ]
