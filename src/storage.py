@@ -65,3 +65,4 @@ def load_index() -> list[dict[str, Any]]:
 def save_index(rows: list[dict[str, Any]]) -> None:
     write_json_atomic(data_path("index.json"), rows)
     write_json_atomic(ROOT / "site" / "data.json", rows)
+    write_json_atomic(ROOT / "data.json", rows)

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>技术热点选题雷达</title>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--fg:#1f2329;--muted:#646a73;--line:#e5e6eb;--a:#d93026;--b:#d97706;--c:#8f959e;--accent:#1f6feb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:20px 28px}
+h1{margin:0 0 6px;font-size:22px}.sub{color:var(--muted);font-size:13px}
+main{max-width:1180px;margin:0 auto;padding:24px 20px 60px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px;align-items:center}
+input,select{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px;font-size:14px;color:var(--fg)}
+input{flex:1;min-width:220px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 18px;min-width:120px}
+.stat b{display:block;font-size:22px}.stat span{color:var(--muted);font-size:12px}
+.list{display:grid;gap:12px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.item:hover{border-color:#c9cdd4}
+.top{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.title{font-size:16px;font-weight:600;text-decoration:none;color:var(--fg)}
+.title:hover{color:var(--accent)}
+.badge{font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap}
+.gA{background:#fdeceb;color:var(--a)}.gB{background:#fef3e0;color:var(--b)}.gC{background:#f2f3f5;color:var(--c)}
+.meta{color:var(--muted);font-size:12px;margin-top:8px;display:flex;gap:12px;flex-wrap:wrap}
+.snippet{color:var(--muted);font-size:13px;margin-top:8px}
+.reasons{font-size:12px;color:var(--muted);margin-top:6px}
+.empty{text-align:center;color:var(--muted);padding:50px}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header>
+  <h1>技术热点选题雷达</h1>
+  <div class="sub">国外一手优先 · 六维可解释评分 · 与已发博客撞题检测 · 数据来自 <code>site/data.json</code></div>
+</header>
+<main>
+  <div class="bar">
+    <input id="q" placeholder="搜索标题、摘要或赛道…">
+    <select id="grade"><option value="">全部档位</option><option value="A">A 档 ≥80</option><option value="B">B 档 65–79</option><option value="C">C 档 &lt;65</option></select>
+    <select id="topic"><option value="">全部赛道</option></select>
+    <select id="tier"><option value="">全部信源层级</option><option>T0</option><option>T1</option><option>T2</option><option>T3</option></select>
+  </div>
+  <div class="stats" id="stats"></div>
+  <div class="list" id="list"></div>
+</main>
+<footer>Tech Topic Radar · 点击标题直达一手出处；进入选题前请核对选题卡中的查证清单</footer>
+<script>
+let ROWS=[];
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const g=document.getElementById('grade').value;
+  const t=document.getElementById('topic').value;
+  const tier=document.getElementById('tier').value;
+  const filtered=ROWS.filter(r=>{
+    if(g&&r.grade!==g)return false;
+    if(t&&r.topic_name!==t)return false;
+    if(tier&&r.tier!==tier)return false;
+    if(q&&!(r.title+' '+(r.snippet||'')+' '+(r.topic_name||'')).toLowerCase().includes(q))return false;
+    return true;
+  }).sort((a,b)=>b.score-a.score);
+  const a=ROWS.filter(r=>r.grade==='A').length,b=ROWS.filter(r=>r.grade==='B').length;
+  document.getElementById('stats').innerHTML=
+    `<div class="stat"><b>${ROWS.length}</b><span>累计候选</span></div>`+
+    `<div class="stat"><b style="color:var(--a)">${a}</b><span>A 档</span></div>`+
+    `<div class="stat"><b style="color:var(--b)">${b}</b><span>B 档</span></div>`+
+    `<div class="stat"><b>${filtered.length}</b><span>当前筛选</span></div>`;
+  document.getElementById('list').innerHTML=filtered.length?filtered.slice(0,120).map(r=>
+    `<div class="item"><div class="top"><a class="title" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a>`+
+    `<span class="badge g${esc(r.grade)}">${esc(r.grade)} · ${esc(r.score)}</span></div>`+
+    `<div class="meta"><span>${esc(r.tier)} ${esc(r.source_name)}</span><span>${esc(r.topic_name)}</span>`+
+    `<span>${esc((r.published_at||'').slice(0,16).replace('T',' '))}</span>`+
+    (r.collision?`<span>撞题提示：${esc(r.collision.level)}</span>`:'')+'</div>'+
+    (r.snippet?`<div class="snippet">${esc(r.snippet.slice(0,220))}</div>`:'')+
+    `<div class="reasons">${esc((r.reasons||[]).join(' ｜ '))}</div></div>`).join('')
+    :'<div class="empty">暂无匹配数据，请先运行雷达或调整筛选条件</div>';
+}
+fetch('site/data.json').catch(() => fetch('data.json')).then(r=>r.json()).then(rows=>{
+  ROWS=rows||[];
+  const topics=[...new Set(ROWS.map(r=>r.topic_name).filter(Boolean))].sort();
+  document.getElementById('topic').innerHTML='<option value="">全部赛道</option>'+topics.map(t=>`<option>${esc(t)}</option>`).join('');
+  ['q','grade','topic','tier'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+  render();
+}).catch(e=>{document.getElementById('list').innerHTML='<div class="empty">无法加载 data.json：'+esc(e)+'（请用 HTTP 服务或 GitHub Pages 打开）</div>'});
+</script>
+</body>
+</html>
