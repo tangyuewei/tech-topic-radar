@@ -1,5 +1,138 @@
 [
   {
+    "uid": "62df507433a059e8",
+    "title": "[Dev.to] Every gap in your spec is a decision your coding agent makes for you",
+    "url": "https://dev.to/simplymanas/every-gap-in-your-spec-is-a-decision-your-coding-agent-makes-for-you-59gp",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-28T16:20:18+08:00",
+    "score": 58.5,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +0.8",
+      "时效 +14.8",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Every gap in your spec is a decision. If you don't make it, your coding agent will, and it won't tell...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 0.1
+  },
+  {
+    "uid": "559e1a0309c88d1a",
+    "title": "[openai/codex] 0.181.0-alpha.33",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
+    "source_id": "gh-releases",
+    "source_name": "gh-releases",
+    "tier": "T0",
+    "published_at": "2026-12-28T15:01:10+08:00",
+    "score": 90.1,
+    "grade": "A",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T0 gh-releases +20",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +11.2",
+      "时效 +14.4",
+      "含版本号/评测信号 +4",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 12.0
+  },
+  {
+    "uid": "5d114a4c10d1eccf",
+    "title": "[Dev.to] Your AI Agent Has Permission to Act. But Who Gave It That Authority?",
+    "url": "https://dev.to/katul1512/your-ai-agent-has-permission-to-act-but-who-gave-it-that-authority-3m41",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-28T14:39:50+08:00",
+    "score": 68.6,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 2 词 +19.5",
+      "热度 +0.8",
+      "时效 +14.3",
+      "受众契合 +10.0"
+    ],
+    "snippet": "How AI agents can misuse legitimate access, cross security boundaries and behave like attackers, even...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 0.6
+  },
+  {
+    "uid": "b323d4e9996a10c5",
+    "title": "[HN] Ask HN: What does AI 2.0 look like?",
+    "url": "https://news.ycombinator.com/item?id=51082303",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-28T13:26:04+08:00",
+    "score": 58.5,
+    "grade": "C",
+    "topic_id": "harness-engineering",
+    "topic_name": "harness 工程与 agent 开发实战",
+    "group": "agent-harness",
+    "angles": [
+      "可复现实验",
+      "上下文预算",
+      "工具契约设计",
+      "沙箱与权限"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 harness 工程与 agent 开发实战 命中 1 词 +4.5",
+      "热度 +2.0",
+      "时效 +14.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Let&#x27;s say that this AI bubble pops and the big players either shutdown or pivot drastically, what does the next round of AI look like (software, tools, harnesses, usage, etc..)?<p>I think about the Dot Com bubble. It had a big impact, but it&#x27;s not like the web faded away, it actually got b",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 1.43
+  },
+  {
     "uid": "5c6ad94e10b0e087",
     "title": "[Dev.to] My agent scored all 10 jobs, then submitted an empty list. The status said success.",
     "url": "https://dev.to/kidkender/my-agent-scored-all-10-jobs-then-submitted-an-empty-list-the-status-said-success-3al7",
@@ -30,6 +163,71 @@
     "ai": null,
     "first_seen": "2026-12-28",
     "raw_score": 0.2
+  },
+  {
+    "uid": "ed2bbdf875896b52",
+    "title": "[HN] Show HN: Multiplayer ADE for Teams Alignment",
+    "url": "https://chord.xerus.ai/",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-28T11:23:34+08:00",
+    "score": 56.8,
+    "grade": "C",
+    "topic_id": "indie-developer",
+    "topic_name": "独立开发者做产品",
+    "group": "people-org",
+    "angles": [
+      "公开收入复盘",
+      "冷启动路径",
+      "工具链与成本"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 独立开发者做产品 命中 1 词 +10.5",
+      "热度 +1.5",
+      "时效 +13.5",
+      "受众契合 +7.4"
+    ],
+    "snippet": "I recently built Chord [<a href=\"https:&#x2F;&#x2F;chord.xerus.ai&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;chord.xerus.ai&#x2F;</a>], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise ",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 0.67
+  },
+  {
+    "uid": "a7032d9eb9abd1a2",
+    "title": "[HN] Show HN: AgentRules and MCP Guard – Catch hidden Unicode and unpinned npx",
+    "url": "https://github.com/yannabadie/agentrules-mcp-guard",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-28T05:53:07+08:00",
+    "score": 66.7,
+    "grade": "B",
+    "topic_id": "harness-engineering",
+    "topic_name": "harness 工程与 agent 开发实战",
+    "group": "agent-harness",
+    "angles": [
+      "可复现实验",
+      "上下文预算",
+      "工具契约设计",
+      "沙箱与权限"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 harness 工程与 agent 开发实战 命中 2 词 +19.5",
+      "热度 +1.1",
+      "时效 +12.1",
+      "受众契合 +10.0"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 0.31
   },
   {
     "uid": "23678599090be891",
@@ -236,6 +434,38 @@
     "ai": null,
     "first_seen": "2026-12-27",
     "raw_score": 0.37
+  },
+  {
+    "uid": "9055b1527cf009ca",
+    "title": "[HN] Show HN: Free your agent out of its sandbox CTF",
+    "url": "https://escape.tenetsecurity.ai/",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-28T00:51:07+08:00",
+    "score": 53.9,
+    "grade": "C",
+    "topic_id": "indie-developer",
+    "topic_name": "独立开发者做产品",
+    "group": "people-org",
+    "angles": [
+      "公开收入复盘",
+      "冷启动路径",
+      "工具链与成本"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 独立开发者做产品 命中 1 词 +10.5",
+      "热度 +1.0",
+      "时效 +11.0",
+      "受众契合 +7.4"
+    ],
+    "snippet": "Hi all,\nWe&#x27;ve released &quot;Escape The Snow Globe&quot; free CTF just couple of days ago. \nIt&#x27;s a free CTF,  based on real AI incidents and vulnerabilties where agents escaped their sandboxes.\nYour goal is to free your agents, until now, only &lt;2% of users have succeeded breaking out of",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 0.29
   },
   {
     "uid": "44e30c57dd44f362",
@@ -12266,5 +12496,207 @@
     "ai": null,
     "first_seen": "2026-12-28",
     "raw_score": 10.0
+  },
+  {
+    "uid": "f2daa95f24f5ad57",
+    "title": "[V2EX] [OpenAI] 关于 codex 的额外额度购买问题",
+    "url": "https://www.v2ex.com/t/1268205",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "目前是通过 google play 订阅的 plus，但是目前工作中经常遇到事情来会集中使用，就很容易触发五小时的限额。目前已经设置了三个定时任务最大化的撸五小时额度，但是有时候还是不够用，想着购买一点额外的额度以备急用的情况 今天搞了下发现选 google play（绑定的招行万事达信用卡）和信用卡（招行万事达信用卡）都会提示《你所在地区不支持结账》 大家有没有购买成功的方法或者渠道,目前账号是新加坡的",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "b710020978c28402",
+    "title": "[V2EX] [问与答] 30 岁信贷金融后端 Java 开发失业",
+    "url": "https://www.v2ex.com/t/1268245",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 63.7,
+    "grade": "C",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 Java/后端工程师 命中 3 词 +20.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +7.4"
+    ],
+    "snippet": "年底公司裁员给 N+1，6 个月工资，现在考虑 2027 个人方向，给点建议 1.学 AI agent, 继续卷信贷后端开发 2.做日交易员，专注美股",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "c7937ca8dfddd0e9",
+    "title": "[V2EX] [推广] Crab AI - 一站式 AI 大模型 API 中转与订阅自动充值平台！Plus 低至 115/月，gpt-6.3-astra 单独优惠倍率",
+    "url": "https://www.v2ex.com/t/1268215",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 62.5,
+    "grade": "C",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 大模型更新迭代测评 命中 3 词 +18.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +8.1"
+    ],
+    "snippet": "Crab AI - 一站式 AI 大模型 API 中转与订阅自动充值平台！ 认准官方 TG 群组： https://t.me/Crabai_chat 全系热门模型： 一个 API Key 即可无缝接入 GPT、Claude、Gemini、DeepSeek 等主流模型。 真实透明低价： 坚持真实模型、倍率公开透明，低价不复杂、无隐藏套路。 订阅自动充值： 支持主流 AI 订阅自动充值， Plus 低至 115 元/月起 ，省心高效。 高并发低门槛： 个人与团队同享完整权益，低门槛即可稳定接入高并发场景。 充值灵活便捷： 支持多种充值方式，即充即用，个人开发者与团队均友好。 ✅ 稳定高效 · 真实",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "ff9b6a8175e8f37c",
+    "title": "[V2EX] [程序员] 程序员在 AI 时代需要重新理解软件工程，现有的 vibe coding 工具未来还会有彻底的形态变化",
+    "url": "https://www.v2ex.com/t/1268216",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 56.8,
+    "grade": "C",
+    "topic_id": "ai-coding",
+    "topic_name": "AI 编程",
+    "group": "ai-coding",
+    "angles": [
+      "真实项目实测",
+      "能力边界",
+      "与人工编码对比"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程 命中 1 词 +10.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "近期工作有感，但是身边的事不好上网说，于是用网上的事替代一下 xqc 可以通过许愿式编程做游戏 但 xqc 没有软件工程知识，也没有做游戏的知识 所以每个项目只有 demo 能看，当项目膨胀到一定程度，软件架构复杂度使他无法再维护项目，同时也没有任何游戏性。 说没有任何游戏性夸张了，但是看直播追踪了几个产品，真的没有诞生出真的游戏性。 我觉得这个问题不是个例，身边接触的人，明明他使用 AI 就与你有相同的能力，但是没有软件工程知识的人确实无法管理庞大的项目目录和进程，时间和空间都无法做到。 所以起码从目前的发展历程来看，未来的软件工程不会死，架构师的工作将长期存在，而且恐怕很难被优化。（在我理",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "345bfaf2d6ba47e8",
+    "title": "[V2EX] [Claude] 弹门户验证的是不是凉了",
+    "url": "https://www.v2ex.com/t/1268212",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 55.0,
+    "grade": "C",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 大模型更新迭代测评 命中 1 词 +10.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +8.1"
+    ],
+    "snippet": "找人过的话,还能继续用吗",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "bd12ecead03b91f7",
+    "title": "[InfoQ] Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
+    "url": "https://www.infoq.com/news/2026/12/lean-code-verification",
+    "source_id": "media-rss",
+    "source_name": "media-rss",
+    "tier": "T2",
+    "published_at": null,
+    "score": 53.8,
+    "grade": "C",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T2 media-rss +10",
+      "赛道 大模型更新迭代测评 命中 1 词 +6.0",
+      "热度 +11.7",
+      "时效 +9.0",
+      "受众契合 +8.1"
+    ],
+    "snippet": "Levent Alpöge reports using Anthropic's Claude to produce a Lean-verified proof of the Riemann Hypothesis and its generalised form, and released only the machine-checkable formalisation. The case shows how formal verification can check complex AI-assisted work, as in AWS's Cedar. Verification confir",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-28",
+    "raw_score": 12.5
   }
 ]
