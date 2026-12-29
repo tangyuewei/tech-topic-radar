@@ -1,5 +1,197 @@
 [
   {
+    "uid": "5be1f75c08332863",
+    "title": "[Dev.to] Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree",
+    "url": "https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-29T10:15:00+08:00",
+    "score": 68.7,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 2 词 +19.5",
+      "热度 +0.8",
+      "时效 +14.5",
+      "受众契合 +10.0"
+    ],
+    "snippet": "This is a sequel to Pip the Robot Who Forgot Everything, a storybook guide to agent memory. You can...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 0.3
+  },
+  {
+    "uid": "cd3b29de1a5fbc72",
+    "title": "[HN] Show HN: Domegle – A decentralized, open-source Omegle alternative",
+    "url": "https://news.ycombinator.com/item?id=51095001",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-29T05:52:42+08:00",
+    "score": 56.9,
+    "grade": "C",
+    "topic_id": "indie-developer",
+    "topic_name": "独立开发者做产品",
+    "group": "people-org",
+    "angles": [
+      "公开收入复盘",
+      "冷启动路径",
+      "工具链与成本"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 独立开发者做产品 命中 1 词 +10.5",
+      "热度 +1.7",
+      "时效 +13.3",
+      "受众契合 +7.4"
+    ],
+    "snippet": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 0.99
+  },
+  {
+    "uid": "2a48b3e683c21f24",
+    "title": "[HN] Show HN: Stem Fission, a new music source separation model",
+    "url": "https://github.com/facebookresearch/stem-fission",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-29T05:28:47+08:00",
+    "score": 60.5,
+    "grade": "C",
+    "topic_id": "indie-developer",
+    "topic_name": "独立开发者做产品",
+    "group": "people-org",
+    "angles": [
+      "公开收入复盘",
+      "冷启动路径",
+      "工具链与成本"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 独立开发者做产品 命中 1 词 +10.5",
+      "热度 +5.4",
+      "时效 +13.2",
+      "受众契合 +7.4"
+    ],
+    "snippet": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals&#x2F;drums&#x2F;bass&#x2F;other instruments inside of it.<p>Some of you might remember Demucs, a previous separation model published by Meta (although ",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 4.550000000000001
+  },
+  {
+    "uid": "5464cb583939cd9a",
+    "title": "[Dev.to] The Voice Agent Best Practices Skill",
+    "url": "https://dev.to/blackgirlbytes/the-voice-agent-best-practices-skill-2hpm",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-29T04:51:19+08:00",
+    "score": 56.8,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +0.8",
+      "时效 +13.1",
+      "受众契合 +10.0"
+    ],
+    "snippet": "How to create a voice agent with fewer bugs  My coworker, Kwindla Hultman Kramer, wrote Voice AI...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 0.5
+  },
+  {
+    "uid": "b1e95f538e73bb64",
+    "title": "[HN] Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
+    "url": "https://github.com/anycua/kalino",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-29T04:35:45+08:00",
+    "score": 56.2,
+    "grade": "C",
+    "topic_id": "indie-developer",
+    "topic_name": "独立开发者做产品",
+    "group": "people-org",
+    "angles": [
+      "公开收入复盘",
+      "冷启动路径",
+      "工具链与成本"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 独立开发者做产品 命中 1 词 +10.5",
+      "热度 +1.3",
+      "时效 +13.0",
+      "受众契合 +7.4"
+    ],
+    "snippet": "Hi HN, two weeks ago, OpenAI released Skydive. It&#x27;s really powerful and amazing, I think.\nBut it&#x27;s also expensive. Even people like my friends with a 500 USD plan cannot use it freely.<p>I tried some open-source alternatives, but found they had different problems, so I decided to develop m",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 0.54
+  },
+  {
+    "uid": "80d6537a038f418b",
+    "title": "[HN] RedClaw, an open-source red team for AI agents",
+    "url": "https://github.com/1clawAI/redclaw",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-29T04:32:51+08:00",
+    "score": 57.4,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +1.4",
+      "时效 +13.0",
+      "受众契合 +10.0"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 0.63
+  },
+  {
     "uid": "92ddf548eb5e065a",
     "title": "[openai/codex] 0.181.0-alpha.34",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
@@ -490,6 +682,38 @@
     "ai": null,
     "first_seen": "2026-12-28",
     "raw_score": 0.67
+  },
+  {
+    "uid": "ce14e735ab7cfb76",
+    "title": "[Dev.to] One $120 approval, two refunds. Tracing the retry in Sentry",
+    "url": "https://dev.to/gde/one-120-approval-two-refunds-tracing-the-retry-in-sentry-e4e",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-28T09:59:43+08:00",
+    "score": 49.0,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +4.5",
+      "热度 +1.4",
+      "时效 +9.1",
+      "受众契合 +10.0"
+    ],
+    "snippet": "This is a submission for the Sentry Agent Tracing Challenge           What I Built   The first...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 1.5
   },
   {
     "uid": "a7032d9eb9abd1a2",
@@ -1510,6 +1734,72 @@
     "raw_score": 0.1
   },
   {
+    "uid": "f0c15209780c4d22",
+    "title": "[arXiv] CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering",
+    "url": "https://arxiv.org/abs/2612.42961v1",
+    "source_id": "arxiv",
+    "source_name": "arxiv",
+    "tier": "T0",
+    "published_at": "2026-12-27T01:53:42+08:00",
+    "score": 67.2,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T0 arxiv +20",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +10.3",
+      "时效 +4.9",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Machine learning engineering agents automate model development by writing code, running experiments and refining candidate solutions. In visual tasks, this workflow must also preserve record identities, image geometry and evaluator formats as outputs pass between stages. A high validation score does",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 11.0
+  },
+  {
+    "uid": "d4fa029c88255da5",
+    "title": "[arXiv] CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object",
+    "url": "https://arxiv.org/abs/2612.42946v1",
+    "source_id": "arxiv",
+    "source_name": "arxiv",
+    "tier": "T0",
+    "published_at": "2026-12-27T01:27:25+08:00",
+    "score": 67.1,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T0 arxiv +20",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +10.3",
+      "时效 +4.8",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Vision-language-action (VLA) models can perform many manipulation tasks from text prompts, but they need large demonstration datasets and fine-tuning for each robot and setting. They are often brittle when the robot, camera placement or scene changes. We present CRANE, a training-free alternative, i",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 11.0
+  },
+  {
     "uid": "4cbfc6ec65be7317",
     "title": "[HN] Ask HN: Which programming languages will die due to coding agents in 2027?",
     "url": "https://news.ycombinator.com/item?id=51063118",
@@ -1607,6 +1897,39 @@
     "raw_score": 0.6
   },
   {
+    "uid": "4218799475683ea6",
+    "title": "[arXiv] AdMuse Playable: An Agent for Automated Interactive Ad Production",
+    "url": "https://arxiv.org/abs/2612.42888v1",
+    "source_id": "arxiv",
+    "source_name": "arxiv",
+    "tier": "T0",
+    "published_at": "2026-12-26T23:37:57+08:00",
+    "score": 66.9,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T0 arxiv +20",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +10.3",
+      "时效 +4.7",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Interactive ads turn passive viewing into participation. Game demo ads let users try core gameplay, and product interactive ads reveal a product benefit through a short interaction. Producing a high-quality interactive ad still depends on manual work and typically requires a significant investment o",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 11.0
+  },
+  {
     "uid": "d8a3ac80f79094ad",
     "title": "[Dev.to] The refund was approved. My agent told the customer it wasn't.",
     "url": "https://dev.to/vinimabreu/the-refund-was-approved-my-agent-told-the-customer-it-wasnt-4k8i",
@@ -1670,6 +1993,105 @@
     "ai": null,
     "first_seen": "2026-12-26",
     "raw_score": 0.42000000000000004
+  },
+  {
+    "uid": "52651c938b57afc4",
+    "title": "[arXiv] Reducing Hallucination in Turkish Tax-Ruling Question Answering: Agentic versus Vanilla RAG at Two Model Scales",
+    "url": "https://arxiv.org/abs/2612.42876v1",
+    "source_id": "arxiv",
+    "source_name": "arxiv",
+    "tier": "T0",
+    "published_at": "2026-12-26T23:15:09+08:00",
+    "score": 76.3,
+    "grade": "B",
+    "topic_id": "ai-engineering",
+    "topic_name": "AI 工程化",
+    "group": "ai-engineering",
+    "angles": [
+      "架构选型",
+      "评测与回归",
+      "成本与延迟"
+    ],
+    "reasons": [
+      "信源 T0 arxiv +20",
+      "赛道 AI 工程化 命中 2 词 +19.5",
+      "热度 +10.3",
+      "时效 +4.7",
+      "一手可复现材料 +4",
+      "受众契合 +8.9"
+    ],
+    "snippet": "In legal and tax question answering a system must not invent answers: refusing beats a confident wrong answer. Retrieval-augmented generation (RAG) lowers but does not remove this risk, and sensitive legal data often forces the use of small local models. We ask whether an agentic RAG pipeline halluc",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 11.0
+  },
+  {
+    "uid": "674c0c7d87b1a251",
+    "title": "[arXiv] EVOTEST: Self-Evolving Agent for Test Suite Generation with Repository Context",
+    "url": "https://arxiv.org/abs/2612.42872v1",
+    "source_id": "arxiv",
+    "source_name": "arxiv",
+    "tier": "T0",
+    "published_at": "2026-12-26T23:10:24+08:00",
+    "score": 66.9,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T0 arxiv +20",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +10.3",
+      "时效 +4.6",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Large Language Models (LLMs) have demonstrated significant potential in autonomous software engineering, yet test suite generation with repository context remains challenging due to structural blindness, coarse-grained feedback, and repeated failures. To address these limitations, we propose EVOTEST",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 11.0
+  },
+  {
+    "uid": "e0bd79030d520f28",
+    "title": "[arXiv] When Thought Takes Hold: Persistent Reasoning Memory for Long-Horizon LLM Agents",
+    "url": "https://arxiv.org/abs/2612.42852v1",
+    "source_id": "arxiv",
+    "source_name": "arxiv",
+    "tier": "T0",
+    "published_at": "2026-12-26T22:50:30+08:00",
+    "score": 66.9,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T0 arxiv +20",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +10.3",
+      "时效 +4.6",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Long-horizon LLM agents reason across multiple interaction rounds while incorporating new observations and intermediate results. However, crucial reasoning information may remain implicit in internal representations and be underutilized in subsequent computation, while final answers may fail to refl",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 11.0
   },
   {
     "uid": "d3e70e6f4bc59d4e",
@@ -1799,6 +2221,138 @@
     "ai": null,
     "first_seen": "2026-12-26",
     "raw_score": 1.8
+  },
+  {
+    "uid": "a965f6c0fae1e36e",
+    "title": "[arXiv] Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement",
+    "url": "https://arxiv.org/abs/2612.42782v1",
+    "source_id": "arxiv",
+    "source_name": "arxiv",
+    "tier": "T0",
+    "published_at": "2026-12-26T20:49:13+08:00",
+    "score": 72.7,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T0 arxiv +20",
+      "赛道 AI Agent 命中 2 词 +15.0",
+      "热度 +10.3",
+      "时效 +4.4",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Language model agents use context compaction to manage long interactions. Even when a summary retains a user's instructions, the agent may issue tool calls that violate them. To understand this gap, we conduct a mechanistic analysis of how compaction affects decision-making during tool use. First, a",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 11.0
+  },
+  {
+    "uid": "eb8ba294be1ff57e",
+    "title": "[arXiv] EEG-Council: Knowledge-Constrained and Audited Multi-Agent Systems for Trustworthy EEG Analysis",
+    "url": "https://arxiv.org/abs/2612.42760v1",
+    "source_id": "arxiv",
+    "source_name": "arxiv",
+    "tier": "T0",
+    "published_at": "2026-12-26T20:19:11+08:00",
+    "score": 77.2,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T0 arxiv +20",
+      "赛道 AI Agent 命中 2 词 +19.5",
+      "热度 +10.3",
+      "时效 +4.4",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "EEG analysis has long relied on manual feature and model selection, while pretraining-based routes demand large-scale data and compute. We present EEG-Council, an end-to-end, traceable, low-cost agent team for EEG analysis: it writes human knowledge as testable rules and a candidate space, completes",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 11.0
+  },
+  {
+    "uid": "39a83ac4d70bbb4b",
+    "title": "[arXiv] Towards Cutting Down on False Negatives with Agentic Threat Modeling",
+    "url": "https://arxiv.org/abs/2612.42759v1",
+    "source_id": "arxiv",
+    "source_name": "arxiv",
+    "tier": "T0",
+    "published_at": "2026-12-26T20:16:41+08:00",
+    "score": 66.7,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T0 arxiv +20",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +10.3",
+      "时效 +4.4",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Context and motivation: Security experts use threat modeling to manually identify software security threats and plan for appropriate countermeasures. Problem: This is an effort-intensive process and leaves room for uncertainty about potential false negatives (threats that have gone unnoticed). Large",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 11.0
+  },
+  {
+    "uid": "15afeb13c5828f8c",
+    "title": "[arXiv] EvoPart-Agent: Artifact-Grounded Agentic Refinement for Multi-Fidelity 3D-IC Partitioning",
+    "url": "https://arxiv.org/abs/2612.42749v1",
+    "source_id": "arxiv",
+    "source_name": "arxiv",
+    "tier": "T0",
+    "published_at": "2026-12-26T19:52:32+08:00",
+    "score": 66.6,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T0 arxiv +20",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +10.3",
+      "时效 +4.4",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Refining logic-to-tier assignments in three-dimensional integrated circuits (3D ICs) requires optimizing physical quality beyond structural cut objectives. Structural proxies are inexpensive but offer limited physical fidelity, whereas detailed evaluation incurs substantial computational cost. The c",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 11.0
   },
   {
     "uid": "32a173327a56d6a0",
@@ -2095,6 +2649,39 @@
     "raw_score": 0.9
   },
   {
+    "uid": "448f0e90cfe9d7c3",
+    "title": "[arXiv] Teaching Coding Agents Engineering Judgment",
+    "url": "https://arxiv.org/abs/2612.42393v1",
+    "source_id": "arxiv",
+    "source_name": "arxiv",
+    "tier": "T0",
+    "published_at": "2026-12-26T05:28:22+08:00",
+    "score": 65.6,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T0 arxiv +20",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +10.3",
+      "时效 +3.3",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Coding agents are trained and graded mostly on whether their code passes tests. Much of what separates a senior engineer from a capable one happens around the code: questioning a requirement nobody confirmed, covering the case a request implies and reporting only what was checked. We ask whether tha",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 11.0
+  },
+  {
     "uid": "cda08a1ced44e2d3",
     "title": "[HN] Show HN: Atlas: on-device Wikipedia and on-device AI",
     "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
@@ -2221,6 +2808,40 @@
     "ai": null,
     "first_seen": "2026-12-25",
     "raw_score": 0.2
+  },
+  {
+    "uid": "49f4ae582670cd22",
+    "title": "[arXiv] LLM-Based High-Precision Detection of Vulnerable Method APIs in Third-Party Libraries",
+    "url": "https://arxiv.org/abs/2612.42349v1",
+    "source_id": "arxiv",
+    "source_name": "arxiv",
+    "tier": "T0",
+    "published_at": "2026-12-26T03:24:36+08:00",
+    "score": 64.3,
+    "grade": "C",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T0 arxiv +20",
+      "赛道 Java/后端工程师 命中 2 词 +10.5",
+      "热度 +10.3",
+      "时效 +3.2",
+      "一手可复现材料 +4",
+      "受众契合 +7.4"
+    ],
+    "snippet": "As modern Java applications increasingly depend on open-source libraries, vulnerable method APIs (VMs) in third-party components have become critical attack vectors in the software supply chain, enabling adversaries to compromise downstream applications. Many software composition analysis tools rely",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 11.0
   },
   {
     "uid": "9df81067e713d259",
@@ -2351,6 +2972,39 @@
     "ai": null,
     "first_seen": "2026-12-25",
     "raw_score": 1.1700000000000002
+  },
+  {
+    "uid": "f9db914e325132bb",
+    "title": "[arXiv] Merged, but Maintained? Refactoring and Code Quality in Agent-Authored Pull Requests",
+    "url": "https://arxiv.org/abs/2612.42292v1",
+    "source_id": "arxiv",
+    "source_name": "arxiv",
+    "tier": "T0",
+    "published_at": "2026-12-26T01:17:26+08:00",
+    "score": 65.3,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T0 arxiv +20",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +10.3",
+      "时效 +3.0",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Autonomous coding agents can now submit pull requests to open-source repositories, raising questions about the quality of the code they produce. In this work, we collect approximately 5 million GitHub pull requests authored by coding agents and humans and study refactoring behavior and maintainabili",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 11.0
   },
   {
     "uid": "7e3c76b63fe1a443",
@@ -2714,6 +3368,39 @@
     "raw_score": 0.0
   },
   {
+    "uid": "1442900b376b0d99",
+    "title": "[arXiv] State Independence in Web API Testing: Patterns and Implications for LLM-Based Test Generation",
+    "url": "https://arxiv.org/abs/2612.42172v1",
+    "source_id": "arxiv",
+    "source_name": "arxiv",
+    "tier": "T0",
+    "published_at": "2026-12-25T22:21:13+08:00",
+    "score": 66.7,
+    "grade": "B",
+    "topic_id": "production-ai-coding",
+    "topic_name": "生产级 AI Coding",
+    "group": "ai-coding",
+    "angles": [
+      "质量门禁",
+      "回归与测试策略",
+      "成本与延迟核算"
+    ],
+    "reasons": [
+      "信源 T0 arxiv +20",
+      "赛道 生产级 AI Coding 命中 1 词 +10.5",
+      "热度 +10.3",
+      "时效 +2.9",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "State-independent integration tests do not rely on persistent state left by prior executions, other tests, or external processes, which makes them more reliable, reproducible, and maintainable. Although managing persistent state is especially important for API integration tests, little is known abou",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 11.0
+  },
+  {
     "uid": "77cc7677c21c1603",
     "title": "[Dev.to] And Now for Something Completely Different",
     "url": "https://dev.to/codenameone/and-now-for-something-completely-different-2a23",
@@ -2909,6 +3596,39 @@
     "ai": null,
     "first_seen": "2026-12-25",
     "raw_score": 0.0
+  },
+  {
+    "uid": "caa10bb532072356",
+    "title": "[arXiv] LLMUS-TGen: LLM-Assisted Abstract Test Case Generationfrom User Stories via Use-Case and CFG Modeling",
+    "url": "https://arxiv.org/abs/2612.42062v1",
+    "source_id": "arxiv",
+    "source_name": "arxiv",
+    "tier": "T0",
+    "published_at": "2026-12-25T19:37:02+08:00",
+    "score": 62.0,
+    "grade": "C",
+    "topic_id": "production-ai-coding",
+    "topic_name": "生产级 AI Coding",
+    "group": "ai-coding",
+    "angles": [
+      "质量门禁",
+      "回归与测试策略",
+      "成本与延迟核算"
+    ],
+    "reasons": [
+      "信源 T0 arxiv +20",
+      "赛道 生产级 AI Coding 命中 1 词 +6.0",
+      "热度 +10.3",
+      "时效 +2.7",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Requirements-based test generation derives test cases from software requirements to verify system behavior against user needs. User stories with acceptance criteria (ACs) are widely used to express functional requirements in agile development. Large Language Models (LLMs) offer potential for automat",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 11.0
   },
   {
     "uid": "11efaa36c28f711b",
@@ -9294,6 +10014,40 @@
     "raw_score": 2.07
   },
   {
+    "uid": "347db1eb71392213",
+    "title": "[GitHub] AkaraChen/agent-share — Agent Share is a DeepSeek Harness (DSH) plugin that lets you safely lend your Claude Code, Codex, and other agents to friends, without handing over your account or fiddling with networking.",
+    "url": "https://github.com/AkaraChen/agent-share",
+    "source_id": "gh-search",
+    "source_name": "gh-search",
+    "tier": "T0",
+    "published_at": "2026-12-21T23:52:10+08:00",
+    "score": 64.2,
+    "grade": "C",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T0 gh-search +20",
+      "赛道 AI 编程工具实测 命中 4 词 +20.0",
+      "热度 +0.8",
+      "时效 +0.5",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Agent Share is a DeepSeek Harness (DSH) plugin that lets you safely lend your Claude Code, Codex, and other agents to friends, without handing over your account or fiddling with networking.",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 0.66
+  },
+  {
     "uid": "2483560a98256f38",
     "title": "[GitHub] Motionsites-AI/walk-in-skill — Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus six open-source walk-in sites with their build prompts. By MotionSites.",
     "url": "https://github.com/Motionsites-AI/walk-in-skill",
@@ -13524,5 +14278,305 @@
     "ai": null,
     "first_seen": "2026-12-28",
     "raw_score": 12.0
+  },
+  {
+    "uid": "775a2b070ddeaa32",
+    "title": "[V2EX] [OpenAI] Codex CLI + Ego Browser 有这么搭配干活的吗？",
+    "url": "https://www.v2ex.com/t/1268416",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "最近在尝试使用 Codex CLI + Ego Browser（ego-lite） 搭建一套 AI 辅助开发工作流，主要用于前端项目的开发、浏览器操作、页面调试和自动化测试。目前整体体验还不错，不过要频繁的做确认流程才会继续下去，之前也没用过其他的流程，有没有更成熟的 AI Agent 前端开发工作流，可以实现编码、浏览器调试、问题修复和自动验证的完整闭环？",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "f11f8ed668cd9225",
+    "title": "[V2EX] [分享创造] 我们用自己做的远控工具 RockDesk，让一个 AI Agent 并行编译、测试、上线 6 个平台安装包",
+    "url": "https://www.v2ex.com/t/1268397",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI Agent 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "以前每次发版要在 Linux、Mac、Windows 三台机器间来回切窗口跑构建，现在直接用我们自己做的 RockDesk（ rds <id> shell / cp / screenshot / click / key ），让一个 AI Agent 同时指挥三台机器跑完整套流程： 1. 并行编译（6 个包） Linux 本机：Android 签名 APK + Linux amd64 focal .deb Mac：Linux arm64 .deb （colima）+ macOS arm64 / x86_64 公证 DMG Windows： zigbuild 交叉编 CLI，通过 RockDesk",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "514bdb3b826ad907",
+    "title": "[V2EX] [分享创造] 感谢 Tibo, 周末小薅 Codex，纯 VibeCoding 做了一个 3D 的个人网站，欢迎访问",
+    "url": "https://www.v2ex.com/t/1268395",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "自从知道 Tibo 从圣诞开始要不断重置后，我辗转反侧不想白白浪费这个机会[狗头]，想来想去还是做一个个人网站，毕竟 vibe 了这么久，一直为工作，没有为自己做过什么东西🫡. （后面还是要尝试多做，不然个人网站都没啥放的😂） 整体是用 GPT-6.3 Astra + Codex，通过 Blender + Three.js + 一些图生 3D，只能说现在 AI 基本无敌，整个网站的所有思路设计构思开发部署全流程全部交给 AI，画个草图直接大聊特聊即可. 网站地址： songlh.top 建议 PC 端访问，最新谷歌浏览器更好. 因为这个网站基本都是静态网页，主要是模型和设计，没啥可开源的代码，",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "adde8ba31baccf6a",
+    "title": "[V2EX] [酷工作] 招聘： 资深安全工程师（企业整体安全架构 + AI Agent / Web3 安全）， 高级安全工程师（数字资产平台安全运营 + 云基础设施防护）， 全球合规负责人（地点不限，远程）， 合规官（香港办公）",
+    "url": "https://www.v2ex.com/t/1268392",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 65.8,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI Agent 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Position 一：资深安全工程师（企业整体安全架构 + AI Agent / Web3 安全） Job Type: Full-Time ，Remote PS： 全日制本科及以上学历，具备企业整体安全体系建设能力，覆盖员工账号、研发流程、云基础设施、生产服务及用户数据安全，熟悉 AWS/GCP、Linux、Kubernetes、CI/CD、IAM 及密钥管理。 具备 AI Agent 与 Web3 安全实践能力，了解 LLM、MCP、Tool Calling 及代码执行沙箱安全机制，能够防范提示词注入、工具越权、数据泄露，并保障钱包私钥、交易签名及链上资金安全。 具备安全工程与开发能力，掌握",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "ecadc30443beeac5",
+    "title": "[V2EX] [问与答] 怎么让 Gemini Antigravity 智能体定时优化，让他更懂你：",
+    "url": "https://www.v2ex.com/t/1268430",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 59.8,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI Agent 命中 2 词 +13.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "提示词： /grill-me 我需要定时优化一些项目上或全局上的 Agent 提示词。避免我犯懒，没有主动去优化一些提示词，导致有一些过期或者错误内容，还有一些新内容没有同步到。怎么设计定时任务，从第一性原理出发，给两方案",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "9b4670d474c7e0eb",
+    "title": "[IT之家] 曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI",
+    "url": "https://www.ithome.com/1/048/890.htm",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 55.0,
+    "grade": "C",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 大模型更新迭代测评 命中 1 词 +10.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +8.1"
+    ],
+    "snippet": "IT之家 12 月 29 日消息，消息源 @icedritual 昨日（12 月 28 日）在 X 平台发布推文， 爆料称 Grok 4.8 模型在 Artificial Analysis 智能指数上的得分约为 60 分。 IT之家查询公开资料，@icedritual 在 AI 模型爆料圈内有较高可信度，以“发布日历”著称。消息源称 SpaceXSI（前身为 xAI）的新一代模型 Grok 4.8 将于本周二发布，在 Artificial Analysis 智能指数上的得分约为 60 分。 SpaceX 原计划为 Grok 4.8 采用 1.7 万亿参数的非循环模型。马斯克在平安夜宣布放弃该方",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "11fe7a741a87ae82",
+    "title": "[V2EX] [人工智能] 兄弟们有无去 AI 味的方法",
+    "url": "https://www.v2ex.com/t/1268405",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 53.5,
+    "grade": "C",
+    "topic_id": "ai-general",
+    "topic_name": "人工智能",
+    "group": "model-frontier",
+    "angles": [
+      "技术路线辨析",
+      "一手论文解读",
+      "产业影响"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 人工智能 命中 1 词 +9.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +8.1"
+    ],
+    "snippet": "目前的方案就是搞个词库 ban 掉常见 ai 词，然后和 AI 说逻辑链条不用那么完整全部写出来，效果只能说勉勉强强",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "ec826885942da30e",
+    "title": "[V2EX] [酷工作] 团队招聘，欢迎投递",
+    "url": "https://www.v2ex.com/t/1268420",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 52.7,
+    "grade": "C",
+    "topic_id": "programmer-divide",
+    "topic_name": "AI 时代程序员能力分水岭",
+    "group": "people-org",
+    "angles": [
+      "一手数据",
+      "能力模型重构",
+      "反例与边界"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 时代程序员能力分水岭 命中 1 词 +9.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +7.4"
+    ],
+    "snippet": "招聘全干工程师，请看微信链接，哈哈： https://mp.weixin.qq.com/s/zc2nX7fe-XWJBiiZxQG0Mw",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "21e879410a9a601f",
+    "title": "[V2EX] [程序员] 开源项目：分享文件很简单，选中文件，得到分享链接",
+    "url": "https://www.v2ex.com/t/1268414",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 52.7,
+    "grade": "C",
+    "topic_id": "programmer-divide",
+    "topic_name": "AI 时代程序员能力分水岭",
+    "group": "people-org",
+    "angles": [
+      "一手数据",
+      "能力模型重构",
+      "反例与边界"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 时代程序员能力分水岭 命中 1 词 +9.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +7.4"
+    ],
+    "snippet": "分享的文件大小无限制，都是秒出链接。 也可以自己部署免费的 cloudflare。 有桌面版和 CLI 可选。 仓库： https://github.com/WindShare/windshare",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-29",
+    "raw_score": 10.0
   }
 ]
