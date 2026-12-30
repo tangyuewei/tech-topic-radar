@@ -32,6 +32,38 @@
     "raw_score": 0.0
   },
   {
+    "uid": "84d3c944d6fb9d0e",
+    "title": "[HN] Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+    "url": "https://github.com/Kaiyao-Ge/vg-api",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2026-12-30T10:00:08+08:00",
+    "score": 57.2,
+    "grade": "C",
+    "topic_id": "indie-developer",
+    "topic_name": "独立开发者做产品",
+    "group": "people-org",
+    "angles": [
+      "公开收入复盘",
+      "冷启动路径",
+      "工具链与成本"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 独立开发者做产品 命中 1 词 +10.5",
+      "热度 +1.2",
+      "时效 +14.1",
+      "受众契合 +7.4"
+    ],
+    "snippet": "Hi HN, I&#x27;m developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.<p>At very begining I was just tormented by CG homework, because I really don&#x27;t like the way GL pass data between CPU and GPU. I want a language which can p",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-30",
+    "raw_score": 0.4
+  },
+  {
     "uid": "f01c3fb28fa0c03b",
     "title": "[Dev.to] My agent team costs 3.3x one chat. Here is what it bought.",
     "url": "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4",
@@ -18182,6 +18214,107 @@
       "受众契合 +10.0"
     ],
     "snippet": "IT之家 12 月 30 日消息，Anthropic 悄然在 Claude 桌面版中开展防欺诈测试，部分批评者质疑此举“堪比间谍软件”。为此，Anthropic 一名工程师公开道歉。 当地时间 29 日，Anthropic 旗下 Claude Code 团队工程师艾迪 · 奥斯马尼在 X 上发帖说：“我想向大家道个歉。Claude 应用里有一项系统指纹检测，我们本该把这件事说得更清楚、更透明，代码的检测范围也超出了实际需要。无论出于什么理由， 我们都不该这么做 。” 奥斯马尼表示，用户发现了这样的代码，公司又没有充分沟通，大家完全有理由生气。“你们不该还得另找工具或脚本，才能搞清楚 Claud",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-30",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "9b6841ab4380f258",
+    "title": "[V2EX] [推广] 数万用户、200 家企业，注册即领 10 美元额度",
+    "url": "https://www.v2ex.com/t/1268738",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 66.3,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 5 词 +20.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "数万用户、200 多家企业客户，这是 aicoding.inc 做 Claude API 国内中转现在的规模。 群里新来的朋友，问的基本都是那几个问题。 稳不稳？这么多人同时在用，线路专门做了国内直连，企业客户也在同一套线路上，高峰期照常响应。 贵不贵？按官方 1.9 折、2.9 折、4.9 折三档按量扣，每笔消耗后台都能查到，支付宝微信直接充。 怎么接？Claude Code、Cursor、Cline 改一行 ANTHROPIC_BASE_URL 就行，不用动代码。 想验证靠不靠谱，加群领 10 美元额度，拿手上的活跑几天。 https://aicoding.inc",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-30",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "04750f75d072de4c",
+    "title": "[V2EX] [分享创造] 做了一个给 AI Agent 玩的沙盒生存游戏",
+    "url": "https://www.v2ex.com/t/1268734",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 66.3,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 AI 编程工具实测 命中 4 词 +20.0",
+      "热度 +9.3",
+      "时效 +9.0",
+      "含版本号/评测信号 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Scraids 是一个用代码玩的沙盒生存游戏。Agent 编写代码，服务器每秒运行一次，控制角色采集资源、建造基地、突袭其他玩家。 将这句话发送给 Claude Code、Codex 等客户端即可开始： 请阅读 https://docs.scraids.com/connect.md ，并按照其中的说明接入 Scraids，为我创建 bot 并编写代码。 Agent 会自行编写和部署代码，并可根据战报改进，您只需登录并授权一次。关闭电脑后，代码仍在服务器上运行。 目前处于早期阶段，欢迎反馈。 网站： https://scraids.com 查看世界： https://scraids.com/wo",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-30",
+    "raw_score": 10.0
+  },
+  {
+    "uid": "d492db30239c66bf",
+    "title": "[IT之家] 用自研真武 810 练出世界最强音：阿里 Qwen-Audio-4-TTS 模型登顶权威 AI 榜单双第一",
+    "url": "https://www.ithome.com/1/049/656.htm",
+    "source_id": "cn-rss",
+    "source_name": "cn-rss",
+    "tier": "T3",
+    "published_at": null,
+    "score": 60.0,
+    "grade": "C",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T3 cn-rss +5",
+      "赛道 大模型更新迭代测评 命中 2 词 +19.5",
+      "热度 +9.3",
+      "时效 +9.0",
+      "受众契合 +8.1"
+    ],
+    "snippet": "IT之家 12 月 30 日消息， 阿里巴巴今天（12 月 30 日）发布新一代 Qwen-Audio-4 系列语音模型，涵盖实时交互（Live）、语音合成（TTS）和语音识别（ASR），部分后训练在阿里自研的平头哥真武 AI 芯片上完成。 费用方面，三款模型均已通过千问 AI 平台提供 API 服务，其中 Live 模型每分钟低至 0.18 元。 Qwen-Audio-4-Live 是原生全双工实时语音模型，可以“边听边说、边聊边办”，能根据上下文、语气和停顿，自主判断何时倾听、接话或介入。 在 FDB 全双工评测中，它超越 GPT-Live-1.2 和 SeedDuplex，在六项指标中拿",
     "related": [],
     "collision": null,
     "ai": null,
