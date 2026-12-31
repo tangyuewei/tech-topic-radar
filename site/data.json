@@ -1,5 +1,102 @@
 [
   {
+    "uid": "4c6ab9431c9c4c52",
+    "title": "[HN] Tattle HN: Opus 5.5 is aggressivly checking licenses",
+    "url": "https://news.ycombinator.com/item?id=51139671",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2027-01-01T06:33:02+08:00",
+    "score": 54.5,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 AI Agent 命中 1 词 +4.5",
+      "热度 +1.1",
+      "时效 +14.9",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.<p>I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-31",
+    "raw_score": 0.38
+  },
+  {
+    "uid": "7ddcd3de75777583",
+    "title": "[HN] Claude Code waited for me 3,136 times in 90 days",
+    "url": "https://news.ycombinator.com/item?id=51137781",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2027-01-01T03:40:02+08:00",
+    "score": 68.7,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +1.1",
+      "时效 +14.1",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Curious to know what it&#x27;s like for other folks, I feel like Claude spends more time waiting on me than doing the actual work and I&#x27;m unable to scale beyond 3 agents<p>When I try to run more, I either dont understand the context or it tells me a hyper specific thing to take a call on and I ",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-31",
+    "raw_score": 0.41000000000000003
+  },
+  {
+    "uid": "e2d7dcfb3edd844f",
+    "title": "[Dev.to] How I stop AI agents from burning money in a loop",
+    "url": "https://dev.to/shappy0/how-i-stop-ai-agents-from-burning-money-in-a-loop-45f6",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2027-01-01T01:52:36+08:00",
+    "score": 63.4,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 2 词 +15.0",
+      "热度 +0.8",
+      "时效 +13.6",
+      "受众契合 +10.0"
+    ],
+    "snippet": "An AI agent that gets stuck rarely crashes. It asks the model the same question, gets the same...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-31",
+    "raw_score": 0.0
+  },
+  {
     "uid": "e013942aa38ce274",
     "title": "[Dev.to] AI Built UIs That Don't Look AI Built",
     "url": "https://dev.to/codenameone/ai-built-uis-that-dont-look-ai-built-2lfa",
@@ -850,6 +947,38 @@
     "ai": null,
     "first_seen": "2026-12-31",
     "raw_score": 11.0
+  },
+  {
+    "uid": "ec63a02040a464fc",
+    "title": "[Dev.to] My AI agent's best feature is that it points",
+    "url": "https://dev.to/ronaksarda/my-ai-agents-best-feature-is-that-it-points-kep",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-31T00:54:50+08:00",
+    "score": 62.7,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 2 词 +19.5",
+      "热度 +0.8",
+      "时效 +8.4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Everyone is building agents that take over your computer.  But when someone is stuck in an app, they...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2026-12-31",
+    "raw_score": 0.6
   },
   {
     "uid": "c1f554e7bf5b3a9d",
@@ -19859,138 +19988,6 @@
     "collision": null,
     "ai": null,
     "first_seen": "2026-12-29",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "a9cdc3194bb4e849",
-    "title": "[V2EX] [分享创造] 你的 Vibe Coding 年度报告，请查收",
-    "url": "https://www.v2ex.com/t/1268618",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 56.8,
-    "grade": "C",
-    "topic_id": "ai-coding",
-    "topic_name": "AI 编程",
-    "group": "ai-coding",
-    "angles": [
-      "真实项目实测",
-      "能力边界",
-      "与人工编码对比"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 AI 编程 命中 1 词 +10.5",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "AI 写了 1,284,632 行代码。你认真读了 3 行。 因为那 3 行标红了。 给今年用 AI 做过东西的人，做了一个不太正经的年度报告： Vibe Coding Review 2026 。翻完这 36 页，领一张年度小票，看看你这一年到底给谁打了工。 https://vibe-coding-review-2026.pages.dev/ 怎么玩 手机上滑，电脑用滚轮或方向键翻页；想找某一页，点左下角的页码。 碰到五只小毛球开会，挨个点点看，它们各有各的反应。 点右上角「存图」保存当前页，可长按或下载 PNG。 点「分享到 X」可以搜一句台词，挑出最像你的那一张；发帖时记得手动附图。 翻到",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-29",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "9968b5238e2464f4",
-    "title": "[InfoQ] QCon AI New York 2026: The Future of the Engineering Org",
-    "url": "https://www.infoq.com/news/2026/12/future-engineering-org",
-    "source_id": "media-rss",
-    "source_name": "media-rss",
-    "tier": "T2",
-    "published_at": null,
-    "score": 56.6,
-    "grade": "C",
-    "topic_id": "ai-coding",
-    "topic_name": "AI 编程",
-    "group": "ai-coding",
-    "angles": [
-      "真实项目实测",
-      "能力边界",
-      "与人工编码对比"
-    ],
-    "reasons": [
-      "信源 T2 media-rss +10",
-      "赛道 AI 编程 命中 1 词 +6.0",
-      "热度 +12.6",
-      "时效 +9.0",
-      "受众契合 +10.0"
-    ],
-    "snippet": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers. By Daniel Dominguez",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-29",
-    "raw_score": 13.5
-  },
-  {
-    "uid": "0888d0830f671b60",
-    "title": "[V2EX] [酷工作] [杭州][3-10W/月] 招 AI 应用算法工程师，想找几个技术底子好、平时就喜欢折腾 AI 的人，一起做 AI 短剧",
-    "url": "https://www.v2ex.com/t/1268620",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 55.7,
-    "grade": "C",
-    "topic_id": "ai-engineering",
-    "topic_name": "AI 工程化",
-    "group": "ai-engineering",
-    "angles": [
-      "架构选型",
-      "评测与回归",
-      "成本与延迟"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 AI 工程化 命中 2 词 +10.5",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +8.9"
-    ],
-    "snippet": "最近看了不少简历，企业知识库 RAG、医疗问答 Agent 之类的项目看得有点麻了，想着来 V 站碰碰运气。 如果你平时自己就舍得花钱订阅各种 AI 产品，新模型出来喜欢第一时间跑跑实验，看到有意思的开源项目会去翻源码，有什么想法顺手就能自己做个产品出来，那应该挺聊得来的。 我们在做什么 杭州，做 AI 短剧的。 从网文、海内外短剧数据分析，到非标剧本、漫画、短剧的理解解析，再到剧本创作、分镜、图像视频生成、自动剪辑等，都有自己的研发团队，已经有多条成熟的管线在规模化生产。 现在主要是继续往深了做，提升各个环节的效果，同时也在做很多新的尝试。希望每次行业里有真正好用的新模型、新技术出来，我们都",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-29",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "847a3c9c5edbe809",
-    "title": "[V2EX] [OpenAI] 平常使用 codex 时，梯子需要开 tun 模式吗？开了 tun 模式问题好多",
-    "url": "https://www.v2ex.com/t/1268683",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 65.8,
-    "grade": "B",
-    "topic_id": "ai-coding-tools",
-    "topic_name": "AI 编程工具实测",
-    "group": "ai-coding",
-    "angles": [
-      "版本更新实测",
-      "横向对比",
-      "失败模式拆解",
-      "配置与成本"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 AI 编程工具实测 命中 2 词 +19.5",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "你们平常用 codex 的时候会开启梯子的 tun 模式吗？ 担心 ChatGPT 封号，所以我每次都是用 tun 模式，但我发现用 tun 模式问题很大，网络时不时会连接不上，微信有时候也会加载不出图片、发不出消息（即使我在全局扩展脚本中已经把相关的域名设置为直连），改成系统代理模式就完全正常。 最关键是即使开了 tun 模式，codex 也经常出现“正在重新连接”的情况，我以为是被降智了，测了一下，又没被降智。",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-30",
     "raw_score": 10.0
   }
 ]
