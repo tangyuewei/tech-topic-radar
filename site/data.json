@@ -1,5 +1,198 @@
 [
   {
+    "uid": "739f6a2f23e72273",
+    "title": "[Dev.to] 4 people, 748 PRs in 7 days: what keeps our AI coding pipeline from falling over",
+    "url": "https://dev.to/hon94csl/4-people-748-prs-in-7-days-what-keeps-our-ai-coding-pipeline-from-falling-over-abn",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2027-01-02T04:13:57+08:00",
+    "score": 59.5,
+    "grade": "C",
+    "topic_id": "ai-coding",
+    "topic_name": "AI 编程",
+    "group": "ai-coding",
+    "angles": [
+      "真实项目实测",
+      "能力边界",
+      "与人工编码对比"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI 编程 命中 1 词 +10.5",
+      "热度 +0.8",
+      "时效 +14.2",
+      "受众契合 +10.0"
+    ],
+    "snippet": "My original post is in Chinese. AI translated and shortened it into this version. The numbers come...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-01",
+    "raw_score": 0.0
+  },
+  {
+    "uid": "5c48966c29793747",
+    "title": "[Dev.to] Beyond Single-Turn Prompts: Building Transactional, Multi-Agent Entity Resolution on an 8GB Edge Node (Part 4)",
+    "url": "https://dev.to/htotapally/beyond-single-turn-prompts-building-transactional-multi-agent-entity-resolution-on-an-8gb-edge-4mo6",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2027-01-02T02:50:54+08:00",
+    "score": 68.1,
+    "grade": "B",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 2 词 +19.5",
+      "热度 +0.8",
+      "时效 +13.8",
+      "受众契合 +10.0"
+    ],
+    "snippet": "How we replaced brittle LLM prompt loops with a 3-layer Java 21 / Spring AI architecture, Fellegi-Sunter Bayesian linkage, neuro-symbolic invariant gates, and local polyglot RAGAS + DeepEval CI on an 8GB Jetson Orin Nano.",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-01",
+    "raw_score": 0.0
+  },
+  {
+    "uid": "0996cedd39716b1f",
+    "title": "[HN] Ask HN: How are you dealing with feature-slop while vibe coding",
+    "url": "https://news.ycombinator.com/item?id=51150246",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2027-01-02T02:37:36+08:00",
+    "score": 59.5,
+    "grade": "C",
+    "topic_id": "ai-coding",
+    "topic_name": "AI 编程",
+    "group": "ai-coding",
+    "angles": [
+      "真实项目实测",
+      "能力边界",
+      "与人工编码对比"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 AI 编程 命中 1 词 +10.5",
+      "热度 +1.2",
+      "时效 +13.8",
+      "受众契合 +10.0"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-01",
+    "raw_score": 0.48000000000000004
+  },
+  {
+    "uid": "7838e65c3cb8f5ea",
+    "title": "[HN] Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
+    "url": "https://news.ycombinator.com/item?id=51150064",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2027-01-02T02:25:29+08:00",
+    "score": 67.1,
+    "grade": "B",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 大模型更新迭代测评 命中 2 词 +20.0",
+      "热度 +1.2",
+      "时效 +13.7",
+      "受众契合 +8.1"
+    ],
+    "snippet": "TLDR: For people who genuinely care about _how_ the work is done, what are you doing to get the speed of LLMs without compromising the quality of your own coding standards?<p>--<p>I left Claude models at the end of November, before all of the recent negative sentiment, because they consistently igno",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-01",
+    "raw_score": 0.55
+  },
+  {
+    "uid": "a8eab702b7efd21e",
+    "title": "[HN] New center for light-based artificial intelligence",
+    "url": "https://mpl.mpg.de/news/article/new-center-for-light-based-artificial-intelligence",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2027-01-02T01:22:34+08:00",
+    "score": 57.4,
+    "grade": "C",
+    "topic_id": "ai-general",
+    "topic_name": "人工智能",
+    "group": "model-frontier",
+    "angles": [
+      "技术路线辨析",
+      "一手论文解读",
+      "产业影响"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 人工智能 命中 1 词 +10.5",
+      "热度 +1.3",
+      "时效 +13.5",
+      "受众契合 +8.1"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-01",
+    "raw_score": 0.52
+  },
+  {
+    "uid": "f5dfe7173fd659a5",
+    "title": "[HN] Show HN: mi1gba – Run Monkey Island 1 on a GBA",
+    "url": "https://github.com/iamjackg/mi1gba",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2027-01-02T00:56:17+08:00",
+    "score": 56.9,
+    "grade": "C",
+    "topic_id": "indie-developer",
+    "topic_name": "独立开发者做产品",
+    "group": "people-org",
+    "angles": [
+      "公开收入复盘",
+      "冷启动路径",
+      "工具链与成本"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 独立开发者做产品 命中 1 词 +10.5",
+      "热度 +1.7",
+      "时效 +13.3",
+      "受众契合 +7.4"
+    ],
+    "snippet": "As I wrote in the README, I want to be extremely upfront that this project was written entirely by Claude. With Anthropic&#x27;s 2x token limits, I decided to have some fun and give in to full vibe coding.<p>This is a SCUMM interpreter built specifically to run The Secret of Monkey Island on the Gam",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-01",
+    "raw_score": 0.86
+  },
+  {
     "uid": "511a81fa11bcde73",
     "title": "[HN] Newer Claude seems more willing to implement user tracking",
     "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
@@ -325,6 +518,39 @@
     "raw_score": 1.9700000000000002
   },
   {
+    "uid": "906f91eaddff570d",
+    "title": "[HN] HarnessTax: How much does the harness matter for coding agents?",
+    "url": "https://arxiv.org/abs/2612.05657",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2027-01-01T17:10:40+08:00",
+    "score": 66.2,
+    "grade": "B",
+    "topic_id": "harness-engineering",
+    "topic_name": "harness 工程与 agent 开发实战",
+    "group": "agent-harness",
+    "angles": [
+      "可复现实验",
+      "上下文预算",
+      "工具契约设计",
+      "沙箱与权限"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 harness 工程与 agent 开发实战 命中 2 词 +19.5",
+      "热度 +1.2",
+      "时效 +11.5",
+      "受众契合 +10.0"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-01",
+    "raw_score": 0.45999999999999996
+  },
+  {
     "uid": "268a297a5383b1dc",
     "title": "[Dev.to] browser-use: a browser agent that writes Python against raw CDP",
     "url": "https://dev.to/alexr/browser-use-a-browser-agent-that-writes-python-against-raw-cdp-28ii",
@@ -553,6 +779,38 @@
     "ai": null,
     "first_seen": "2027-01-01",
     "raw_score": 12.0
+  },
+  {
+    "uid": "7c89a9b28ab5c6a4",
+    "title": "[HN] Show HN: Creating lean proofs for more minor theories with public agents",
+    "url": "https://github.com/rubberduckmaths/octonary-cubic",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2027-01-01T09:32:26+08:00",
+    "score": 53.1,
+    "grade": "C",
+    "topic_id": "indie-developer",
+    "topic_name": "独立开发者做产品",
+    "group": "people-org",
+    "angles": [
+      "公开收入复盘",
+      "冷启动路径",
+      "工具链与成本"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 独立开发者做产品 命中 1 词 +10.5",
+      "热度 +1.3",
+      "时效 +9.9",
+      "受众契合 +7.4"
+    ],
+    "snippet": "The recent big proofs coming in contain fundamental new tools that can solve many 1000&#x27;s of problems out there. Anthropics langlands drop yesterday unblocks many 1000&#x27;s of theories after a quick audit of what it contains and what&#x27;s still out there. They are currently being used to sol",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-01",
+    "raw_score": 0.49
   },
   {
     "uid": "148a50ec16e56703",
@@ -1835,6 +2093,38 @@
     "raw_score": 0.78
   },
   {
+    "uid": "b782aa0d7beeb74c",
+    "title": "[Dev.to] My agent retrained itself on its own mistakes. Its gate rejected the new model.",
+    "url": "https://dev.to/mzee04/my-agent-retrained-itself-on-its-own-mistakes-its-gate-rejected-the-new-model-2hco",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-31T03:37:13+08:00",
+    "score": 50.1,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +1.5",
+      "时效 +5.6",
+      "受众契合 +10.0"
+    ],
+    "snippet": "I built an agent that retrains itself on its own mistakes. Then I gave it a rule: a new model only...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-01",
+    "raw_score": 1.6
+  },
+  {
     "uid": "9845a7a80348df95",
     "title": "[HN] Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
     "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
@@ -2324,6 +2614,38 @@
     "ai": null,
     "first_seen": "2026-12-30",
     "raw_score": 1.98
+  },
+  {
+    "uid": "c957084a6d470741",
+    "title": "[Dev.to] Vibe Coding, Where Are You? In My Personal Toolbox.",
+    "url": "https://dev.to/startupcafe/vibe-coding-where-are-you-in-my-personal-toolbox-1eeb",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-30T22:41:09+08:00",
+    "score": 53.0,
+    "grade": "C",
+    "topic_id": "ai-coding",
+    "topic_name": "AI 编程",
+    "group": "ai-coding",
+    "angles": [
+      "真实项目实测",
+      "能力边界",
+      "与人工编码对比"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI 编程 命中 1 词 +10.5",
+      "热度 +3.5",
+      "时效 +5.1",
+      "受众契合 +10.0"
+    ],
+    "snippet": "This is my last post of 2026 and my first post for The Startup Café. While typing this, it reminded...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-01",
+    "raw_score": 3.7
   },
   {
     "uid": "a7aea26e7bdbdef2",
@@ -6171,6 +6493,40 @@
     "ai": null,
     "first_seen": "2026-12-28",
     "raw_score": 0.2
+  },
+  {
+    "uid": "c21a117bae7adbf2",
+    "title": "[GitHub] starl3xx/ethical-genealogy-agent-kit — Plugin for Claude Code, Codex, Gemini, Hermes and Grok Bot, and open-source kit for ethical AI genealogy research: a human desk with ready searches for 63 archives, a register of who may search 200+ archives, checks for family tree files and outside skills, handwriting review, a multi-agent coordinator, privacy for living people, and family charts",
+    "url": "https://github.com/starl3xx/ethical-genealogy-agent-kit",
+    "source_id": "gh-search",
+    "source_name": "gh-search",
+    "tier": "T0",
+    "published_at": "2026-12-28T11:33:35+08:00",
+    "score": 65.6,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T0 gh-search +20",
+      "赛道 AI 编程工具实测 命中 4 词 +20.0",
+      "热度 +1.0",
+      "时效 +1.6",
+      "一手可复现材料 +4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Plugin for Claude Code, Codex, Gemini, Hermes and Grok Bot, and open-source kit for ethical AI genealogy research: a human desk with ready searches for 63 archives, a register of who may search 200+ archives, checks for family tree files and outside skills, handwriting review, a multi-agent coordina",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-01",
+    "raw_score": 1.03
   },
   {
     "uid": "ed2bbdf875896b52",
@@ -19597,375 +19953,5 @@
     "ai": null,
     "first_seen": "2026-12-28",
     "raw_score": 10.0
-  },
-  {
-    "uid": "0afe3415d77198f7",
-    "title": "[V2EX] [推广] [LinkAGI] Codex 一次 4 分、一次 1 毛 3：差价主要从输出 token 来",
-    "url": "https://www.v2ex.com/t/1268109",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 65.8,
-    "grade": "B",
-    "topic_id": "ai-coding-tools",
-    "topic_name": "AI 编程工具实测",
-    "group": "ai-coding",
-    "angles": [
-      "版本更新实测",
-      "横向对比",
-      "失败模式拆解",
-      "配置与成本"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 AI 编程工具实测 命中 2 词 +19.5",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "给站里用 Codex 的朋友做了个 费用计算器 ，不用登录，也不用传日志，改下输入和输出量就能估。 拿 Pro 组 GPT-6.3 Astra 举例：输入 10 万 token，其中 9 万读缓存。输出 1,000 token，约 0.039 元 ；如果输出 10,000 token，约 0.129 元 。两次输入相同，差价主要在多出来的输出上。页面里点「试试输出 10,000」可以直接对比。 按 12 月 24 日的单价 估算，没计缓存写入和额外工具费。计算器目前也支持 Pro、Pro+ 组的 6.3 Astra、6.2 Astra 和 6.2 Sol。 LinkAGI 是我们做的 API ",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "bcbece89e135b2f0",
-    "title": "[V2EX] [程序员] 周末猛刷 codex 两管额度，感觉根本没休息到啊",
-    "url": "https://www.v2ex.com/t/1268104",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 65.8,
-    "grade": "B",
-    "topic_id": "ai-coding-tools",
-    "topic_name": "AI 编程工具实测",
-    "group": "ai-coding",
-    "angles": [
-      "版本更新实测",
-      "横向对比",
-      "失败模式拆解",
-      "配置与成本"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 AI 编程工具实测 命中 2 词 +19.5",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "好消息是把这周和下周的活都干个七七八八了，可以小摸一下鱼🐟",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "124e5c41c5d5f526",
-    "title": "[V2EX] [iPhone] Java 后端开发失业后从 0 到 1 撮一个 app 已上架美区 app store 可愁死我了",
-    "url": "https://www.v2ex.com/t/1268133",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 63.7,
-    "grade": "C",
-    "topic_id": "java-backend",
-    "topic_name": "Java/后端工程师",
-    "group": "backend",
-    "angles": [
-      "版本升级实测",
-      "默认参数变更与坑",
-      "性能对比与调优",
-      "生产故障复盘"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 Java/后端工程师 命中 3 词 +20.0",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +7.4"
-    ],
-    "snippet": "RT，先介绍一下 App： HabitFlip 是一款帮助用户养成好习惯、打卡戒除坏习惯的 App，目前上架了美区 App Store。链接放在这里：HabitFlip。 跟身边朋友聊下来，大家的第一反应大多是“感觉没什么意思”。我自己也有些担心，这类产品的目标用户是不是比较少。 之所以选这个方向，是一个多月前注册了 Muse，让它抓取和分析独立开发者的产品赛道。当时看到健康类 App 有增长，最后推荐到了习惯管理这个方向。从开始开发到发布，前后花了差不多一个月。 现在上架十多天，浏览量和下载量都很少，也尝试投了 Apple Ads，但获客成本比预期高。做到这一步有点迷茫：是产品定位太宽泛，还",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "f2daa95f24f5ad57",
-    "title": "[V2EX] [OpenAI] 关于 codex 的额外额度购买问题",
-    "url": "https://www.v2ex.com/t/1268205",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 65.8,
-    "grade": "B",
-    "topic_id": "ai-coding-tools",
-    "topic_name": "AI 编程工具实测",
-    "group": "ai-coding",
-    "angles": [
-      "版本更新实测",
-      "横向对比",
-      "失败模式拆解",
-      "配置与成本"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 AI 编程工具实测 命中 2 词 +19.5",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "目前是通过 google play 订阅的 plus，但是目前工作中经常遇到事情来会集中使用，就很容易触发五小时的限额。目前已经设置了三个定时任务最大化的撸五小时额度，但是有时候还是不够用，想着购买一点额外的额度以备急用的情况 今天搞了下发现选 google play（绑定的招行万事达信用卡）和信用卡（招行万事达信用卡）都会提示《你所在地区不支持结账》 大家有没有购买成功的方法或者渠道,目前账号是新加坡的",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "b710020978c28402",
-    "title": "[V2EX] [问与答] 30 岁信贷金融后端 Java 开发失业",
-    "url": "https://www.v2ex.com/t/1268245",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 63.7,
-    "grade": "C",
-    "topic_id": "java-backend",
-    "topic_name": "Java/后端工程师",
-    "group": "backend",
-    "angles": [
-      "版本升级实测",
-      "默认参数变更与坑",
-      "性能对比与调优",
-      "生产故障复盘"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 Java/后端工程师 命中 3 词 +20.0",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +7.4"
-    ],
-    "snippet": "年底公司裁员给 N+1，6 个月工资，现在考虑 2027 个人方向，给点建议 1.学 AI agent, 继续卷信贷后端开发 2.做日交易员，专注美股",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "c7937ca8dfddd0e9",
-    "title": "[V2EX] [推广] Crab AI - 一站式 AI 大模型 API 中转与订阅自动充值平台！Plus 低至 115/月，gpt-6.3-astra 单独优惠倍率",
-    "url": "https://www.v2ex.com/t/1268215",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 62.5,
-    "grade": "C",
-    "topic_id": "model-release-benchmark",
-    "topic_name": "大模型更新迭代测评",
-    "group": "model-frontier",
-    "angles": [
-      "官方口径核查",
-      "可复现实测",
-      "与上一代对照",
-      "定价与吞吐"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 大模型更新迭代测评 命中 3 词 +18.0",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +8.1"
-    ],
-    "snippet": "Crab AI - 一站式 AI 大模型 API 中转与订阅自动充值平台！ 认准官方 TG 群组： https://t.me/Crabai_chat 全系热门模型： 一个 API Key 即可无缝接入 GPT、Claude、Gemini、DeepSeek 等主流模型。 真实透明低价： 坚持真实模型、倍率公开透明，低价不复杂、无隐藏套路。 订阅自动充值： 支持主流 AI 订阅自动充值， Plus 低至 115 元/月起 ，省心高效。 高并发低门槛： 个人与团队同享完整权益，低门槛即可稳定接入高并发场景。 充值灵活便捷： 支持多种充值方式，即充即用，个人开发者与团队均友好。 ✅ 稳定高效 · 真实",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "ff9b6a8175e8f37c",
-    "title": "[V2EX] [程序员] 程序员在 AI 时代需要重新理解软件工程，现有的 vibe coding 工具未来还会有彻底的形态变化",
-    "url": "https://www.v2ex.com/t/1268216",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 56.8,
-    "grade": "C",
-    "topic_id": "ai-coding",
-    "topic_name": "AI 编程",
-    "group": "ai-coding",
-    "angles": [
-      "真实项目实测",
-      "能力边界",
-      "与人工编码对比"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 AI 编程 命中 1 词 +10.5",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "近期工作有感，但是身边的事不好上网说，于是用网上的事替代一下 xqc 可以通过许愿式编程做游戏 但 xqc 没有软件工程知识，也没有做游戏的知识 所以每个项目只有 demo 能看，当项目膨胀到一定程度，软件架构复杂度使他无法再维护项目，同时也没有任何游戏性。 说没有任何游戏性夸张了，但是看直播追踪了几个产品，真的没有诞生出真的游戏性。 我觉得这个问题不是个例，身边接触的人，明明他使用 AI 就与你有相同的能力，但是没有软件工程知识的人确实无法管理庞大的项目目录和进程，时间和空间都无法做到。 所以起码从目前的发展历程来看，未来的软件工程不会死，架构师的工作将长期存在，而且恐怕很难被优化。（在我理",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "345bfaf2d6ba47e8",
-    "title": "[V2EX] [Claude] 弹门户验证的是不是凉了",
-    "url": "https://www.v2ex.com/t/1268212",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 55.0,
-    "grade": "C",
-    "topic_id": "model-release-benchmark",
-    "topic_name": "大模型更新迭代测评",
-    "group": "model-frontier",
-    "angles": [
-      "官方口径核查",
-      "可复现实测",
-      "与上一代对照",
-      "定价与吞吐"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 大模型更新迭代测评 命中 1 词 +10.5",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +8.1"
-    ],
-    "snippet": "找人过的话,还能继续用吗",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "bd12ecead03b91f7",
-    "title": "[InfoQ] Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
-    "url": "https://www.infoq.com/news/2026/12/lean-code-verification",
-    "source_id": "media-rss",
-    "source_name": "media-rss",
-    "tier": "T2",
-    "published_at": null,
-    "score": 53.8,
-    "grade": "C",
-    "topic_id": "model-release-benchmark",
-    "topic_name": "大模型更新迭代测评",
-    "group": "model-frontier",
-    "angles": [
-      "官方口径核查",
-      "可复现实测",
-      "与上一代对照",
-      "定价与吞吐"
-    ],
-    "reasons": [
-      "信源 T2 media-rss +10",
-      "赛道 大模型更新迭代测评 命中 1 词 +6.0",
-      "热度 +11.7",
-      "时效 +9.0",
-      "受众契合 +8.1"
-    ],
-    "snippet": "Levent Alpöge reports using Anthropic's Claude to produce a Lean-verified proof of the Riemann Hypothesis and its generalised form, and released only the machine-checkable formalisation. The case shows how formal verification can check complex AI-assisted work, as in AWS's Cedar. Verification confir",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 12.5
-  },
-  {
-    "uid": "944487472b2e7bd0",
-    "title": "[JetBrains Blog] ReSharper 2026.3.2.1 Is Here!",
-    "url": "https://blog.jetbrains.com/dotnet/2026/12/28/resharper-2026-3-2-1",
-    "source_id": "official-rss",
-    "source_name": "official-rss",
-    "tier": "T0",
-    "published_at": null,
-    "score": 70.6,
-    "grade": "B",
-    "topic_id": "ai-coding",
-    "topic_name": "AI 编程",
-    "group": "ai-coding",
-    "angles": [
-      "真实项目实测",
-      "能力边界",
-      "与人工编码对比"
-    ],
-    "reasons": [
-      "信源 T0 official-rss +20",
-      "赛道 AI 编程 命中 1 词 +6.0",
-      "热度 +12.6",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "Is it just us, or does the version number look like a New Year’s countdown? 2026 → 3…2…1 → 2027! 🎉 With the holiday break just around the corner, here’s a closer look at how our last update of 2026 improves stability in Visual Studio 2026 and adds new ways to use AI coding agents […]",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 13.5
-  },
-  {
-    "uid": "c354d21ee96b979e",
-    "title": "[InfoQ] Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
-    "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026",
-    "source_id": "media-rss",
-    "source_name": "media-rss",
-    "tier": "T2",
-    "published_at": null,
-    "score": 68.0,
-    "grade": "B",
-    "topic_id": "java-backend",
-    "topic_name": "Java/后端工程师",
-    "group": "backend",
-    "angles": [
-      "版本升级实测",
-      "默认参数变更与坑",
-      "性能对比与调优",
-      "生产故障复盘"
-    ],
-    "reasons": [
-      "信源 T2 media-rss +10",
-      "赛道 Java/后端工程师 命中 2 词 +19.5",
-      "热度 +13.1",
-      "时效 +9.0",
-      "受众契合 +7.4"
-    ],
-    "snippet": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and Eclip",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 14.0
   }
 ]
