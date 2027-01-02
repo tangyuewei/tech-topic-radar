@@ -1,93 +1,93 @@
 {
-  "checked_at": "2027-01-01T23:00:00.168504+00:00",
+  "checked_at": "2027-01-02T04:57:20.372472+00:00",
   "sources": [
     {
       "source_id": "gh-releases",
       "ok": true,
       "items": 96,
       "error": "",
-      "duration_ms": 3551,
-      "checked_at": "2027-01-01T23:00:00.168504+00:00"
+      "duration_ms": 3049,
+      "checked_at": "2027-01-02T04:57:20.372472+00:00"
     },
     {
       "source_id": "gh-search",
       "ok": true,
       "items": 24,
       "error": "",
-      "duration_ms": 537,
-      "checked_at": "2027-01-01T22:59:57.154457+00:00"
+      "duration_ms": 795,
+      "checked_at": "2027-01-02T04:57:18.117997+00:00"
     },
     {
       "source_id": "official-rss",
       "ok": true,
       "items": 126,
       "error": "",
-      "duration_ms": 1235,
-      "checked_at": "2027-01-01T22:59:57.853127+00:00"
+      "duration_ms": 2067,
+      "checked_at": "2027-01-02T04:57:19.390541+00:00"
     },
     {
       "source_id": "anthropic-news",
       "ok": true,
       "items": 20,
       "error": "",
-      "duration_ms": 302,
-      "checked_at": "2027-01-01T22:59:56.919418+00:00"
+      "duration_ms": 408,
+      "checked_at": "2027-01-02T04:57:17.732242+00:00"
     },
     {
       "source_id": "arxiv",
       "ok": true,
       "items": 16,
       "error": "",
-      "duration_ms": 3597,
-      "checked_at": "2027-01-01T23:00:00.215121+00:00"
+      "duration_ms": 15430,
+      "checked_at": "2027-01-02T04:57:32.754372+00:00"
     },
     {
       "source_id": "hn-algolia",
       "ok": true,
-      "items": 33,
+      "items": 32,
       "error": "",
-      "duration_ms": 1346,
-      "checked_at": "2027-01-01T22:59:57.964353+00:00"
+      "duration_ms": 1207,
+      "checked_at": "2027-01-02T04:57:18.531455+00:00"
     },
     {
       "source_id": "hn-top",
       "ok": true,
       "items": 0,
       "error": "",
-      "duration_ms": 1324,
-      "checked_at": "2027-01-01T22:59:57.942315+00:00"
+      "duration_ms": 1234,
+      "checked_at": "2027-01-02T04:57:18.559394+00:00"
     },
     {
       "source_id": "lobsters",
       "ok": true,
       "items": 25,
       "error": "",
-      "duration_ms": 692,
-      "checked_at": "2027-01-01T22:59:57.312782+00:00"
+      "duration_ms": 481,
+      "checked_at": "2027-01-02T04:57:17.806279+00:00"
     },
     {
       "source_id": "devto",
       "ok": true,
       "items": 60,
       "error": "",
-      "duration_ms": 1839,
-      "checked_at": "2027-01-01T22:59:58.758614+00:00"
+      "duration_ms": 1767,
+      "checked_at": "2027-01-02T04:57:19.500118+00:00"
     },
     {
       "source_id": "media-rss",
       "ok": true,
       "items": 95,
       "error": "",
-      "duration_ms": 812,
-      "checked_at": "2027-01-01T22:59:57.966578+00:00"
+      "duration_ms": 1276,
+      "checked_at": "2027-01-02T04:57:19.083171+00:00"
     },
     {
       "source_id": "cn-rss",
       "ok": true,
       "items": 80,
       "error": "",
-      "duration_ms": 651,
-      "checked_at": "2027-01-01T22:59:57.964216+00:00"
+      "duration_ms": 1050,
+      "checked_at": "2027-01-02T04:57:19.168260+00:00"
     }
   ]
 }

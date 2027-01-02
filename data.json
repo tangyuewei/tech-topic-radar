@@ -1,5 +1,106 @@
 [
   {
+    "uid": "8be959fb916d7adb",
+    "title": "[google-gemini/gemini-cli] Release v0.76.0-nightly.20270102.g4b0312ccb",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270102.g4b0312ccb",
+    "source_id": "gh-releases",
+    "source_name": "gh-releases",
+    "tier": "T0",
+    "published_at": "2027-01-02T09:34:34+08:00",
+    "score": 78.9,
+    "grade": "B",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T0 gh-releases +20",
+      "赛道 大模型更新迭代测评 命中 1 词 +10.5",
+      "热度 +11.2",
+      "时效 +14.1",
+      "含版本号/评测信号 +4",
+      "一手可复现材料 +4",
+      "受众契合 +8.1"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-02",
+    "raw_score": 12.0
+  },
+  {
+    "uid": "df407e0e9941c71f",
+    "title": "[HN] Claude fraud modules use prompt injection to deter agents from doing writeups",
+    "url": "https://news.ycombinator.com/item?id=51153304",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2027-01-02T06:47:43+08:00",
+    "score": 58.4,
+    "grade": "C",
+    "topic_id": "model-release-benchmark",
+    "topic_name": "大模型更新迭代测评",
+    "group": "model-frontier",
+    "angles": [
+      "官方口径核查",
+      "可复现实测",
+      "与上一代对照",
+      "定价与吞吐"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 大模型更新迭代测评 命中 1 词 +10.5",
+      "热度 +2.4",
+      "时效 +13.3",
+      "受众契合 +8.1"
+    ],
+    "snippet": "Apologies for the 500th Claude post.<p>I felt this was being under-discussed: both the Glistening Summit and Umber Finch fraud detection modules&#x2F;spyware came with a prompt injection to deter agents from not just removing it, but even doing a write up to understand how it works.<p>Umber Finch — ",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-02",
+    "raw_score": 1.57
+  },
+  {
+    "uid": "60117b1c7a0c9fea",
+    "title": "[HN] Nopilot: Disabling Nonconsensual Code Reviews from GitHub Copilot",
+    "url": "https://soatok.blog/2027/01/01/nopilot-disabling-nonconsensual-code-reviews-from-github-copilot",
+    "source_id": "hn-algolia",
+    "source_name": "hn-algolia",
+    "tier": "T1",
+    "published_at": "2027-01-02T05:12:48+08:00",
+    "score": 67.6,
+    "grade": "B",
+    "topic_id": "ai-coding-tools",
+    "topic_name": "AI 编程工具实测",
+    "group": "ai-coding",
+    "angles": [
+      "版本更新实测",
+      "横向对比",
+      "失败模式拆解",
+      "配置与成本"
+    ],
+    "reasons": [
+      "信源 T1 hn-algolia +15",
+      "赛道 AI 编程工具实测 命中 2 词 +19.5",
+      "热度 +1.2",
+      "时效 +12.9",
+      "受众契合 +10.0"
+    ],
+    "snippet": "",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-02",
+    "raw_score": 0.41
+  },
+  {
     "uid": "739f6a2f23e72273",
     "title": "[Dev.to] 4 people, 748 PRs in 7 days: what keeps our AI coding pipeline from falling over",
     "url": "https://dev.to/hon94csl/4-people-748-prs-in-7-days-what-keeps-our-ai-coding-pipeline-from-falling-over-abn",
@@ -386,6 +487,38 @@
     "ai": null,
     "first_seen": "2027-01-01",
     "raw_score": 1.4
+  },
+  {
+    "uid": "5b24f85d712d8380",
+    "title": "[Dev.to] Our Approval Rule Made Careful Agents Easier to Fool",
+    "url": "https://dev.to/seanjhkwon/our-approval-rule-made-careful-agents-easier-to-fool-32p5",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2027-01-01T21:37:46+08:00",
+    "score": 54.9,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +0.8",
+      "时效 +11.2",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Two larger models refused a secondhand approval in every run. Then we wrote a rule that told them which file to trust.",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-02",
+    "raw_score": 0.3
   },
   {
     "uid": "d909e7e7fd7e02e1",
@@ -1732,6 +1865,39 @@
     "raw_score": 0.31
   },
   {
+    "uid": "a7dc1f9d633ac5ec",
+    "title": "[Dev.to] AI Agents: My Recap of 2026 and an Outlook to 2027",
+    "url": "https://dev.to/expecho/ai-agents-my-recap-of-2026-and-an-outlook-to-2027-42mk",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-31T20:24:40+08:00",
+    "score": 52.1,
+    "grade": "C",
+    "topic_id": "harness-engineering",
+    "topic_name": "harness 工程与 agent 开发实战",
+    "group": "agent-harness",
+    "angles": [
+      "可复现实验",
+      "上下文预算",
+      "工具契约设计",
+      "沙箱与权限"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 harness 工程与 agent 开发实战 命中 2 词 +10.5",
+      "热度 +0.8",
+      "时效 +6.9",
+      "受众契合 +10.0"
+    ],
+    "snippet": "2026 was all about the harness. In 2027 I want to close the loop: feed telemetry, customer response and adoption metrics back to the agent.",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-02",
+    "raw_score": 0.7
+  },
+  {
     "uid": "372165c9265ddc0a",
     "title": "[Dev.to] I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
     "url": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
@@ -1829,6 +1995,70 @@
     "ai": null,
     "first_seen": "2026-12-31",
     "raw_score": 0.6
+  },
+  {
+    "uid": "a2cd9b16932bed79",
+    "title": "[Dev.to] What Engineering Teams Should Plan for Agentic AI in 2027",
+    "url": "https://dev.to/startupcafe/what-engineering-teams-should-plan-for-agentic-ai-in-2027-13in",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-31T15:16:38+08:00",
+    "score": 52.4,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +3.2",
+      "时效 +6.2",
+      "受众契合 +10.0"
+    ],
+    "snippet": "Build an agentic AI roadmap from the parts your agents share, with a tested Python script that puts agents, shared parts and outside dates on one calendar.",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-02",
+    "raw_score": 3.4
+  },
+  {
+    "uid": "d4e2f490801d68c8",
+    "title": "[Dev.to] Your Trading Agent Bought Bitcoin Twice. TLA+ Knows Why.",
+    "url": "https://dev.to/copyleftdev/your-trading-agent-bought-bitcoin-twice-tla-knows-why-5ck3",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-31T14:48:47+08:00",
+    "score": 50.2,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +1.0",
+      "时效 +6.2",
+      "受众契合 +10.0"
+    ],
+    "snippet": "One Bitcoin order, one saved client ID and an empty order list. Step through the retry that doubles a purchase, then challenge it in 14 TLA+ models.",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-02",
+    "raw_score": 1.1
   },
   {
     "uid": "0f09211740f49ea1",
@@ -2061,6 +2291,38 @@
     "raw_score": 0.6000000000000001
   },
   {
+    "uid": "b7f0905018d0c243",
+    "title": "[Dev.to] 2027: More Code. More Problems. More Opportunities.",
+    "url": "https://dev.to/suckup_de/2027-more-code-more-problems-more-opportunities-444l",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-31T06:16:56+08:00",
+    "score": 44.5,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +4.5",
+      "热度 +0.8",
+      "时效 +5.2",
+      "受众契合 +10.0"
+    ],
+    "snippet": "A New Year's perspective on software engineering, coding agents, technological change, and why I'm still excited to be a developer.",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-02",
+    "raw_score": 0.0
+  },
+  {
     "uid": "a0b84fa65b8f547e",
     "title": "[HN] Show HN: I indexed 200k UI components so Claude stops building its own",
     "url": "https://github.com/mishafyi/OpenDesign-MCP",
@@ -2123,6 +2385,39 @@
     "ai": null,
     "first_seen": "2027-01-01",
     "raw_score": 1.6
+  },
+  {
+    "uid": "e6af55d135bc7013",
+    "title": "[Dev.to] I put a presence check in front of every MCP server I run",
+    "url": "https://dev.to/niclydon/i-put-a-presence-check-in-front-of-every-mcp-server-i-run-4km7",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-31T03:34:55+08:00",
+    "score": 59.2,
+    "grade": "C",
+    "topic_id": "harness-engineering",
+    "topic_name": "harness 工程与 agent 开发实战",
+    "group": "agent-harness",
+    "angles": [
+      "可复现实验",
+      "上下文预算",
+      "工具契约设计",
+      "沙箱与权限"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 harness 工程与 agent 开发实战 命中 2 词 +19.5",
+      "热度 +0.8",
+      "时效 +5.0",
+      "受众契合 +10.0"
+    ],
+    "snippet": "In October 2026 I started taking credentials away from my agents. I have not finished.  The system I...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-02",
+    "raw_score": 0.3
   },
   {
     "uid": "9845a7a80348df95",
@@ -19649,309 +19944,6 @@
     "collision": null,
     "ai": null,
     "first_seen": "2026-12-27",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "ee7dbe58634772cf",
-    "title": "[TechCrunch] Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-    "source_id": "media-rss",
-    "source_name": "media-rss",
-    "tier": "T2",
-    "published_at": null,
-    "score": 59.1,
-    "grade": "C",
-    "topic_id": "ai-engineering",
-    "topic_name": "AI 工程化",
-    "group": "ai-engineering",
-    "angles": [
-      "架构选型",
-      "评测与回归",
-      "成本与延迟"
-    ],
-    "reasons": [
-      "信源 T2 media-rss +10",
-      "赛道 AI 工程化 命中 1 词 +10.5",
-      "热度 +11.7",
-      "时效 +9.0",
-      "受众契合 +8.9"
-    ],
-    "snippet": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-27",
-    "raw_score": 12.5
-  },
-  {
-    "uid": "6348ca6a72e366db",
-    "title": "[V2EX] [程序员] XXL-AI 演示站点，请勿攻击",
-    "url": "https://www.v2ex.com/t/1268027",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 56.8,
-    "grade": "C",
-    "topic_id": "ai-agent",
-    "topic_name": "AI Agent",
-    "group": "agent-harness",
-    "angles": [
-      "架构拆解",
-      "评测方法",
-      "真实任务成功率"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 AI Agent 命中 2 词 +10.5",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "1.简介 XXL-AI 是一个「 云本结合 」的 AI Agent 开发平台，提供两种同源同品牌、能力互补的交付形态，可按团队规模与使用场景独立选用，也可组合使用： 云版 ：B/S Web 应用。以 Agent 编排为中枢，标准化扩展「MCP + SKILL + RAG」，配套多供应商、空间隔离、RBAC 权限与流式对话等工程化底座，可快速构建并一键发布 Agent。开源、开箱即用，支持集群部署与生产落地。 本地版 ：跨平台桌面客户端：面向个人的本地工作台，围绕本机项目目录提供对话、文件读写、终端命令、Git 审核与文件 / 浏览器工具面板等能力；支持多 Agent 编排、项目记忆，安装即用、",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-27",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "18ec712d533912e4",
-    "title": "[V2EX] [分享创造] [开源] 做了个按提示词缓存成本自动交接长会话的本地插件（支持 Claude Code / DSH）",
-    "url": "https://www.v2ex.com/t/1268060",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 65.8,
-    "grade": "B",
-    "topic_id": "ai-coding-tools",
-    "topic_name": "AI 编程工具实测",
-    "group": "ai-coding",
-    "angles": [
-      "版本更新实测",
-      "横向对比",
-      "失败模式拆解",
-      "配置与成本"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 AI 编程工具实测 命中 2 词 +19.5",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "长程 Coding Agent 会话里，上下文管理常见有两条路：手动看窗口占用适时 /clear 重开，或者交给内置的自动 compact。实际用下来有两个工程问题： 手动估时机心智负担重，静态阈值也反映不了真实的缓存开销。 在 prompt cache 计费下，留在当前会话意味着每多跑一轮，窗口里的全部内容都要再付一次 cache read；重开新会话则是把必需的工作集重新付一次 cache write。手动看百分比不仅一直占精力，还把工作集和过时噪音混在同一个总数里。自动 compact 的静态阈值是同一个问题：不管等窗口快满，还是像 Claude Code 把 1M 模型的默认自动 co",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "7ec6a465f2f957cf",
-    "title": "[V2EX] [推广] 24h 实测可用率全公开+Claude 5.6/Kimi 3.2/Gemini 4，回帖送¥10 随便测",
-    "url": "https://www.v2ex.com/t/1268062",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 64.5,
-    "grade": "C",
-    "topic_id": "model-release-benchmark",
-    "topic_name": "大模型更新迭代测评",
-    "group": "model-frontier",
-    "angles": [
-      "官方口径核查",
-      "可复现实测",
-      "与上一代对照",
-      "定价与吞吐"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 大模型更新迭代测评 命中 3 词 +20.0",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +8.1"
-    ],
-    "snippet": "GogoAPI 的实时监控全摊在公网上，每小时探测加真实流式调用的首字延迟和缓存命中都能直接查，红了绿了一目了然。刚看了一眼，25 个模型这会儿全绿在线，近 24h 可用率 99.6%，下面附了刚截的图。 目前主力阵容包含 Claude Opus/Sonnet 5.6、Kimi K3.2 Flash，平时写代码常用的 GPT-6.3-Astra、DeepSeek-1214、Gemini 4、GLM 这些主流模型站内都已上架，全部包含在一个 Key 里，人民币按量不过期。 这期放 30 份¥10 体验金给还没领过的 V 友，送完附言结帖。注册后在设置页复制 GG-XXXXXX 编号回帖，顺手带一",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "5d6604a68ed5c0a8",
-    "title": "[V2EX] [分享发现] 被 GPT 推荐：做 vibe coding 时代最好用的国内托管平台",
-    "url": "https://www.v2ex.com/t/1268064",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 63.7,
-    "grade": "C",
-    "topic_id": "java-backend",
-    "topic_name": "Java/后端工程师",
-    "group": "backend",
-    "angles": [
-      "版本升级实测",
-      "默认参数变更与坑",
-      "性能对比与调优",
-      "生产故障复盘"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 Java/后端工程师 命中 5 词 +20.0",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +7.4"
-    ],
-    "snippet": "有客户没用过帽子云，是 GPT 把他推过来的。 有位朋友深夜发来一条消息：以前用热铁盒，昨天让 GPT 帮忙挑托管平台，GPT 说帽子云性价比很高，他就急着注册了。 我顺着去看了看他说的那份对比。GPT 把帽子云列进了值得重点看的候选，理由不是「便宜」两个字，而是 一个控制台里什么都有 。 GPT 是怎么挑的 GPT 看中的几点： 一站配齐 ：静态网站、容器化后端、PostgreSQL 和 Redis 放在同一个控制台。 Web 应用 ：可以直接部署 Docker 镜像，跑 Node.js、Python、Go、Java 这类后端。 价格 ：Web 应用 ¥9.45/月起，静态网站免费，每月还有",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "a0358b31df0d1883",
-    "title": "[V2EX] [OpenAI] Skydive 操作手机淘宝，这也太丝滑了吧",
-    "url": "https://www.v2ex.com/t/1268040",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 56.8,
-    "grade": "C",
-    "topic_id": "harness-engineering",
-    "topic_name": "harness 工程与 agent 开发实战",
-    "group": "agent-harness",
-    "angles": [
-      "可复现实验",
-      "上下文预算",
-      "工具契约设计",
-      "沙箱与权限"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 harness 工程与 agent 开发实战 命中 2 词 +10.5",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "最近给 PhysiClaw 的 MCP 做了一个网页版的 iPhone 控制界面。 摄像头拍摄 iPhone 屏幕，画面实时传到网页上。Skydive 用鼠标在网页上点击、滑动，机械臂就会在真实的 iPhone 屏幕上执行对应的动作。 本想只是试一下，没想到效果太丝滑了，简直有点科幻。视频是手持手机拍的，有点小抖动。 实测视频（B 站）",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "eecd65049936c6e0",
-    "title": "[V2EX] [分享创造] tmux-agents tmux 原生 多项目 多 AI 多角色的并行指挥台",
-    "url": "https://www.v2ex.com/t/1268030",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 56.8,
-    "grade": "C",
-    "topic_id": "ai-coding-tools",
-    "topic_name": "AI 编程工具实测",
-    "group": "ai-coding",
-    "angles": [
-      "版本更新实测",
-      "横向对比",
-      "失败模式拆解",
-      "配置与成本"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 AI 编程工具实测 命中 2 词 +10.5",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "先上链接 GitHub： https://github.com/TheClooneyCollection/tmux-agents 做了个网页体验 demo 可以简单尝试一下： https://tmux-agents.clooney.io/zh.html （只是形似 方便体验 不是真实代码） 为什么自己造轮子？ 因为喜欢自己造轮子 因为自己知道自己最想要什么样的 UX 也喜欢 CLI 喜欢 tmux 的轻便感 之前 tmux 里面 每个窗口里面好几个 agent 太多 太乱 也看不过来 （果然人脑才是 AI 驱动的工作限制因素。。。 还有一个 很重要的原因 是： 不喜欢 claude / cod",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "c14b9637a0d2d561",
-    "title": "[V2EX] [Claude] 喜闻乐见。用了一年多的号被验证了",
-    "url": "https://www.v2ex.com/t/1268152",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 66.3,
-    "grade": "B",
-    "topic_id": "ai-coding-tools",
-    "topic_name": "AI 编程工具实测",
-    "group": "ai-coding",
-    "angles": [
-      "版本更新实测",
-      "横向对比",
-      "失败模式拆解",
-      "配置与成本"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 AI 编程工具实测 命中 4 词 +20.0",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "独立 ip，基本英文对话偶尔会有汉字，iOS 内购一年有余。 期间几个月甚至一下都没用，没想取消订阅就想养一养，这几天也就稍微用了一点但不多（见图），结果就验证了，A/太不是东西了。还有个操作就是不小心点了 duet 然后马上就关了，其它就没有了。 以后也不用装外宾了，英文对话有时候我需要翻译才能知道准确的意思。 换投 codex 后出了个小插曲，claude code 用习惯了，不习惯 GUI。 codex 默认配置好像是目录以外编辑才会授权，读取不会。结果直接把我 clash 的配置文件给拿走分析了，我让删除云端数据它说只能删除对话并等待 30 天自动删除。 后续自定义了 profile ",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "83e298fb81c9b2a7",
-    "title": "[V2EX] [Codex] gpt 再最近又偷偷摸摸的降低用量了",
-    "url": "https://www.v2ex.com/t/1268137",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 65.8,
-    "grade": "B",
-    "topic_id": "ai-coding-tools",
-    "topic_name": "AI 编程工具实测",
-    "group": "ai-coding",
-    "angles": [
-      "版本更新实测",
-      "横向对比",
-      "失败模式拆解",
-      "配置与成本"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 AI 编程工具实测 命中 2 词 +19.5",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "我的套餐是$100 pro 最近连续重置 3 次之后，非常明显的感知到没那么耐用了，不知道你们是不是也这种感觉",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-28",
     "raw_score": 10.0
   }
 ]
