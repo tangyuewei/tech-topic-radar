@@ -1010,6 +1010,39 @@
     "raw_score": 0.47
   },
   {
+    "uid": "79ab0a88ca220863",
+    "title": "[Dev.to] What 216 MCP tools cost in context",
+    "url": "https://dev.to/ikkun1222/what-216-mcp-tools-cost-in-context-1d8g",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2027-01-01T08:15:16+08:00",
+    "score": 62.3,
+    "grade": "C",
+    "topic_id": "harness-engineering",
+    "topic_name": "harness 工程与 agent 开发实战",
+    "group": "agent-harness",
+    "angles": [
+      "可复现实验",
+      "上下文预算",
+      "工具契约设计",
+      "沙箱与权限"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 harness 工程与 agent 开发实战 命中 2 词 +19.5",
+      "热度 +0.8",
+      "时效 +8.0",
+      "受众契合 +10.0"
+    ],
+    "snippet": "I counted the JSON schema of every MCP tool enabled on my agent: 216 tools and 61,810 tokens, with a single market data server eating 58 percent of it.",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-02",
+    "raw_score": 0.3
+  },
+  {
     "uid": "289ee55cfadf77b7",
     "title": "[HN] Ask HN: What explains Anthropic's recent string of unpopular decisions?",
     "url": "https://news.ycombinator.com/item?id=51140488",
@@ -2061,6 +2094,39 @@
     "raw_score": 1.1
   },
   {
+    "uid": "7d5ac34a90c35c47",
+    "title": "[Dev.to] On New Year's Day Java Will Print 2026, and C# Will Print YYYY",
+    "url": "https://dev.to/stepinto/on-new-years-day-java-will-print-2026-and-c-will-print-yyyy-48mn",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-31T14:33:07+08:00",
+    "score": 57.4,
+    "grade": "C",
+    "topic_id": "java-backend",
+    "topic_name": "Java/后端工程师",
+    "group": "backend",
+    "angles": [
+      "版本升级实测",
+      "默认参数变更与坑",
+      "性能对比与调优",
+      "生产故障复盘"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 Java/后端工程师 命中 2 词 +19.5",
+      "热度 +0.8",
+      "时效 +5.7",
+      "受众契合 +7.4"
+    ],
+    "snippet": "2026 has 53 ISO weeks, so from 1 to 3 January 2027 a date formatted with YYYY comes out a year early in Java and Swift. The same typo in C# prints four letters, and there are still two ways to get the week wrong in .NET.",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-02",
+    "raw_score": 0.0
+  },
+  {
     "uid": "0f09211740f49ea1",
     "title": "[Dev.to] The newest Claude is on AWS. If your data stays in the UK, you want the older one",
     "url": "https://dev.to/ndcodes/the-newest-claude-is-on-aws-if-your-data-stays-in-the-uk-you-want-the-older-one-4cgc",
@@ -2157,6 +2223,38 @@
     "ai": null,
     "first_seen": "2026-12-31",
     "raw_score": 0.55
+  },
+  {
+    "uid": "c518be408c0075a8",
+    "title": "[Dev.to] Our coding agent keeps what passed a test: 78 of 90 right, against 17 with document search",
+    "url": "https://dev.to/shivam9090/our-coding-agent-keeps-what-passed-a-test-78-of-90-right-against-17-with-document-search-459j",
+    "source_id": "devto",
+    "source_name": "devto",
+    "tier": "T1",
+    "published_at": "2026-12-31T11:49:12+08:00",
+    "score": 49.2,
+    "grade": "C",
+    "topic_id": "ai-agent",
+    "topic_name": "AI Agent",
+    "group": "agent-harness",
+    "angles": [
+      "架构拆解",
+      "评测方法",
+      "真实任务成功率"
+    ],
+    "reasons": [
+      "信源 T1 devto +15",
+      "赛道 AI Agent 命中 1 词 +9.0",
+      "热度 +0.8",
+      "时效 +5.4",
+      "受众契合 +10.0"
+    ],
+    "snippet": "A coding agent does not know your team's small rules: how often to retry a failed call, what a...",
+    "related": [],
+    "collision": null,
+    "ai": null,
+    "first_seen": "2027-01-02",
+    "raw_score": 0.3
   },
   {
     "uid": "7c0fc775aaf2bd86",
@@ -19843,107 +19941,5 @@
     "ai": null,
     "first_seen": "2026-12-27",
     "raw_score": 11.0
-  },
-  {
-    "uid": "416598280b7891e6",
-    "title": "[V2EX] [分享创造] 做了一个偷懒摸鱼的 ADE",
-    "url": "https://www.v2ex.com/t/1268020",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 66.3,
-    "grade": "B",
-    "topic_id": "ai-coding-tools",
-    "topic_name": "AI 编程工具实测",
-    "group": "ai-coding",
-    "angles": [
-      "版本更新实测",
-      "横向对比",
-      "失败模式拆解",
-      "配置与成本"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 AI 编程工具实测 命中 4 词 +20.0",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "以前用 AI 开发，给它定好了任务之后，它经常遇到权限问题，然后我让他继续帮我做，竟然拒绝我，非要我跑电脑前，有几次我躺床上了又爬起来去处理，远程桌面体验也差。然后就自己做了一个 ADE 吧，自己用了好一段时间了，已经实现 RSI (用它自己开发它自己) 后面还补充了新功能，比如远程浏览器，还有侧边栏打开的标签和手机同步。codex 和 claude code 的订阅也可以一起用了。 现在还没有 App 用 PWA 替代，体验我觉得已经有 7-8 成了。 端到端加密+开源+支持自建网关/中转 全免费，求体验，求反馈，求 github star 官网： https://veynode.com/ ",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-27",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "a7d12b4f64bb4a34",
-    "title": "[V2EX] [OpenAI] 给 Codex 做了个查符号的 Skill，为什么 ⑳ 的下一个字符是 ⑴？",
-    "url": "https://www.v2ex.com/t/1268026",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 65.8,
-    "grade": "B",
-    "topic_id": "ai-coding-tools",
-    "topic_name": "AI 编程工具实测",
-    "group": "ai-coding",
-    "angles": [
-      "版本更新实测",
-      "横向对比",
-      "失败模式拆解",
-      "配置与成本"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 AI 编程工具实测 命中 2 词 +19.5",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "给讲义排题号，已经写到 ⑳ 了，想让 Codex 直接补到 ㊿，要求是粘到文档里还能编辑，每个编号只占一个 Unicode 码位。 这里有个挺适合测 Skill 的小坑。⑳ 是 U+2473，紧接着的 U+2474 是 ⑴。要拿到 ㉑ 得跳到 U+3251，到 ㉟ 后又要跳一次，㊱ 在 U+32B1。 我把常用的符号表和取区间的方法写进了 SymboPop 的 SKILL.md 。常用的几组在本地就能查，不用配 API Key。装好后可以在 Codex 里试这句： $symbopop 给我 19 到 22 和 34 到 37 的带圈数字，每组一行，只要字符。 两个断点都能测到，预期是： ⑲⑳㉑",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-27",
-    "raw_score": 10.0
-  },
-  {
-    "uid": "e4bb515a3d5dddcb",
-    "title": "[V2EX] [分享创造] 我把 TanStack Query 写进了 Go 语言，开源了一个零依赖的查询库 soroi",
-    "url": "https://www.v2ex.com/t/1268016",
-    "source_id": "cn-rss",
-    "source_name": "cn-rss",
-    "tier": "T3",
-    "published_at": null,
-    "score": 62.8,
-    "grade": "C",
-    "topic_id": "ai-coding-tools",
-    "topic_name": "AI 编程工具实测",
-    "group": "ai-coding",
-    "angles": [
-      "版本更新实测",
-      "横向对比",
-      "失败模式拆解",
-      "配置与成本"
-    ],
-    "reasons": [
-      "信源 T3 cn-rss +5",
-      "赛道 AI 编程工具实测 命中 3 词 +16.5",
-      "热度 +9.3",
-      "时效 +9.0",
-      "含版本号/评测信号 +4",
-      "受众契合 +10.0"
-    ],
-    "snippet": "GitHub： https://github.com/Waterkyuu/soroi 之前在用 Go 写一个本地 AI Agent 桌面应用，需要获取 Codex、OpenCode 等本地 Agent 支持的模型列表。 每次获取都需要启动相应的进程，等初始化完成后才能拿到模型列表，整个过程大概需要 3～4 秒。 另外还需要从 models.dev 获取各个自定义服务商的模型信息，以及扫描用户本地安装的所有 IDE，方便直接使用指定的 IDE 打开项目，这些数据其实很少发生变化。 用户可能一分钟内打开十次模型选择器，但是模型列表可能几个星期都不会变化。每天打开几十次项目，可能几个月才会安装或者卸",
-    "related": [],
-    "collision": null,
-    "ai": null,
-    "first_seen": "2026-12-27",
-    "raw_score": 10.0
   }
 ]
